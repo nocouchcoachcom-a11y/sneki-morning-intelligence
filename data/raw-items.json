@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "collected_at": "2026-12-05T02:46:23+01:00",
+  "collected_at": "2026-12-05T11:37:17+01:00",
   "items": [
     {
       "id": "9cdf5448769734da941d",
@@ -20,7 +20,7 @@
       "collector_note": null,
       "content_hash": "14fcdba93c42175209194660ecbf9527a62ef8530f87eef13237ab5049724e03",
       "first_seen_at": "2026-12-04T20:01:04+01:00",
-      "last_seen_at": "2026-12-05T02:46:23+01:00"
+      "last_seen_at": "2026-12-05T11:37:17+01:00"
     },
     {
       "id": "88753b8c8e52271d1e6c",
@@ -40,7 +40,7 @@
       "collector_note": null,
       "content_hash": "00b3a1053f47f9ea18abad8806e3f5d2041482d2b1507d542b09a1b7f023cb12",
       "first_seen_at": "2026-12-04T20:01:04+01:00",
-      "last_seen_at": "2026-12-05T02:46:23+01:00"
+      "last_seen_at": "2026-12-05T11:37:17+01:00"
     },
     {
       "id": "6b936af8dc865410051d",
@@ -60,7 +60,7 @@
       "collector_note": null,
       "content_hash": "d6f796907f8bbc28c17f97b8e8383821385faf48c68246652b05efb4250f304f",
       "first_seen_at": "2026-12-04T20:01:04+01:00",
-      "last_seen_at": "2026-12-05T02:46:23+01:00"
+      "last_seen_at": "2026-12-05T11:37:17+01:00"
     },
     {
       "id": "cd4df55901b6766337d1",
@@ -80,7 +80,7 @@
       "collector_note": null,
       "content_hash": "daf905d94462f36a51a1e56ce1d1c3adfeda6b84688defac4ce04e735fd0ff73",
       "first_seen_at": "2026-12-04T20:01:04+01:00",
-      "last_seen_at": "2026-12-05T02:46:23+01:00"
+      "last_seen_at": "2026-12-05T11:37:17+01:00"
     },
     {
       "id": "c5dbd0045ccb1502dd93",
@@ -100,7 +100,7 @@
       "collector_note": null,
       "content_hash": "8c7ad6b5a5b38068703f978d156078e43aab105bad2f27f81b3b679cba9f6fff",
       "first_seen_at": "2026-12-04T20:01:04+01:00",
-      "last_seen_at": "2026-12-05T02:46:23+01:00"
+      "last_seen_at": "2026-12-05T11:37:17+01:00"
     },
     {
       "id": "427ee2819b8818f36e25",
@@ -120,27 +120,7 @@
       "collector_note": null,
       "content_hash": "81a48483f8ba9a9e648a4124941751b270a47df3aafe6b527dbf1a34547e031a",
       "first_seen_at": "2026-12-04T20:01:04+01:00",
-      "last_seen_at": "2026-12-05T02:46:23+01:00"
-    },
-    {
-      "id": "fb1838af2970e750cc8c",
-      "source_id": "heise-ai-news",
-      "source": "heise online – KI-Nachrichten",
-      "source_type": "discovery",
-      "source_url": "https://www.heise.de/news/KI-bei-Apple-FileMaker-mit-Coding-Agenten-Online-Laden-mit-Agenten-Shopping-11547053.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "category": [
-        "KI & Technologie"
-      ],
-      "title": "KI bei Apple: FileMaker mit Coding-Agenten, Online-Laden mit Agenten-Shopping",
-      "raw_excerpt": "Auch bei Apple ist der Hype um agentische KI ausgebrochen. Erste Umsetzungen gibt es in Filemaker, im E-Commerce-Sektor sucht Apple noch Experten.",
-      "published_at": "2026-12-04T12:54:00+01:00",
-      "collected_at": "2026-12-04T20:01:04+01:00",
-      "verification": "secondary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "1d3bcb18a4630453ccaf76ec154dad0e746cf0c3616759c4e6dbfeb0ead82588",
-      "first_seen_at": "2026-12-04T20:01:04+01:00",
-      "last_seen_at": "2026-12-05T02:46:23+01:00"
+      "last_seen_at": "2026-12-05T11:37:17+01:00"
     },
     {
       "id": "0f9de544ca5393f1acf1",
@@ -160,7 +140,27 @@
       "collector_note": null,
       "content_hash": "18bd0c25e4fb21bc9410b01b176e0468ff5eabdb35f06a4bc48370b35b4eab87",
       "first_seen_at": "2026-12-05T02:46:23+01:00",
-      "last_seen_at": "2026-12-05T02:46:23+01:00"
+      "last_seen_at": "2026-12-05T11:37:17+01:00"
+    },
+    {
+      "id": "79142fedd887e81cc1b1",
+      "source_id": "heise-ai-news",
+      "source": "heise online – KI-Nachrichten",
+      "source_type": "discovery",
+      "source_url": "https://www.heise.de/news/KI-vor-Gericht-und-Sonys-Echtheitszertifikat-Fotonews-der-Woche-49-26-11549839.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "category": [
+        "KI & Technologie"
+      ],
+      "title": "KI vor Gericht und Sonys Echtheitszertifikat – Fotonews der Woche 49/26",
+      "raw_excerpt": "Deutsche Fotografen verklagen Stability AI, Sony will echte Fotos schützen, Fujifilm bringt die X-T6 und Nikon die Z70 mit 41 Megapixeln.",
+      "published_at": "2026-12-05T10:00:00+01:00",
+      "collected_at": "2026-12-05T11:37:17+01:00",
+      "verification": "secondary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "01a6e87cfe188adececcc919e9cb813931dd7a29351e5159cf8e7fea9ef9f97d",
+      "first_seen_at": "2026-12-05T11:37:17+01:00",
+      "last_seen_at": "2026-12-05T11:37:17+01:00"
     },
     {
       "id": "a26c9e3fcf8788562293",
@@ -180,7 +180,7 @@
       "collector_note": null,
       "content_hash": "bced055616571149997a52c7702d3a06a0d231b29c30acd797bd774907008fd4",
       "first_seen_at": "2026-12-01T02:51:48+01:00",
-      "last_seen_at": "2026-12-05T02:46:22+01:00"
+      "last_seen_at": "2026-12-05T11:37:15+01:00"
     },
     {
       "id": "c9a8d34762af34f1ea94",
@@ -200,7 +200,7 @@
       "collector_note": null,
       "content_hash": "3576f4f677f762efe04cd32e8d464ecaa304b9af8ce5d9fdd9749b2a7c7858df",
       "first_seen_at": "2026-12-01T02:51:48+01:00",
-      "last_seen_at": "2026-12-05T02:46:22+01:00"
+      "last_seen_at": "2026-12-05T11:37:15+01:00"
     },
     {
       "id": "394b02abd706d0c13857",
@@ -220,7 +220,7 @@
       "collector_note": null,
       "content_hash": "8946a84c45cf5fde856fa16b4ee304642d3c3b9ab7fb9c6247652f119a6e3942",
       "first_seen_at": "2026-12-04T10:39:21+01:00",
-      "last_seen_at": "2026-12-05T02:46:22+01:00"
+      "last_seen_at": "2026-12-05T11:37:15+01:00"
     },
     {
       "id": "840760e80bbb9488c21f",
@@ -240,7 +240,7 @@
       "collector_note": null,
       "content_hash": "9671b625ed1ac9d4c0b740a5422f8037b2b3ad22cd057c2cecc7940325bb3ffe",
       "first_seen_at": "2026-12-04T10:39:21+01:00",
-      "last_seen_at": "2026-12-05T02:46:22+01:00"
+      "last_seen_at": "2026-12-05T11:37:15+01:00"
     },
     {
       "id": "5396af35218a7f23efbd",
@@ -260,7 +260,7 @@
       "collector_note": null,
       "content_hash": "2eee71092daf2c0a10cce147bfe5c18d49b451f15700fe31e964f00556bff983",
       "first_seen_at": "2026-12-04T10:39:21+01:00",
-      "last_seen_at": "2026-12-05T02:46:22+01:00"
+      "last_seen_at": "2026-12-05T11:37:15+01:00"
     },
     {
       "id": "67a35b16773fdb34a1a8",
@@ -280,7 +280,7 @@
       "collector_note": null,
       "content_hash": "0c779bf17e4c7deefb572278c5da56273bad6e1ee46b0ac98a248b3410787563",
       "first_seen_at": "2026-12-03T19:06:07+01:00",
-      "last_seen_at": "2026-12-05T02:46:22+01:00"
+      "last_seen_at": "2026-12-05T11:37:15+01:00"
     },
     {
       "id": "a00022deace650849f5c",
@@ -300,7 +300,7 @@
       "collector_note": null,
       "content_hash": "d3f4ca997b98fff229a70a8d3f65f1589eb68c913520ef115e55e97aa514d5c8",
       "first_seen_at": "2026-12-04T10:39:21+01:00",
-      "last_seen_at": "2026-12-05T02:46:22+01:00"
+      "last_seen_at": "2026-12-05T11:37:15+01:00"
     },
     {
       "id": "5dbbfbc3351a6d2eb929",
@@ -320,7 +320,7 @@
       "collector_note": null,
       "content_hash": "4be3461a3861bc6a7be0d500750b92fa2d9de37506f61b3104eed2f091a88dd9",
       "first_seen_at": "2026-12-04T10:39:21+01:00",
-      "last_seen_at": "2026-12-05T02:46:22+01:00"
+      "last_seen_at": "2026-12-05T11:37:15+01:00"
     },
     {
       "id": "d1c4e74b42011cfb71ff",
@@ -340,7 +340,7 @@
       "collector_note": null,
       "content_hash": "92751a3d1032c8c0dead9a7f9ff86df651cbeec470101c33866cb0f46824b223",
       "first_seen_at": "2026-12-04T20:01:03+01:00",
-      "last_seen_at": "2026-12-05T02:46:22+01:00"
+      "last_seen_at": "2026-12-05T11:37:15+01:00"
     },
     {
       "id": "d21bbe8e61fded856033",
@@ -360,7 +360,7 @@
       "collector_note": null,
       "content_hash": "0e9fb6786eda78217daa194965fb922906ef41ad1723c059d22f25e6b6073e6b",
       "first_seen_at": "2026-12-05T02:46:22+01:00",
-      "last_seen_at": "2026-12-05T02:46:22+01:00"
+      "last_seen_at": "2026-12-05T11:37:15+01:00"
     },
     {
       "id": "6536b2d03b18d7fa242c",
@@ -380,7 +380,7 @@
       "collector_note": null,
       "content_hash": "e03ad27417c82d4d9a6dbf695936a0fd0a1b930389ad63bab14fbdee07350538",
       "first_seen_at": "2026-10-16T19:22:39+02:00",
-      "last_seen_at": "2026-12-05T02:46:21+01:00"
+      "last_seen_at": "2026-12-05T11:37:14+01:00"
     },
     {
       "id": "9f19ecdf86ee7f98cb26",
@@ -400,7 +400,7 @@
       "collector_note": null,
       "content_hash": "acddcb3d9dbecf995ef8308e998220c71de215736c030001ead1ead9ec8266fd",
       "first_seen_at": "2026-10-21T22:06:31+02:00",
-      "last_seen_at": "2026-12-05T02:46:21+01:00"
+      "last_seen_at": "2026-12-05T11:37:14+01:00"
     },
     {
       "id": "9753bcb4af007e4bacc7",
@@ -420,7 +420,7 @@
       "collector_note": null,
       "content_hash": "2529e56367266e0bcca88dab75e0b732d4b7ed1ab912fc9c47d930074d920bd5",
       "first_seen_at": "2026-11-05T00:36:43+01:00",
-      "last_seen_at": "2026-12-05T02:46:21+01:00"
+      "last_seen_at": "2026-12-05T11:37:14+01:00"
     },
     {
       "id": "d90249d72f0d99744e7d",
@@ -440,7 +440,7 @@
       "collector_note": null,
       "content_hash": "a1610604516dbbabf9dca4d12c9edba8264fa2864002331821c0f70e8f52a559",
       "first_seen_at": "2026-11-11T00:14:35+01:00",
-      "last_seen_at": "2026-12-05T02:46:21+01:00"
+      "last_seen_at": "2026-12-05T11:37:14+01:00"
     },
     {
       "id": "05af52c6b8f01d5c3ab5",
@@ -460,7 +460,7 @@
       "collector_note": null,
       "content_hash": "4e06e5aaedb85b511ec712900e0e52819f7b947e666efd72f6bade1605a36fae",
       "first_seen_at": "2026-12-03T19:06:07+01:00",
-      "last_seen_at": "2026-12-05T02:46:21+01:00"
+      "last_seen_at": "2026-12-05T11:37:14+01:00"
     },
     {
       "id": "ccc642bb60b723bc0d67",
@@ -480,7 +480,7 @@
       "collector_note": null,
       "content_hash": "5fb4c2e6cfebcd2e2b0885e60eaeae8667a67eb0fed937cf73cc50bba32589a8",
       "first_seen_at": "2026-10-20T13:28:53+02:00",
-      "last_seen_at": "2026-12-05T02:46:21+01:00"
+      "last_seen_at": "2026-12-05T11:37:14+01:00"
     },
     {
       "id": "5658acd543efec26488d",
@@ -500,7 +500,7 @@
       "collector_note": null,
       "content_hash": "bc22006bb5cbb4bbb9d5f7ff358b813557fe17ef256b833d3a37a38d3bbbb2d6",
       "first_seen_at": "2026-11-16T21:58:41+01:00",
-      "last_seen_at": "2026-12-05T02:46:21+01:00"
+      "last_seen_at": "2026-12-05T11:37:14+01:00"
     },
     {
       "id": "2360a70054ad2fec09b1",
@@ -520,7 +520,7 @@
       "collector_note": null,
       "content_hash": "5171b80c07959f094860ff53fd526dc1c78c2b7ce46cbe399459db79ca14f67e",
       "first_seen_at": "2026-11-26T20:35:39+01:00",
-      "last_seen_at": "2026-12-05T02:46:21+01:00"
+      "last_seen_at": "2026-12-05T11:37:14+01:00"
     },
     {
       "id": "bbac4cbed31b6d3199d2",
@@ -540,7 +540,7 @@
       "collector_note": null,
       "content_hash": "cde23a48d908f7d1e23de300a7288d8ad77fae8fd493ff094622b8f2ffb74619",
       "first_seen_at": "2026-12-03T19:06:06+01:00",
-      "last_seen_at": "2026-12-05T02:46:21+01:00"
+      "last_seen_at": "2026-12-05T11:37:14+01:00"
     },
     {
       "id": "131ec8cdb01c4bd9961a",
@@ -560,7 +560,7 @@
       "collector_note": null,
       "content_hash": "4214a1e308fe5ad70c4e08fbe51f5d201ff4d3658b2fc5185dec3fb1007c1f0f",
       "first_seen_at": "2026-12-04T10:39:20+01:00",
-      "last_seen_at": "2026-12-05T02:46:21+01:00"
+      "last_seen_at": "2026-12-05T11:37:14+01:00"
     },
     {
       "id": "0fe4e3150957fff87e19",
@@ -580,7 +580,7 @@
       "collector_note": null,
       "content_hash": "7f649b23c025f0793e42f46f0963457fdf3cb9aa80849daf9518805732225022",
       "first_seen_at": "2026-12-03T19:06:03+01:00",
-      "last_seen_at": "2026-12-05T02:46:16+01:00"
+      "last_seen_at": "2026-12-05T11:37:13+01:00"
     },
     {
       "id": "9cd087474c2d5f8ee848",
@@ -600,7 +600,7 @@
       "collector_note": null,
       "content_hash": "36f34bd8bb80d2ba2d32639fe31ca2169cab6ee23b89d9ad47a8f5fd4756f8a6",
       "first_seen_at": "2026-10-26T13:58:01+01:00",
-      "last_seen_at": "2026-12-05T02:46:15+01:00"
+      "last_seen_at": "2026-12-05T11:37:12+01:00"
     },
     {
       "id": "6401ea8f58986013e690",
@@ -620,7 +620,7 @@
       "collector_note": null,
       "content_hash": "696d294b6485c849249574a952219c92fdc4d1ccccbed71f2c5fd9a9a4635bcd",
       "first_seen_at": "2026-11-30T12:29:26+01:00",
-      "last_seen_at": "2026-12-05T02:46:13+01:00"
+      "last_seen_at": "2026-12-05T11:37:10+01:00"
     },
     {
       "id": "e8a7e5e453f6575c6f77",
@@ -640,7 +640,7 @@
       "collector_note": null,
       "content_hash": "7d8f1b7437de00115357c4fad7ccce583618e2307b6fc8daf74395180d9b0296",
       "first_seen_at": "2026-10-26T13:58:01+01:00",
-      "last_seen_at": "2026-12-05T02:46:13+01:00"
+      "last_seen_at": "2026-12-05T11:37:10+01:00"
     },
     {
       "id": "13f401771cc48fb2c3a4",
@@ -660,7 +660,7 @@
       "collector_note": null,
       "content_hash": "b7af6a7f1864d94f146058373c494576bc8fa852cfe72f8eb0d5c4a777cb6dbf",
       "first_seen_at": "2026-12-05T02:46:12+01:00",
-      "last_seen_at": "2026-12-05T02:46:12+01:00"
+      "last_seen_at": "2026-12-05T11:37:08+01:00"
     },
     {
       "id": "6bb77bb1a85a875a347e",
@@ -680,27 +680,7 @@
       "collector_note": null,
       "content_hash": "fb47475f96ac593d0efd3cc5e1a144139435cd01d5410aab17aae7b89bd1b739",
       "first_seen_at": "2026-12-05T02:46:11+01:00",
-      "last_seen_at": "2026-12-05T02:46:11+01:00"
-    },
-    {
-      "id": "f13876d9b197869d03cb",
-      "source_id": "apm-project-management",
-      "source": "APM – News and Blog",
-      "source_type": "primary",
-      "source_url": "https://www.apm.org.uk/blog/adapting-your-leadership-style-under-pressure/",
-      "category": [
-        "AI & PM"
-      ],
-      "title": "Adapting your leadership style under pressure",
-      "raw_excerpt": "Most project managers understand that leadership is situational. What works well in one moment can fall flat in another. Despite this, many of us fail to adapt our leadership style when we’re under pressure.",
-      "published_at": "2026-06-16",
-      "collected_at": "2026-12-05T02:46:09+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "2614764ce71f1b736b2d67f4eed823692afa1843bdc8dc85b16bec748fd196f6",
-      "first_seen_at": "2026-12-05T02:46:09+01:00",
-      "last_seen_at": "2026-12-05T02:46:09+01:00"
+      "last_seen_at": "2026-12-05T11:37:07+01:00"
     },
     {
       "id": "9246ad6aa3ff7dfb83fe",
@@ -720,7 +700,27 @@
       "collector_note": null,
       "content_hash": "d5520aef1b81077419f2758619e4d807b8cb15e4c58756e16a11b70ac1a78a8b",
       "first_seen_at": "2026-12-05T02:46:09+01:00",
-      "last_seen_at": "2026-12-05T02:46:09+01:00"
+      "last_seen_at": "2026-12-05T11:37:03+01:00"
+    },
+    {
+      "id": "f13876d9b197869d03cb",
+      "source_id": "apm-project-management",
+      "source": "APM – News and Blog",
+      "source_type": "primary",
+      "source_url": "https://www.apm.org.uk/blog/adapting-your-leadership-style-under-pressure/",
+      "category": [
+        "AI & PM"
+      ],
+      "title": "Adapting your leadership style under pressure",
+      "raw_excerpt": "Most project managers understand that leadership is situational. What works well in one moment can fall flat in another. Despite this, many of us fail to adapt our leadership style when we’re under pressure.",
+      "published_at": "2026-06-16",
+      "collected_at": "2026-12-05T02:46:09+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "2614764ce71f1b736b2d67f4eed823692afa1843bdc8dc85b16bec748fd196f6",
+      "first_seen_at": "2026-12-05T02:46:09+01:00",
+      "last_seen_at": "2026-12-05T11:37:01+01:00"
     },
     {
       "id": "1335926208b6756f5e00",
@@ -740,7 +740,7 @@
       "collector_note": null,
       "content_hash": "4b432e3b3e965e2fa65fa546ac728bdf83867935c4b5a67df14cee7618543ad7",
       "first_seen_at": "2026-09-18T15:21:39+02:00",
-      "last_seen_at": "2026-12-05T02:46:08+01:00"
+      "last_seen_at": "2026-12-05T11:37:00+01:00"
     },
     {
       "id": "7365bb7acada7091a3af",
@@ -760,7 +760,7 @@
       "collector_note": null,
       "content_hash": "a0a792e8d749446b461ab60a70fd488545d8ae57a569485444b73016d61828b5",
       "first_seen_at": "2026-12-03T19:05:59+01:00",
-      "last_seen_at": "2026-12-05T02:46:07+01:00"
+      "last_seen_at": "2026-12-05T11:36:58+01:00"
     },
     {
       "id": "714d8c12d1b22a8f76e8",
@@ -780,7 +780,7 @@
       "collector_note": null,
       "content_hash": "ecd0f5d1ba06de5542894664b82d65eb907631b6c1fdf27f0e6cdea929f65c5a",
       "first_seen_at": "2026-11-24T11:51:58+01:00",
-      "last_seen_at": "2026-12-05T02:45:44+01:00"
+      "last_seen_at": "2026-12-05T11:36:29+01:00"
     },
     {
       "id": "cc7e8230d37d71915108",
@@ -800,7 +800,7 @@
       "collector_note": null,
       "content_hash": "36faed48930167b3d9fff58123613e44dd01beacd11e29aaae6750d81a47448d",
       "first_seen_at": "2026-11-24T11:51:57+01:00",
-      "last_seen_at": "2026-12-05T02:45:43+01:00"
+      "last_seen_at": "2026-12-05T11:36:28+01:00"
     },
     {
       "id": "5623a3fcad6fe66208f8",
@@ -820,7 +820,7 @@
       "collector_note": null,
       "content_hash": "43d65b9877dd88b91b75d538f6f4196752a12ef5868dd8ceedb186a8b53144c9",
       "first_seen_at": "2026-11-23T13:20:45+01:00",
-      "last_seen_at": "2026-12-05T02:45:41+01:00"
+      "last_seen_at": "2026-12-05T11:36:27+01:00"
     },
     {
       "id": "ca6b00e1e7002b405c3c",
@@ -840,7 +840,7 @@
       "collector_note": null,
       "content_hash": "8838803cc30192853e813a047acb52f861eaa5722dd2f0c3cbc266f9743dd582",
       "first_seen_at": "2026-11-27T22:10:19+01:00",
-      "last_seen_at": "2026-12-05T02:45:38+01:00"
+      "last_seen_at": "2026-12-05T11:36:25+01:00"
     },
     {
       "id": "8b2b0d43ff4e87f4a4eb",
@@ -860,7 +860,7 @@
       "collector_note": null,
       "content_hash": "0a827d1eaa80ca3ffc5652bdb42378ab98c13ce5911d4359fccacc59fe7e4d8c",
       "first_seen_at": "2026-11-30T12:29:01+01:00",
-      "last_seen_at": "2026-12-05T02:45:37+01:00"
+      "last_seen_at": "2026-12-05T11:36:24+01:00"
     },
     {
       "id": "a8a1ccad6536f3ca1efc",
@@ -880,7 +880,7 @@
       "collector_note": null,
       "content_hash": "fde148ad02e46da146b1d9dd7feab7a0f4b64897ba31bc23eaf7657ede4331df",
       "first_seen_at": "2026-11-25T16:31:25+01:00",
-      "last_seen_at": "2026-12-05T02:45:35+01:00"
+      "last_seen_at": "2026-12-05T11:36:23+01:00"
     },
     {
       "id": "94712827be08514764e7",
@@ -900,7 +900,7 @@
       "collector_note": null,
       "content_hash": "f222d30b97d96e1f0f974c03a5aeb4919df8696f53abd16297360b41520e531f",
       "first_seen_at": "2026-11-25T16:31:24+01:00",
-      "last_seen_at": "2026-12-05T02:45:32+01:00"
+      "last_seen_at": "2026-12-05T11:36:21+01:00"
     },
     {
       "id": "3da36546586f7dd5ca01",
@@ -920,7 +920,7 @@
       "collector_note": null,
       "content_hash": "46d43a78d22971db64a9636353f4bbeaa1c84b8b131af2b2551ca20a1623fdc3",
       "first_seen_at": "2026-10-21T12:04:28+02:00",
-      "last_seen_at": "2026-12-05T02:45:31+01:00"
+      "last_seen_at": "2026-12-05T11:36:20+01:00"
     },
     {
       "id": "831172ac684ef777d90d",
@@ -940,7 +940,7 @@
       "collector_note": null,
       "content_hash": "af30522180fdbe2d072debed951d5fe0ff884ad2dfa9617bef105596d9d01d53",
       "first_seen_at": "2026-09-22T16:23:11+02:00",
-      "last_seen_at": "2026-12-05T02:45:29+01:00"
+      "last_seen_at": "2026-12-05T11:36:19+01:00"
     },
     {
       "id": "dea64143d9e83b841be7",
@@ -960,7 +960,7 @@
       "collector_note": null,
       "content_hash": "eaafd053db0276d0975d687dfd08e3fe6dc485b859bc1291f00cb9eb064fd945",
       "first_seen_at": "2026-11-30T12:28:55+01:00",
-      "last_seen_at": "2026-12-05T02:45:27+01:00"
+      "last_seen_at": "2026-12-05T11:36:18+01:00"
     },
     {
       "id": "299bc3455f13fc48bf13",
@@ -980,7 +980,7 @@
       "status": "ok",
       "content_hash": "811ac302c3193eb1b1ab9371558f9eff4f60aa642f2679335f729c77f8d6d3dd",
       "first_seen_at": "2026-09-14T18:58:54+02:00",
-      "last_seen_at": "2026-12-05T02:45:20+01:00",
+      "last_seen_at": "2026-12-05T11:36:09+01:00",
       "collector_note": null
     },
     {
@@ -1001,7 +1001,7 @@
       "status": "ok",
       "content_hash": "a9b348baabb63f3a36168e3506b408dea00ffbc0e6fc27353e27dd69cfd8d3bf",
       "first_seen_at": "2026-09-14T18:58:54+02:00",
-      "last_seen_at": "2026-12-05T02:45:18+01:00",
+      "last_seen_at": "2026-12-05T11:36:07+01:00",
       "collector_note": null
     },
     {
@@ -1016,13 +1016,34 @@
       "title": "AI Act – konsolidierte Fassung 2026-07-27",
       "raw_excerpt": "Aktuelle konsolidierte Fassung der Regulation (EU) 2024/1689 (Artificial Intelligence Act). Stand: 2026-07-27.",
       "published_at": "2026-07-27",
-      "collected_at": "2026-12-05T02:45:17+01:00",
+      "collected_at": "2026-12-05T11:36:06+01:00",
       "verification": "primary",
       "status": "ok",
       "collector_note": null,
       "content_hash": "ed4a9d3330cafe5c922a278159f2a5379789d35caf18fbba77966ea05c9199a3",
-      "first_seen_at": "2026-12-05T02:45:17+01:00",
-      "last_seen_at": "2026-12-05T02:45:17+01:00"
+      "first_seen_at": "2026-12-05T11:36:06+01:00",
+      "last_seen_at": "2026-12-05T11:36:06+01:00"
+    },
+    {
+      "id": "d4132fd01e61d7cdcda5",
+      "source_id": "eu-ai-office",
+      "source": "European Commission – AI Act / AI Office",
+      "source_type": "primary",
+      "source_url": "https://digital-strategy.ec.europa.eu/en/news/commission-launches-education-and-skills-package-tackle-declining-basic-skills-rapid-digital-change",
+      "category": [
+        "EU AI Act",
+        "AI Governance"
+      ],
+      "title": "Commission launches Education and Skills package to tackle declining basic skills, rapid digital change and teacher shortages",
+      "raw_excerpt": "The European Commission presents a new Education and Skills Package to reverse the decline in basic skills, help schools make AI and digital technologies work for learning and address teacher shortages.",
+      "published_at": "2026-11-05",
+      "collected_at": "2026-11-06T18:55:23+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "content_hash": "dfdf26c2a0b7379d5d27025a4f73a62a42f3c544ff23ba761135d6587bbdcf37",
+      "first_seen_at": "2026-11-06T18:55:23+01:00",
+      "last_seen_at": "2026-12-05T11:36:04+01:00",
+      "collector_note": null
     },
     {
       "id": "a219305664704ca5e59b",
@@ -1042,7 +1063,7 @@
       "status": "ok",
       "content_hash": "a77ec68a4fed1ee69b2e5c8e9d517b0d4baff0c07612dc31757701e0d813fae4",
       "first_seen_at": "2026-11-16T21:57:50+01:00",
-      "last_seen_at": "2026-12-05T02:45:15+01:00",
+      "last_seen_at": "2026-12-05T11:36:03+01:00",
       "collector_note": null
     },
     {
@@ -1063,7 +1084,7 @@
       "status": "ok",
       "content_hash": "a0b9855e002276bcd4cb5a26e26d4a36438f55adf3444365cb2516d9bd35d8b8",
       "first_seen_at": "2026-12-03T19:05:22+01:00",
-      "last_seen_at": "2026-12-05T02:45:15+01:00",
+      "last_seen_at": "2026-12-05T11:36:03+01:00",
       "collector_note": null
     },
     {
@@ -1084,7 +1105,7 @@
       "status": "ok",
       "content_hash": "f6342e8d9de4653d171148bbf3699b67844fba29607f607d64575ac3691c9844",
       "first_seen_at": "2026-12-04T19:59:50+01:00",
-      "last_seen_at": "2026-12-05T02:45:15+01:00",
+      "last_seen_at": "2026-12-05T11:36:03+01:00",
       "collector_note": null
     },
     {
@@ -1105,7 +1126,7 @@
       "status": "ok",
       "content_hash": "2adce69ab2ad064ab7d0d5e4c37c8459642f465c380fd74168a3f948e4e9027e",
       "first_seen_at": "2026-09-15T10:43:59+02:00",
-      "last_seen_at": "2026-12-05T02:45:15+01:00",
+      "last_seen_at": "2026-12-05T11:36:03+01:00",
       "collector_note": null
     },
     {
@@ -1126,7 +1147,7 @@
       "status": "ok",
       "content_hash": "f4b013d5fcf436dfd1b2989b090ffd6d65b772717383bd272cd16d2b0db6e9ed",
       "first_seen_at": "2026-11-24T01:46:52+01:00",
-      "last_seen_at": "2026-12-05T02:45:15+01:00",
+      "last_seen_at": "2026-12-05T11:36:03+01:00",
       "collector_note": null
     },
     {
@@ -1147,8 +1168,28 @@
       "status": "ok",
       "content_hash": "6964d2a6e825efe24a090875b524221a191b37acacf014c6a4535031cae41c00",
       "first_seen_at": "2026-09-15T10:43:58+02:00",
-      "last_seen_at": "2026-12-05T02:45:14+01:00",
+      "last_seen_at": "2026-12-05T11:36:03+01:00",
       "collector_note": null
+    },
+    {
+      "id": "fb1838af2970e750cc8c",
+      "source_id": "heise-ai-news",
+      "source": "heise online – KI-Nachrichten",
+      "source_type": "discovery",
+      "source_url": "https://www.heise.de/news/KI-bei-Apple-FileMaker-mit-Coding-Agenten-Online-Laden-mit-Agenten-Shopping-11547053.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "category": [
+        "KI & Technologie"
+      ],
+      "title": "KI bei Apple: FileMaker mit Coding-Agenten, Online-Laden mit Agenten-Shopping",
+      "raw_excerpt": "Auch bei Apple ist der Hype um agentische KI ausgebrochen. Erste Umsetzungen gibt es in Filemaker, im E-Commerce-Sektor sucht Apple noch Experten.",
+      "published_at": "2026-12-04T12:54:00+01:00",
+      "collected_at": "2026-12-04T20:01:04+01:00",
+      "verification": "secondary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "1d3bcb18a4630453ccaf76ec154dad0e746cf0c3616759c4e6dbfeb0ead82588",
+      "first_seen_at": "2026-12-04T20:01:04+01:00",
+      "last_seen_at": "2026-12-05T02:46:23+01:00"
     },
     {
       "id": "5c725f7b3a104957bb7f",
@@ -1750,27 +1791,6 @@
       "content_hash": "7eccdaf70986afc9b3e66b13af1f4e3b243869796f84739937ab2ab638235728",
       "first_seen_at": "2026-10-14T15:38:44+02:00",
       "last_seen_at": "2026-12-03T19:05:23+01:00",
-      "collector_note": null
-    },
-    {
-      "id": "d4132fd01e61d7cdcda5",
-      "source_id": "eu-ai-office",
-      "source": "European Commission – AI Act / AI Office",
-      "source_type": "primary",
-      "source_url": "https://digital-strategy.ec.europa.eu/en/news/commission-launches-education-and-skills-package-tackle-declining-basic-skills-rapid-digital-change",
-      "category": [
-        "EU AI Act",
-        "AI Governance"
-      ],
-      "title": "Commission launches Education and Skills package to tackle declining basic skills, rapid digital change and teacher shortages",
-      "raw_excerpt": "The European Commission presents a new Education and Skills Package to reverse the decline in basic skills, help schools make AI and digital technologies work for learning and address teacher shortages.",
-      "published_at": "2026-11-05",
-      "collected_at": "2026-11-06T18:55:23+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "content_hash": "dfdf26c2a0b7379d5d27025a4f73a62a42f3c544ff23ba761135d6587bbdcf37",
-      "first_seen_at": "2026-11-06T18:55:23+01:00",
-      "last_seen_at": "2026-12-03T19:05:22+01:00",
       "collector_note": null
     },
     {
@@ -19431,84 +19451,84 @@
       "name": "European Commission – AI Act / AI Office",
       "type": "core",
       "status": "ok",
-      "last_update": "2026-12-05T02:45:15+01:00",
-      "items_found": 6
+      "last_update": "2026-12-05T11:36:05+01:00",
+      "items_found": 7
     },
     {
       "name": "EUR-Lex – Regulation (EU) 2024/1689",
       "type": "core",
       "status": "ok",
-      "last_update": "2026-12-05T02:45:17+01:00",
+      "last_update": "2026-12-05T11:36:06+01:00",
       "items_found": 1
     },
     {
       "name": "European Data Protection Board",
       "type": "core",
       "status": "ok",
-      "last_update": "2026-12-05T02:45:18+01:00",
+      "last_update": "2026-12-05T11:36:07+01:00",
       "items_found": 1
     },
     {
       "name": "Datenschutzkonferenz",
       "type": "core",
       "status": "ok",
-      "last_update": "2026-12-05T02:45:20+01:00",
+      "last_update": "2026-12-05T11:36:09+01:00",
       "items_found": 1
     },
     {
       "name": "PMI – Artificial Intelligence",
       "type": "optional",
       "status": "failed",
-      "last_update": "2026-12-05T02:45:20+01:00",
+      "last_update": "2026-12-05T11:36:09+01:00",
       "note": "403 Client Error: Forbidden for url: https://www.pmi.org/blog?userTagIDSort=11122"
     },
     {
       "name": "GPM – Aktuelles und Blog",
       "type": "core",
       "status": "ok",
-      "last_update": "2026-12-05T02:45:44+01:00",
+      "last_update": "2026-12-05T11:36:29+01:00",
       "items_found": 10
     },
     {
       "name": "APM – News and Blog",
       "type": "core",
       "status": "ok",
-      "last_update": "2026-12-05T02:46:16+01:00",
+      "last_update": "2026-12-05T11:37:13+01:00",
       "items_found": 10
     },
     {
       "name": "BSI – Cyber- und KI-Sicherheit",
       "type": "optional",
       "status": "ok",
-      "last_update": "2026-12-05T02:46:21+01:00",
+      "last_update": "2026-12-05T11:37:14+01:00",
       "items_found": 5
     },
     {
       "name": "ENISA – Cyber- und KI-Sicherheit",
       "type": "optional",
       "status": "ok",
-      "last_update": "2026-12-05T02:46:21+01:00",
+      "last_update": "2026-12-05T11:37:14+01:00",
       "items_found": 5
     },
     {
       "name": "OpenAI – News",
       "type": "optional",
       "status": "ok",
-      "last_update": "2026-12-05T02:46:22+01:00",
+      "last_update": "2026-12-05T11:37:15+01:00",
       "items_found": 5
     },
     {
       "name": "Google – AI Blog",
       "type": "optional",
       "status": "ok",
-      "last_update": "2026-12-05T02:46:22+01:00",
+      "last_update": "2026-12-05T11:37:15+01:00",
       "items_found": 5
     },
     {
       "name": "heise online – KI-Nachrichten",
       "type": "optional",
       "status": "ok",
-      "last_update": "2026-12-05T02:46:23+01:00",
+      "last_update": "2026-12-05T11:37:17+01:00",
       "items_found": 8
     }
   ]
