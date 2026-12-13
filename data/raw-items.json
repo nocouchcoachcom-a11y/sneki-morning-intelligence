@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "collected_at": "2026-12-12T20:32:05+01:00",
+  "collected_at": "2026-12-13T09:31:39+01:00",
   "items": [
     {
       "id": "319dcf51c892e1a09a51",
@@ -20,7 +20,7 @@
       "collector_note": null,
       "content_hash": "e648edb849dfdb6e9601c39788ffb21bf350020f80c77b84d6ba6445169f2cdb",
       "first_seen_at": "2026-12-12T04:17:54+01:00",
-      "last_seen_at": "2026-12-12T20:32:05+01:00"
+      "last_seen_at": "2026-12-13T09:31:39+01:00"
     },
     {
       "id": "d57ca84cd31917c8548b",
@@ -40,7 +40,7 @@
       "collector_note": null,
       "content_hash": "f9704773df7e8fc861126f4839f0579b69e6ff28c5891ffb4146c6db13da8d96",
       "first_seen_at": "2026-12-12T04:17:54+01:00",
-      "last_seen_at": "2026-12-12T20:32:05+01:00"
+      "last_seen_at": "2026-12-13T09:31:39+01:00"
     },
     {
       "id": "3c549be7bd781e4ec6d9",
@@ -60,27 +60,7 @@
       "collector_note": null,
       "content_hash": "05f239a06207c03a56d56a7149e86adc8082e9dc0ef92a1a008049c61c299bf1",
       "first_seen_at": "2026-12-12T04:17:54+01:00",
-      "last_seen_at": "2026-12-12T20:32:05+01:00"
-    },
-    {
-      "id": "e12e43087d869e371f9a",
-      "source_id": "heise-ai-news",
-      "source": "heise online – KI-Nachrichten",
-      "source_type": "discovery",
-      "source_url": "https://www.heise.de/tests/Googles-Nano-Banana-3-im-Test-Bilder-gezielt-veraendern-11556904.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "category": [
-        "KI & Technologie"
-      ],
-      "title": "heise+ | Googles Nano Banana 3 im Test: Bilder gezielt verändern",
-      "raw_excerpt": "Nano Banana 3 bearbeitet einzelne Bildteile, ohne den Rest neu zu gestalten. Im Test gelingt das gut. Bei der Auflösung und bei Gesichtern hat die KI Schwächen.",
-      "published_at": "2026-12-11T14:20:00+01:00",
-      "collected_at": "2026-12-12T04:17:54+01:00",
-      "verification": "secondary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "9d753020b9d615244c524833247370a6d55905ce12be2cd8784c64ae8b373a5e",
-      "first_seen_at": "2026-12-12T04:17:54+01:00",
-      "last_seen_at": "2026-12-12T20:32:05+01:00"
+      "last_seen_at": "2026-12-13T09:31:39+01:00"
     },
     {
       "id": "8190d71e6bb5e7385655",
@@ -100,7 +80,7 @@
       "collector_note": null,
       "content_hash": "a15daf90efbcc5b789078bffa1d3dc60ba7b8365f969c6ca259274370e0a58b0",
       "first_seen_at": "2026-12-12T20:32:05+01:00",
-      "last_seen_at": "2026-12-12T20:32:05+01:00"
+      "last_seen_at": "2026-12-13T09:31:39+01:00"
     },
     {
       "id": "af82d6bafea5995baf96",
@@ -120,7 +100,7 @@
       "collector_note": null,
       "content_hash": "c8c778076e4cd7502cf0241b573658ccb105b50e58c28185bd2577c75f1d65ee",
       "first_seen_at": "2026-12-12T20:32:05+01:00",
-      "last_seen_at": "2026-12-12T20:32:05+01:00"
+      "last_seen_at": "2026-12-13T09:31:39+01:00"
     },
     {
       "id": "2adb5dff32d66f4217d2",
@@ -140,7 +120,7 @@
       "collector_note": null,
       "content_hash": "c2431542d8979aca01f286c8dd88f509decbe4a568682be2c2da965463be3a19",
       "first_seen_at": "2026-12-12T20:32:05+01:00",
-      "last_seen_at": "2026-12-12T20:32:05+01:00"
+      "last_seen_at": "2026-12-13T09:31:39+01:00"
     },
     {
       "id": "cebeafa6efbd60b932e8",
@@ -160,7 +140,27 @@
       "collector_note": null,
       "content_hash": "0af1e3b387c2ced351ff9b70603bfd718efea6b03963204a5f82e794b48a545a",
       "first_seen_at": "2026-12-12T20:32:05+01:00",
-      "last_seen_at": "2026-12-12T20:32:05+01:00"
+      "last_seen_at": "2026-12-13T09:31:39+01:00"
+    },
+    {
+      "id": "ec18fac9a4d0cbe17d34",
+      "source_id": "heise-ai-news",
+      "source": "heise online – KI-Nachrichten",
+      "source_type": "discovery",
+      "source_url": "https://www.heise.de/hintergrund/openDECTcell-So-haben-wir-Fritz-DECT-Treiber-mit-KI-nachgebaut-11525977.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "category": [
+        "KI & Technologie"
+      ],
+      "title": "heise+ | openDECTcell: So haben wir Fritz’ DECT-Treiber mit KI nachgebaut",
+      "raw_excerpt": "KI-Reverse-Engineering von verschlossener Hardware ist derzeit im Trend. Wir haben den Selbstversuch mit DECT auf Fritzboxen gemacht – der etwas eskaliert ist.",
+      "published_at": "2026-12-08T07:30:00+01:00",
+      "collected_at": "2026-12-08T14:07:14+01:00",
+      "verification": "secondary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "50687eb73b271ad772f429c4ece623dda9626870084c80f0f832f37d4d59b2f5",
+      "first_seen_at": "2026-12-08T14:07:14+01:00",
+      "last_seen_at": "2026-12-13T09:31:39+01:00"
     },
     {
       "id": "d60ca0299e9bea2dc977",
@@ -180,7 +180,7 @@
       "collector_note": null,
       "content_hash": "49d56ca442bba9cbfb37d31707c4c766c2600a9335045c874b3310d21a492ed5",
       "first_seen_at": "2026-12-10T03:55:55+01:00",
-      "last_seen_at": "2026-12-12T20:32:04+01:00"
+      "last_seen_at": "2026-12-13T09:31:38+01:00"
     },
     {
       "id": "0ef6cb8a9cd077a10e02",
@@ -200,7 +200,7 @@
       "collector_note": null,
       "content_hash": "56c3249f60d334e2a0e06eed150515327b55d65b76e224f4bfe94567c2496ecf",
       "first_seen_at": "2026-12-10T18:59:36+01:00",
-      "last_seen_at": "2026-12-12T20:32:04+01:00"
+      "last_seen_at": "2026-12-13T09:31:38+01:00"
     },
     {
       "id": "4e7594b40fe4f4b8f25f",
@@ -220,7 +220,7 @@
       "collector_note": null,
       "content_hash": "0798a22f7a5503ab57f70c21d1926945b5502ac6a2ceda303e4933e1ed244731",
       "first_seen_at": "2026-12-10T18:59:36+01:00",
-      "last_seen_at": "2026-12-12T20:32:04+01:00"
+      "last_seen_at": "2026-12-13T09:31:38+01:00"
     },
     {
       "id": "7020480a629bbab49480",
@@ -240,7 +240,7 @@
       "collector_note": null,
       "content_hash": "7601f659aaff976cb285039340b1af2e33dc390604f230f07cf2ebe8313cc20e",
       "first_seen_at": "2026-12-10T18:59:36+01:00",
-      "last_seen_at": "2026-12-12T20:32:04+01:00"
+      "last_seen_at": "2026-12-13T09:31:38+01:00"
     },
     {
       "id": "c0f9657dbac2fba39c01",
@@ -260,7 +260,7 @@
       "collector_note": null,
       "content_hash": "6d16cf9dc4c614b5b2b61326098a65028bc9c6e2f7f3aa6d732723f9827d9b68",
       "first_seen_at": "2026-12-10T18:59:36+01:00",
-      "last_seen_at": "2026-12-12T20:32:04+01:00"
+      "last_seen_at": "2026-12-13T09:31:38+01:00"
     },
     {
       "id": "207dbf714e05da181ef0",
@@ -280,7 +280,7 @@
       "collector_note": null,
       "content_hash": "086372557956fd6c03a7a30567bc66a3cc84a6a352629b5f66e25552f5c0ea61",
       "first_seen_at": "2026-12-10T18:59:36+01:00",
-      "last_seen_at": "2026-12-12T20:32:04+01:00"
+      "last_seen_at": "2026-12-13T09:31:38+01:00"
     },
     {
       "id": "ed01eb9fe6e49bbe2dbd",
@@ -300,7 +300,7 @@
       "collector_note": null,
       "content_hash": "01c845412e55dd51a3b3c2847213f96f0e4617fba3289d1ba3f9363604e74e11",
       "first_seen_at": "2026-12-10T18:59:36+01:00",
-      "last_seen_at": "2026-12-12T20:32:04+01:00"
+      "last_seen_at": "2026-12-13T09:31:38+01:00"
     },
     {
       "id": "9c7dd2c782bc7318bb52",
@@ -320,7 +320,7 @@
       "collector_note": null,
       "content_hash": "27bfda73f9a379d9ed02125d66024433b6b706a011af78d80ee8833c76f833bf",
       "first_seen_at": "2026-12-11T10:09:28+01:00",
-      "last_seen_at": "2026-12-12T20:32:04+01:00"
+      "last_seen_at": "2026-12-13T09:31:38+01:00"
     },
     {
       "id": "0cacf04b261f2f6990aa",
@@ -340,7 +340,7 @@
       "collector_note": null,
       "content_hash": "f89ebbdb9bc5b65cad3edd793761bf018e87ae11a0eab288def496cf5cd3e4bb",
       "first_seen_at": "2026-12-12T04:17:52+01:00",
-      "last_seen_at": "2026-12-12T20:32:04+01:00"
+      "last_seen_at": "2026-12-13T09:31:38+01:00"
     },
     {
       "id": "3dc1831ab15a40891c82",
@@ -360,7 +360,7 @@
       "collector_note": null,
       "content_hash": "2ddbf4d033b30976b6d99999474c0e5cd8128083ae5b92b5ccaa561a21db6fb7",
       "first_seen_at": "2026-12-12T04:17:52+01:00",
-      "last_seen_at": "2026-12-12T20:32:04+01:00"
+      "last_seen_at": "2026-12-13T09:31:38+01:00"
     },
     {
       "id": "9f19ecdf86ee7f98cb26",
@@ -380,7 +380,7 @@
       "collector_note": null,
       "content_hash": "acddcb3d9dbecf995ef8308e998220c71de215736c030001ead1ead9ec8266fd",
       "first_seen_at": "2026-10-21T22:06:31+02:00",
-      "last_seen_at": "2026-12-12T20:32:03+01:00"
+      "last_seen_at": "2026-12-13T09:31:38+01:00"
     },
     {
       "id": "9753bcb4af007e4bacc7",
@@ -400,7 +400,7 @@
       "collector_note": null,
       "content_hash": "2529e56367266e0bcca88dab75e0b732d4b7ed1ab912fc9c47d930074d920bd5",
       "first_seen_at": "2026-11-05T00:36:43+01:00",
-      "last_seen_at": "2026-12-12T20:32:03+01:00"
+      "last_seen_at": "2026-12-13T09:31:38+01:00"
     },
     {
       "id": "d90249d72f0d99744e7d",
@@ -420,7 +420,7 @@
       "collector_note": null,
       "content_hash": "a1610604516dbbabf9dca4d12c9edba8264fa2864002331821c0f70e8f52a559",
       "first_seen_at": "2026-11-11T00:14:35+01:00",
-      "last_seen_at": "2026-12-12T20:32:03+01:00"
+      "last_seen_at": "2026-12-13T09:31:38+01:00"
     },
     {
       "id": "05af52c6b8f01d5c3ab5",
@@ -440,7 +440,7 @@
       "collector_note": null,
       "content_hash": "4e06e5aaedb85b511ec712900e0e52819f7b947e666efd72f6bade1605a36fae",
       "first_seen_at": "2026-12-03T19:06:07+01:00",
-      "last_seen_at": "2026-12-12T20:32:03+01:00"
+      "last_seen_at": "2026-12-13T09:31:38+01:00"
     },
     {
       "id": "65283c8917ca5d0c3106",
@@ -460,7 +460,107 @@
       "collector_note": null,
       "content_hash": "f8d1489045bb4c10a67968c12cb97d52671798999d372d5da5546691a7335194",
       "first_seen_at": "2026-12-08T02:53:40+01:00",
-      "last_seen_at": "2026-12-12T20:32:03+01:00"
+      "last_seen_at": "2026-12-13T09:31:38+01:00"
+    },
+    {
+      "id": "bbac4cbed31b6d3199d2",
+      "source_id": "bsi-security",
+      "source": "BSI – Cyber- und KI-Sicherheit",
+      "source_type": "primary",
+      "source_url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261203_Umstieg_quantensichere_Kryptografie.html",
+      "category": [
+        "IT Security"
+      ],
+      "title": "BSI rät zu zügigem und konsequentem Umstieg auf quantensichere Kryptografie",
+      "raw_excerpt": "Aufgrund aktueller Entwicklungen im Bereich der KI und Veröffentlichungen von KI-Unternehmen sowie US-amerikanischen Sicherheitsbehörden zu verbreiteten Verschlüsselungsverfahren, raten das BSI und internationale Partnerbehörden zu einem zügigen, konsequenten Umstieg auf quantensichere Kryptografie.",
+      "published_at": "2026-12-03T10:00:00+01:00",
+      "collected_at": "2026-12-03T19:06:06+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "cde23a48d908f7d1e23de300a7288d8ad77fae8fd493ff094622b8f2ffb74619",
+      "first_seen_at": "2026-12-03T19:06:06+01:00",
+      "last_seen_at": "2026-12-13T09:31:37+01:00"
+    },
+    {
+      "id": "131ec8cdb01c4bd9961a",
+      "source_id": "bsi-security",
+      "source": "BSI – Cyber- und KI-Sicherheit",
+      "source_type": "primary",
+      "source_url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261204_NIS2_resiliente-Cybernation.html",
+      "category": [
+        "IT Security"
+      ],
+      "title": "Ein Jahr NIS-2-Umsetzung: Meilenstein auf dem Weg zur resilienten Cybernation Deutschland",
+      "raw_excerpt": "Am 6. Dezember 2025 ist das Gesetz zur Umsetzung der europäischen NIS-2-Richtlinie in Kraft getreten. Das BSI nimmt seither als Aufsichtsbehörde für NIS-2-betroffene Einrichtungen sowie als CISO für die Bundesverwaltung eine Schlüsselposition ein.",
+      "published_at": "2026-12-04T10:00:00+01:00",
+      "collected_at": "2026-12-04T10:39:20+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "4214a1e308fe5ad70c4e08fbe51f5d201ff4d3658b2fc5185dec3fb1007c1f0f",
+      "first_seen_at": "2026-12-04T10:39:20+01:00",
+      "last_seen_at": "2026-12-13T09:31:37+01:00"
+    },
+    {
+      "id": "30fe0454772df77424ad",
+      "source_id": "bsi-security",
+      "source": "BSI – Cyber- und KI-Sicherheit",
+      "source_type": "primary",
+      "source_url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261207_republica-2027_cybernation.html",
+      "category": [
+        "IT Security"
+      ],
+      "title": "BSI und re:publica arbeiten für mehr Cybersicherheit zusammen",
+      "raw_excerpt": "Das Bundesamt für Sicherheit in der Informationstechnik (BSI) und die re:publica machen bei der Cybersicherheit gemeinsame Sache. Das BSI wird 2027 auf der größten Digitalkonferenz Europas das Thema „Cybernation: Wie machen wir die digitale Welt sicherer?“ umsetzen.",
+      "published_at": "2026-12-07T11:00:00+01:00",
+      "collected_at": "2026-12-08T02:53:40+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "33af2c6e638c8baba5164a7c790b0dd51d898faf4e1d2957892cfeeb39b59dd9",
+      "first_seen_at": "2026-12-08T02:53:40+01:00",
+      "last_seen_at": "2026-12-13T09:31:37+01:00"
+    },
+    {
+      "id": "cb4c70a2bbc334a0c162",
+      "source_id": "bsi-security",
+      "source": "BSI – Cyber- und KI-Sicherheit",
+      "source_type": "primary",
+      "source_url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261208_BSI_Thueringen_Kooperation.html",
+      "category": [
+        "IT Security"
+      ],
+      "title": "Cybersicherheit in Bund und Ländern: BSI und Freistaat Thüringen schließen Kooperation",
+      "raw_excerpt": "Das BSI und der Freistaat Thüringen haben sich auf gemeinsame Kooperationsmaßnahmen im Bereich Cyber- und Informationssicherheit verständigt.",
+      "published_at": "2026-12-08T11:00:00+01:00",
+      "collected_at": "2026-12-09T01:06:32+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "8338e970fdc1c08add154683b022cc485af2178920f6e9e6664717a584a5c383",
+      "first_seen_at": "2026-12-09T01:06:32+01:00",
+      "last_seen_at": "2026-12-13T09:31:37+01:00"
+    },
+    {
+      "id": "0c6d498cc57b9b92a465",
+      "source_id": "bsi-security",
+      "source": "BSI – Cyber- und KI-Sicherheit",
+      "source_type": "primary",
+      "source_url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261209_BSI_NRW_Kooperation.html",
+      "category": [
+        "IT Security"
+      ],
+      "title": "Cybersicherheit in Bund und Ländern: BSI und Nordrhein-Westfalen vereinbaren Kooperation",
+      "raw_excerpt": "Das BSI und das Land Nordrhein-Westfalen vertiefen ihre Zusammenarbeit in der Cyber- und Informationssicherheit. Dazu wurde eine gemeinsame Kooperationsvereinbarung unterzeichnet.",
+      "published_at": "2026-12-09T10:00:00+01:00",
+      "collected_at": "2026-12-10T03:55:54+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "c3e9882e24808f1febfd47cf5319b597b7d1360257a2f40e485e8985d735e0f3",
+      "first_seen_at": "2026-12-10T03:55:54+01:00",
+      "last_seen_at": "2026-12-13T09:31:37+01:00"
     },
     {
       "id": "88f58a85a512c3448224",
@@ -480,7 +580,7 @@
       "collector_note": null,
       "content_hash": "a8c2eddd25883736d8793cfe4651c083e74f58ec40e8d87139ba54391f5c1c9b",
       "first_seen_at": "2026-12-09T01:06:28+01:00",
-      "last_seen_at": "2026-12-12T20:32:02+01:00"
+      "last_seen_at": "2026-12-13T09:31:34+01:00"
     },
     {
       "id": "2dfed1eb884bd2df3696",
@@ -500,7 +600,7 @@
       "collector_note": null,
       "content_hash": "f323715c7dd585ee6d10e795172c7312ea0a782d248bb2d25890e5add8cf979d",
       "first_seen_at": "2026-12-07T12:26:56+01:00",
-      "last_seen_at": "2026-12-12T20:32:00+01:00"
+      "last_seen_at": "2026-12-13T09:31:33+01:00"
     },
     {
       "id": "e2ef77a82aa0c8ae3dc4",
@@ -520,7 +620,7 @@
       "collector_note": null,
       "content_hash": "e8171e02a46b914ffa3f6f7c78aa7b0582e2785b0d2ec9ae29f045f104694241",
       "first_seen_at": "2026-12-10T18:59:26+01:00",
-      "last_seen_at": "2026-12-12T20:31:54+01:00"
+      "last_seen_at": "2026-12-13T09:31:29+01:00"
     },
     {
       "id": "a70fea6f1ad9e1026b52",
@@ -540,7 +640,7 @@
       "collector_note": null,
       "content_hash": "53c8463095602d08a087ac6d8f15e743c5b518897b7c55dd300ddaa6a51566e9",
       "first_seen_at": "2026-12-12T04:17:38+01:00",
-      "last_seen_at": "2026-12-12T20:31:53+01:00"
+      "last_seen_at": "2026-12-13T09:31:29+01:00"
     },
     {
       "id": "d3b508e80f5e5bf8221c",
@@ -560,7 +660,7 @@
       "collector_note": null,
       "content_hash": "7c7bd72185458d93d189a93f14d4a95716f1abf204ac7085dfdffdedc4e1cbf3",
       "first_seen_at": "2026-11-18T14:53:58+01:00",
-      "last_seen_at": "2026-12-12T20:31:52+01:00"
+      "last_seen_at": "2026-12-13T09:31:27+01:00"
     },
     {
       "id": "bce64ed7b4356fd7c8f5",
@@ -580,7 +680,7 @@
       "collector_note": null,
       "content_hash": "37af30d5923dc8b8c0d75eb0eea69ec6813dd4b509ad59e5e55d6dc97ebd087b",
       "first_seen_at": "2026-11-20T12:31:33+01:00",
-      "last_seen_at": "2026-12-12T20:31:51+01:00"
+      "last_seen_at": "2026-12-13T09:31:27+01:00"
     },
     {
       "id": "597b78a19132d5583469",
@@ -600,7 +700,7 @@
       "collector_note": null,
       "content_hash": "75410a66128f01291d99339cf07f7bd4c9556e4ea8599a0fc8d41f5a06c2deea",
       "first_seen_at": "2026-12-01T20:07:49+01:00",
-      "last_seen_at": "2026-12-12T20:31:49+01:00"
+      "last_seen_at": "2026-12-13T09:31:26+01:00"
     },
     {
       "id": "7365bb7acada7091a3af",
@@ -620,7 +720,7 @@
       "collector_note": null,
       "content_hash": "a0a792e8d749446b461ab60a70fd488545d8ae57a569485444b73016d61828b5",
       "first_seen_at": "2026-12-03T19:05:59+01:00",
-      "last_seen_at": "2026-12-12T20:31:48+01:00"
+      "last_seen_at": "2026-12-13T09:31:25+01:00"
     },
     {
       "id": "0eece38cbfdf406fd228",
@@ -640,7 +740,7 @@
       "collector_note": null,
       "content_hash": "dd38d54f96b65c2d4fe94a6477a53d6d47df3834f58c3912654a93fbdd7b0cf9",
       "first_seen_at": "2026-12-10T03:55:38+01:00",
-      "last_seen_at": "2026-12-12T20:31:46+01:00"
+      "last_seen_at": "2026-12-13T09:31:24+01:00"
     },
     {
       "id": "a040a605831fc73b948d",
@@ -660,7 +760,7 @@
       "collector_note": null,
       "content_hash": "fc07aac550bd5cafdd1981f70eeff966ea574ffcc74f407f46704b41e02556e9",
       "first_seen_at": "2026-12-10T03:55:37+01:00",
-      "last_seen_at": "2026-12-12T20:31:46+01:00"
+      "last_seen_at": "2026-12-13T09:31:23+01:00"
     },
     {
       "id": "8b2b0d43ff4e87f4a4eb",
@@ -680,7 +780,7 @@
       "collector_note": null,
       "content_hash": "0a827d1eaa80ca3ffc5652bdb42378ab98c13ce5911d4359fccacc59fe7e4d8c",
       "first_seen_at": "2026-11-30T12:29:01+01:00",
-      "last_seen_at": "2026-12-12T20:31:32+01:00"
+      "last_seen_at": "2026-12-13T09:31:20+01:00"
     },
     {
       "id": "a8a1ccad6536f3ca1efc",
@@ -700,7 +800,7 @@
       "collector_note": null,
       "content_hash": "fde148ad02e46da146b1d9dd7feab7a0f4b64897ba31bc23eaf7657ede4331df",
       "first_seen_at": "2026-11-25T16:31:25+01:00",
-      "last_seen_at": "2026-12-12T20:31:31+01:00"
+      "last_seen_at": "2026-12-13T09:31:19+01:00"
     },
     {
       "id": "94712827be08514764e7",
@@ -720,7 +820,7 @@
       "collector_note": null,
       "content_hash": "f222d30b97d96e1f0f974c03a5aeb4919df8696f53abd16297360b41520e531f",
       "first_seen_at": "2026-11-25T16:31:24+01:00",
-      "last_seen_at": "2026-12-12T20:31:29+01:00"
+      "last_seen_at": "2026-12-13T09:31:18+01:00"
     },
     {
       "id": "108ed0245f1faf54d662",
@@ -740,7 +840,7 @@
       "collector_note": null,
       "content_hash": "5b5fe0d36a1968e19364d3e03eea3e8310d5982dbd240d47874b1c3b17e84289",
       "first_seen_at": "2026-12-10T18:59:11+01:00",
-      "last_seen_at": "2026-12-12T20:31:28+01:00"
+      "last_seen_at": "2026-12-13T09:31:17+01:00"
     },
     {
       "id": "3da36546586f7dd5ca01",
@@ -760,7 +860,7 @@
       "collector_note": null,
       "content_hash": "46d43a78d22971db64a9636353f4bbeaa1c84b8b131af2b2551ca20a1623fdc3",
       "first_seen_at": "2026-10-21T12:04:28+02:00",
-      "last_seen_at": "2026-12-12T20:31:27+01:00"
+      "last_seen_at": "2026-12-13T09:31:16+01:00"
     },
     {
       "id": "831172ac684ef777d90d",
@@ -780,7 +880,7 @@
       "collector_note": null,
       "content_hash": "af30522180fdbe2d072debed951d5fe0ff884ad2dfa9617bef105596d9d01d53",
       "first_seen_at": "2026-09-22T16:23:11+02:00",
-      "last_seen_at": "2026-12-12T20:31:26+01:00"
+      "last_seen_at": "2026-12-13T09:31:15+01:00"
     },
     {
       "id": "dea64143d9e83b841be7",
@@ -800,7 +900,7 @@
       "collector_note": null,
       "content_hash": "eaafd053db0276d0975d687dfd08e3fe6dc485b859bc1291f00cb9eb064fd945",
       "first_seen_at": "2026-11-30T12:28:55+01:00",
-      "last_seen_at": "2026-12-12T20:31:25+01:00"
+      "last_seen_at": "2026-12-13T09:31:14+01:00"
     },
     {
       "id": "39c9ece875fd8afc24b9",
@@ -820,7 +920,7 @@
       "collector_note": null,
       "content_hash": "ca2e0dabab058ed0e0547d7bbc04ea3f28dadb6bcdb147e2ab17bc15d45f5887",
       "first_seen_at": "2026-10-28T16:58:35+01:00",
-      "last_seen_at": "2026-12-12T20:31:21+01:00"
+      "last_seen_at": "2026-12-13T09:31:11+01:00"
     },
     {
       "id": "1358bf8b3ecae0d2456d",
@@ -840,7 +940,7 @@
       "collector_note": null,
       "content_hash": "0b525f14515e5e48103c8aa834271c48242f54e083821696caccde30c424f0b7",
       "first_seen_at": "2026-10-28T16:58:32+01:00",
-      "last_seen_at": "2026-12-12T20:31:20+01:00"
+      "last_seen_at": "2026-12-13T09:31:10+01:00"
     },
     {
       "id": "dd17ab51cb8e29cb102a",
@@ -860,7 +960,7 @@
       "collector_note": null,
       "content_hash": "4d8bfae656fad9f7b2ca8cccafa5247b5350a871d371ad5d54504cd99398f0cc",
       "first_seen_at": "2026-10-28T16:58:34+01:00",
-      "last_seen_at": "2026-12-12T20:31:19+01:00"
+      "last_seen_at": "2026-12-13T09:31:08+01:00"
     },
     {
       "id": "299bc3455f13fc48bf13",
@@ -880,7 +980,7 @@
       "status": "ok",
       "content_hash": "811ac302c3193eb1b1ab9371558f9eff4f60aa642f2679335f729c77f8d6d3dd",
       "first_seen_at": "2026-09-14T18:58:54+02:00",
-      "last_seen_at": "2026-12-12T20:31:13+01:00",
+      "last_seen_at": "2026-12-13T09:31:02+01:00",
       "collector_note": null
     },
     {
@@ -901,7 +1001,7 @@
       "status": "ok",
       "content_hash": "a9b348baabb63f3a36168e3506b408dea00ffbc0e6fc27353e27dd69cfd8d3bf",
       "first_seen_at": "2026-09-14T18:58:54+02:00",
-      "last_seen_at": "2026-12-12T20:31:12+01:00",
+      "last_seen_at": "2026-12-13T09:31:02+01:00",
       "collector_note": null
     },
     {
@@ -916,13 +1016,13 @@
       "title": "AI Act – konsolidierte Fassung 2026-07-27",
       "raw_excerpt": "Aktuelle konsolidierte Fassung der Regulation (EU) 2024/1689 (Artificial Intelligence Act). Stand: 2026-07-27.",
       "published_at": "2026-07-27",
-      "collected_at": "2026-12-12T20:31:11+01:00",
+      "collected_at": "2026-12-13T09:31:01+01:00",
       "verification": "primary",
       "status": "ok",
       "collector_note": null,
       "content_hash": "ed4a9d3330cafe5c922a278159f2a5379789d35caf18fbba77966ea05c9199a3",
-      "first_seen_at": "2026-12-12T20:31:11+01:00",
-      "last_seen_at": "2026-12-12T20:31:11+01:00"
+      "first_seen_at": "2026-12-13T09:31:01+01:00",
+      "last_seen_at": "2026-12-13T09:31:01+01:00"
     },
     {
       "id": "d4132fd01e61d7cdcda5",
@@ -942,7 +1042,7 @@
       "status": "ok",
       "content_hash": "dfdf26c2a0b7379d5d27025a4f73a62a42f3c544ff23ba761135d6587bbdcf37",
       "first_seen_at": "2026-11-06T18:55:23+01:00",
-      "last_seen_at": "2026-12-12T20:31:09+01:00",
+      "last_seen_at": "2026-12-13T09:31:00+01:00",
       "collector_note": null
     },
     {
@@ -963,7 +1063,7 @@
       "status": "ok",
       "content_hash": "a77ec68a4fed1ee69b2e5c8e9d517b0d4baff0c07612dc31757701e0d813fae4",
       "first_seen_at": "2026-11-16T21:57:50+01:00",
-      "last_seen_at": "2026-12-12T20:31:09+01:00",
+      "last_seen_at": "2026-12-13T09:31:00+01:00",
       "collector_note": null
     },
     {
@@ -984,7 +1084,7 @@
       "status": "ok",
       "content_hash": "f4b013d5fcf436dfd1b2989b090ffd6d65b772717383bd272cd16d2b0db6e9ed",
       "first_seen_at": "2026-11-24T01:46:52+01:00",
-      "last_seen_at": "2026-12-12T20:31:09+01:00",
+      "last_seen_at": "2026-12-13T09:30:59+01:00",
       "collector_note": null
     },
     {
@@ -1005,7 +1105,7 @@
       "status": "ok",
       "content_hash": "a0b9855e002276bcd4cb5a26e26d4a36438f55adf3444365cb2516d9bd35d8b8",
       "first_seen_at": "2026-12-03T19:05:22+01:00",
-      "last_seen_at": "2026-12-12T20:31:08+01:00",
+      "last_seen_at": "2026-12-13T09:30:59+01:00",
       "collector_note": null
     },
     {
@@ -1026,7 +1126,7 @@
       "status": "ok",
       "content_hash": "f6342e8d9de4653d171148bbf3699b67844fba29607f607d64575ac3691c9844",
       "first_seen_at": "2026-12-04T19:59:50+01:00",
-      "last_seen_at": "2026-12-12T20:31:08+01:00",
+      "last_seen_at": "2026-12-13T09:30:59+01:00",
       "collector_note": null
     },
     {
@@ -1047,7 +1147,7 @@
       "status": "ok",
       "content_hash": "5b1a2a8b8b79ba518c94b13247e6f2baad1b66fd419b71530a2f2962642a6cc2",
       "first_seen_at": "2026-12-12T04:17:04+01:00",
-      "last_seen_at": "2026-12-12T20:31:08+01:00",
+      "last_seen_at": "2026-12-13T09:30:59+01:00",
       "collector_note": null
     },
     {
@@ -1068,7 +1168,7 @@
       "status": "ok",
       "content_hash": "2adce69ab2ad064ab7d0d5e4c37c8459642f465c380fd74168a3f948e4e9027e",
       "first_seen_at": "2026-09-15T10:43:59+02:00",
-      "last_seen_at": "2026-12-12T20:31:08+01:00",
+      "last_seen_at": "2026-12-13T09:30:59+01:00",
       "collector_note": null
     },
     {
@@ -1089,8 +1189,28 @@
       "status": "ok",
       "content_hash": "6964d2a6e825efe24a090875b524221a191b37acacf014c6a4535031cae41c00",
       "first_seen_at": "2026-09-15T10:43:58+02:00",
-      "last_seen_at": "2026-12-12T20:31:08+01:00",
+      "last_seen_at": "2026-12-13T09:30:59+01:00",
       "collector_note": null
+    },
+    {
+      "id": "e12e43087d869e371f9a",
+      "source_id": "heise-ai-news",
+      "source": "heise online – KI-Nachrichten",
+      "source_type": "discovery",
+      "source_url": "https://www.heise.de/tests/Googles-Nano-Banana-3-im-Test-Bilder-gezielt-veraendern-11556904.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "category": [
+        "KI & Technologie"
+      ],
+      "title": "heise+ | Googles Nano Banana 3 im Test: Bilder gezielt verändern",
+      "raw_excerpt": "Nano Banana 3 bearbeitet einzelne Bildteile, ohne den Rest neu zu gestalten. Im Test gelingt das gut. Bei der Auflösung und bei Gesichtern hat die KI Schwächen.",
+      "published_at": "2026-12-11T14:20:00+01:00",
+      "collected_at": "2026-12-12T04:17:54+01:00",
+      "verification": "secondary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "9d753020b9d615244c524833247370a6d55905ce12be2cd8784c64ae8b373a5e",
+      "first_seen_at": "2026-12-12T04:17:54+01:00",
+      "last_seen_at": "2026-12-12T20:32:05+01:00"
     },
     {
       "id": "6638255b59280e8a7e62",
@@ -1171,106 +1291,6 @@
       "content_hash": "c5a6a2fce148db268858c353f350dc49f6fcce79498e7e37cee8f53400be13e7",
       "first_seen_at": "2026-12-12T04:17:54+01:00",
       "last_seen_at": "2026-12-12T04:17:54+01:00"
-    },
-    {
-      "id": "bbac4cbed31b6d3199d2",
-      "source_id": "bsi-security",
-      "source": "BSI – Cyber- und KI-Sicherheit",
-      "source_type": "primary",
-      "source_url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261203_Umstieg_quantensichere_Kryptografie.html",
-      "category": [
-        "IT Security"
-      ],
-      "title": "BSI rät zu zügigem und konsequentem Umstieg auf quantensichere Kryptografie",
-      "raw_excerpt": "Aufgrund aktueller Entwicklungen im Bereich der KI und Veröffentlichungen von KI-Unternehmen sowie US-amerikanischen Sicherheitsbehörden zu verbreiteten Verschlüsselungsverfahren, raten das BSI und internationale Partnerbehörden zu einem zügigen, konsequenten Umstieg auf quantensichere Kryptografie.",
-      "published_at": "2026-12-03T10:00:00+01:00",
-      "collected_at": "2026-12-03T19:06:06+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "cde23a48d908f7d1e23de300a7288d8ad77fae8fd493ff094622b8f2ffb74619",
-      "first_seen_at": "2026-12-03T19:06:06+01:00",
-      "last_seen_at": "2026-12-12T04:17:51+01:00"
-    },
-    {
-      "id": "131ec8cdb01c4bd9961a",
-      "source_id": "bsi-security",
-      "source": "BSI – Cyber- und KI-Sicherheit",
-      "source_type": "primary",
-      "source_url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261204_NIS2_resiliente-Cybernation.html",
-      "category": [
-        "IT Security"
-      ],
-      "title": "Ein Jahr NIS-2-Umsetzung: Meilenstein auf dem Weg zur resilienten Cybernation Deutschland",
-      "raw_excerpt": "Am 6. Dezember 2025 ist das Gesetz zur Umsetzung der europäischen NIS-2-Richtlinie in Kraft getreten. Das BSI nimmt seither als Aufsichtsbehörde für NIS-2-betroffene Einrichtungen sowie als CISO für die Bundesverwaltung eine Schlüsselposition ein.",
-      "published_at": "2026-12-04T10:00:00+01:00",
-      "collected_at": "2026-12-04T10:39:20+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "4214a1e308fe5ad70c4e08fbe51f5d201ff4d3658b2fc5185dec3fb1007c1f0f",
-      "first_seen_at": "2026-12-04T10:39:20+01:00",
-      "last_seen_at": "2026-12-12T04:17:51+01:00"
-    },
-    {
-      "id": "30fe0454772df77424ad",
-      "source_id": "bsi-security",
-      "source": "BSI – Cyber- und KI-Sicherheit",
-      "source_type": "primary",
-      "source_url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261207_republica-2027_cybernation.html",
-      "category": [
-        "IT Security"
-      ],
-      "title": "BSI und re:publica arbeiten für mehr Cybersicherheit zusammen",
-      "raw_excerpt": "Das Bundesamt für Sicherheit in der Informationstechnik (BSI) und die re:publica machen bei der Cybersicherheit gemeinsame Sache. Das BSI wird 2027 auf der größten Digitalkonferenz Europas das Thema „Cybernation: Wie machen wir die digitale Welt sicherer?“ umsetzen.",
-      "published_at": "2026-12-07T11:00:00+01:00",
-      "collected_at": "2026-12-08T02:53:40+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "33af2c6e638c8baba5164a7c790b0dd51d898faf4e1d2957892cfeeb39b59dd9",
-      "first_seen_at": "2026-12-08T02:53:40+01:00",
-      "last_seen_at": "2026-12-12T04:17:51+01:00"
-    },
-    {
-      "id": "cb4c70a2bbc334a0c162",
-      "source_id": "bsi-security",
-      "source": "BSI – Cyber- und KI-Sicherheit",
-      "source_type": "primary",
-      "source_url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261208_BSI_Thueringen_Kooperation.html",
-      "category": [
-        "IT Security"
-      ],
-      "title": "Cybersicherheit in Bund und Ländern: BSI und Freistaat Thüringen schließen Kooperation",
-      "raw_excerpt": "Das BSI und der Freistaat Thüringen haben sich auf gemeinsame Kooperationsmaßnahmen im Bereich Cyber- und Informationssicherheit verständigt.",
-      "published_at": "2026-12-08T11:00:00+01:00",
-      "collected_at": "2026-12-09T01:06:32+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "8338e970fdc1c08add154683b022cc485af2178920f6e9e6664717a584a5c383",
-      "first_seen_at": "2026-12-09T01:06:32+01:00",
-      "last_seen_at": "2026-12-12T04:17:51+01:00"
-    },
-    {
-      "id": "0c6d498cc57b9b92a465",
-      "source_id": "bsi-security",
-      "source": "BSI – Cyber- und KI-Sicherheit",
-      "source_type": "primary",
-      "source_url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261209_BSI_NRW_Kooperation.html",
-      "category": [
-        "IT Security"
-      ],
-      "title": "Cybersicherheit in Bund und Ländern: BSI und Nordrhein-Westfalen vereinbaren Kooperation",
-      "raw_excerpt": "Das BSI und das Land Nordrhein-Westfalen vertiefen ihre Zusammenarbeit in der Cyber- und Informationssicherheit. Dazu wurde eine gemeinsame Kooperationsvereinbarung unterzeichnet.",
-      "published_at": "2026-12-09T10:00:00+01:00",
-      "collected_at": "2026-12-10T03:55:54+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "c3e9882e24808f1febfd47cf5319b597b7d1360257a2f40e485e8985d735e0f3",
-      "first_seen_at": "2026-12-10T03:55:54+01:00",
-      "last_seen_at": "2026-12-12T04:17:51+01:00"
     },
     {
       "id": "b0e8f154c8ce578e9946",
@@ -2490,26 +2510,6 @@
       "status": "ok",
       "collector_note": null,
       "content_hash": "973b73cf25e2296def01c8d7cfac2e24e15a4d1e10fd390fac0adaf7a911194f",
-      "first_seen_at": "2026-12-08T14:07:14+01:00",
-      "last_seen_at": "2026-12-08T14:07:14+01:00"
-    },
-    {
-      "id": "ec18fac9a4d0cbe17d34",
-      "source_id": "heise-ai-news",
-      "source": "heise online – KI-Nachrichten",
-      "source_type": "discovery",
-      "source_url": "https://www.heise.de/hintergrund/openDECTcell-So-haben-wir-Fritz-DECT-Treiber-mit-KI-nachgebaut-11525977.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "category": [
-        "KI & Technologie"
-      ],
-      "title": "heise+ | openDECTcell: So haben wir Fritz’ DECT-Treiber mit KI nachgebaut",
-      "raw_excerpt": "KI-Reverse-Engineering von verschlossener Hardware ist derzeit im Trend. Wir haben den Selbstversuch mit DECT auf Fritzboxen gemacht – der etwas eskaliert ist.",
-      "published_at": "2026-12-08T07:30:00+01:00",
-      "collected_at": "2026-12-08T14:07:14+01:00",
-      "verification": "secondary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "50687eb73b271ad772f429c4ece623dda9626870084c80f0f832f37d4d59b2f5",
       "first_seen_at": "2026-12-08T14:07:14+01:00",
       "last_seen_at": "2026-12-08T14:07:14+01:00"
     },
@@ -21552,84 +21552,84 @@
       "name": "European Commission – AI Act / AI Office",
       "type": "core",
       "status": "ok",
-      "last_update": "2026-12-12T20:31:09+01:00",
+      "last_update": "2026-12-13T09:31:00+01:00",
       "items_found": 8
     },
     {
       "name": "EUR-Lex – Regulation (EU) 2024/1689",
       "type": "core",
       "status": "ok",
-      "last_update": "2026-12-12T20:31:11+01:00",
+      "last_update": "2026-12-13T09:31:01+01:00",
       "items_found": 1
     },
     {
       "name": "European Data Protection Board",
       "type": "core",
       "status": "ok",
-      "last_update": "2026-12-12T20:31:12+01:00",
+      "last_update": "2026-12-13T09:31:02+01:00",
       "items_found": 1
     },
     {
       "name": "Datenschutzkonferenz",
       "type": "core",
       "status": "ok",
-      "last_update": "2026-12-12T20:31:13+01:00",
+      "last_update": "2026-12-13T09:31:02+01:00",
       "items_found": 1
     },
     {
       "name": "PMI – Artificial Intelligence",
       "type": "optional",
       "status": "failed",
-      "last_update": "2026-12-12T20:31:13+01:00",
+      "last_update": "2026-12-13T09:31:03+01:00",
       "note": "403 Client Error: Forbidden for url: https://www.pmi.org/blog?userTagIDSort=11122"
     },
     {
       "name": "GPM – Aktuelles und Blog",
       "type": "core",
       "status": "ok",
-      "last_update": "2026-12-12T20:31:32+01:00",
+      "last_update": "2026-12-13T09:31:20+01:00",
       "items_found": 10
     },
     {
       "name": "APM – News and Blog",
       "type": "core",
       "status": "ok",
-      "last_update": "2026-12-12T20:32:02+01:00",
+      "last_update": "2026-12-13T09:31:34+01:00",
       "items_found": 10
     },
     {
       "name": "BSI – Cyber- und KI-Sicherheit",
       "type": "optional",
-      "status": "failed",
-      "last_update": "2026-12-12T20:32:03+01:00",
-      "note": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      "status": "ok",
+      "last_update": "2026-12-13T09:31:37+01:00",
+      "items_found": 5
     },
     {
       "name": "ENISA – Cyber- und KI-Sicherheit",
       "type": "optional",
       "status": "ok",
-      "last_update": "2026-12-12T20:32:03+01:00",
+      "last_update": "2026-12-13T09:31:38+01:00",
       "items_found": 5
     },
     {
       "name": "OpenAI – News",
       "type": "optional",
       "status": "ok",
-      "last_update": "2026-12-12T20:32:04+01:00",
+      "last_update": "2026-12-13T09:31:38+01:00",
       "items_found": 5
     },
     {
       "name": "Google – AI Blog",
       "type": "optional",
       "status": "ok",
-      "last_update": "2026-12-12T20:32:04+01:00",
+      "last_update": "2026-12-13T09:31:38+01:00",
       "items_found": 5
     },
     {
       "name": "heise online – KI-Nachrichten",
       "type": "optional",
       "status": "ok",
-      "last_update": "2026-12-12T20:32:05+01:00",
+      "last_update": "2026-12-13T09:31:39+01:00",
       "items_found": 8
     }
   ]
