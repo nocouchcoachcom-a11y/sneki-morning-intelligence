@@ -1,7 +1,1097 @@
 {
   "schema_version": "1.0",
-  "collected_at": "2026-12-14T01:47:55+01:00",
+  "collected_at": "2026-12-14T16:34:18+01:00",
   "items": [
+    {
+      "id": "4d66af50cc81d026c31c",
+      "source_id": "heise-ai-news",
+      "source": "heise online – KI-Nachrichten",
+      "source_type": "discovery",
+      "source_url": "https://www.heise.de/news/Trainium3SR-Graviton5-und-Nitro-v7-AWS-erweitert-Chip-und-Instanzpalette-11560083.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "category": [
+        "KI & Technologie"
+      ],
+      "title": "AWS testet den Antwortturbo: Bis zu 2200 Token pro Sekunde bei Ergo",
+      "raw_excerpt": "Ein Zusatzchip für schnellere KI-Antworten, sechs weitere Graviton5-Instanzen und die siebte Nitro-Generation: AWS baut seine eigenen Chipfamilien aus.",
+      "published_at": "2026-12-14T15:07:00+01:00",
+      "collected_at": "2026-12-14T16:34:18+01:00",
+      "verification": "secondary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "13bb56f5f85331811252c2b5c666fb5417758b541cd7729957a7a6db259d212d",
+      "first_seen_at": "2026-12-14T16:34:18+01:00",
+      "last_seen_at": "2026-12-14T16:34:18+01:00"
+    },
+    {
+      "id": "e7472e05c3c7699dbee1",
+      "source_id": "heise-ai-news",
+      "source": "heise online – KI-Nachrichten",
+      "source_type": "discovery",
+      "source_url": "https://www.heise.de/hintergrund/Green-IT-in-der-Praxis-Messen-Architektur-und-Cloud-Betrieb-optimieren-11552822.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "category": [
+        "KI & Technologie"
+      ],
+      "title": "heise+ | Green IT in der Praxis: Messen, Architektur und Cloud-Betrieb optimieren",
+      "raw_excerpt": "Vom Messen über Architekturentscheidungen und Cloud-Betrieb bis zur generativen KI: Wie Softwarearchitekten Energieeffizienz als Qualitätsziel verankern können.",
+      "published_at": "2026-12-14T15:00:00+01:00",
+      "collected_at": "2026-12-14T16:34:18+01:00",
+      "verification": "secondary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "d1afbe525d4381b789d5134c73a8e7221638cf267d0bfae9a00d27b15055e75e",
+      "first_seen_at": "2026-12-14T16:34:18+01:00",
+      "last_seen_at": "2026-12-14T16:34:18+01:00"
+    },
+    {
+      "id": "9df0b18da902613f3642",
+      "source_id": "heise-ai-news",
+      "source": "heise online – KI-Nachrichten",
+      "source_type": "discovery",
+      "source_url": "https://www.heise.de/news/KI-Update-kompakt-GPT-6-3-Astra-Nano-Banana-3-Claude-Duet-Telekom-11557891.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "category": [
+        "KI & Technologie"
+      ],
+      "title": "KI-Update kompakt: GPT-6.3 Astra, Nano Banana 3, Claude Duet, Telekom",
+      "raw_excerpt": "Das „KI-Update“ liefert drei mal pro Woche eine Zusammenfassung der wichtigsten KI-Entwicklungen.",
+      "published_at": "2026-12-14T15:00:00+01:00",
+      "collected_at": "2026-12-14T16:34:18+01:00",
+      "verification": "secondary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "5748428498e506a6c6ed65dda7902b3164b4fe1ac8cb7ca1569841b72aa9b9f2",
+      "first_seen_at": "2026-12-14T16:34:18+01:00",
+      "last_seen_at": "2026-12-14T16:34:18+01:00"
+    },
+    {
+      "id": "eb9e41c1f735c38ad088",
+      "source_id": "heise-ai-news",
+      "source": "heise online – KI-Nachrichten",
+      "source_type": "discovery",
+      "source_url": "https://www.heise.de/news/AWS-sucht-Schlupfloecher-in-den-Regeln-fuer-KI-Agenten-11559764.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "category": [
+        "KI & Technologie"
+      ],
+      "title": "AWS sucht Schlupflöcher in den Regeln für KI-Agenten",
+      "raw_excerpt": "Mit Greenlight will AWS Regeln für KI-Agenten vor dem Einsatz mathematisch prüfen. Zudem erhalten Agenten eigene Identitäten in IAM.",
+      "published_at": "2026-12-14T12:33:00+01:00",
+      "collected_at": "2026-12-14T16:34:18+01:00",
+      "verification": "secondary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "79226bde8ff544b8fd10db3ed2cb07f6eab401102c313e5d44b3e79d80ff0466",
+      "first_seen_at": "2026-12-14T16:34:18+01:00",
+      "last_seen_at": "2026-12-14T16:34:18+01:00"
+    },
+    {
+      "id": "7ff48a365377f9827314",
+      "source_id": "heise-ai-news",
+      "source": "heise online – KI-Nachrichten",
+      "source_type": "discovery",
+      "source_url": "https://www.heise.de/meinung/Kommentar-Agentensturm-auf-Europa-11558236.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "category": [
+        "KI & Technologie"
+      ],
+      "title": "Kommentar: Agentensturm auf Europa",
+      "raw_excerpt": "Meta, OpenAI und Mistral bringen ihre KI-Agenten nach Europa. Lieber noch nicht abhängig machen, meint Kornelius Kindermann",
+      "published_at": "2026-12-14T10:20:00+01:00",
+      "collected_at": "2026-12-14T16:34:18+01:00",
+      "verification": "secondary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "6d3e0482b2fdab16ef8b9e15dc061a4756c79ad727327dde560fe65cda1d3e5f",
+      "first_seen_at": "2026-12-14T16:34:18+01:00",
+      "last_seen_at": "2026-12-14T16:34:18+01:00"
+    },
+    {
+      "id": "5674e661dc8dfa12e405",
+      "source_id": "heise-ai-news",
+      "source": "heise online – KI-Nachrichten",
+      "source_type": "discovery",
+      "source_url": "https://www.heise.de/news/Ueberwachungsgesetz-Weitere-Beschwerde-gegen-NRW-Verfassungsschutzgesetz-11558246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "category": [
+        "KI & Technologie"
+      ],
+      "title": "Digitalcourage klagt gegen Überwachungsgesetz in NRW",
+      "raw_excerpt": "Digitalcourage klagt gegen das Verfassungsschutzgesetz in NRW, das Zugriff auf private Überwachungskameras, KI-gestützte Datenanalyse und mehr erlaubt.",
+      "published_at": "2026-12-14T08:00:00+01:00",
+      "collected_at": "2026-12-14T16:34:18+01:00",
+      "verification": "secondary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "6810fe0ce54ed0247d9b9efa8878b7498ebbefec4da1b7bf12ebec2c3a752054",
+      "first_seen_at": "2026-12-14T16:34:18+01:00",
+      "last_seen_at": "2026-12-14T16:34:18+01:00"
+    },
+    {
+      "id": "b015cb0f2df5a50e0d26",
+      "source_id": "heise-ai-news",
+      "source": "heise online – KI-Nachrichten",
+      "source_type": "discovery",
+      "source_url": "https://www.heise.de/news/Telekom-uebersetzt-Handytelefonate-live-per-KI-bis-Juni-2027-gratis-11558889.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "category": [
+        "KI & Technologie"
+      ],
+      "title": "Telekom übersetzt Handytelefonate live per KI, bis Juni 2027 gratis",
+      "raw_excerpt": "So etwas gibt es bislang nur in Südkorea: Bei der Telekom kann man ab Dienstag einen KI-Assistenten buchen, der Telefonate live übersetzt und mehr kann.",
+      "published_at": "2026-12-14T06:55:00+01:00",
+      "collected_at": "2026-12-14T16:34:18+01:00",
+      "verification": "secondary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "7f2a49e550e073611d4ea7124f6dde5bb275f53f2313e1e7c1fc39ea3f4aa8dd",
+      "first_seen_at": "2026-12-14T16:34:18+01:00",
+      "last_seen_at": "2026-12-14T16:34:18+01:00"
+    },
+    {
+      "id": "c8b50f1a0006e7fde0fc",
+      "source_id": "heise-ai-news",
+      "source": "heise online – KI-Nachrichten",
+      "source_type": "discovery",
+      "source_url": "https://www.heise.de/news/Montag-OpenAI-Boersengang-2027-trotz-Umsatzbremse-Kiew-Strategiespiel-per-KI-11558885.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "category": [
+        "KI & Technologie"
+      ],
+      "title": "Montag: OpenAI-Börsengang 2027 trotz Umsatzbremse, Kiew-Strategiespiel per KI",
+      "raw_excerpt": "IPO des KI-Vorreiters wohl 2027 + Ukraine-Simulation mit Claude Code + WhatsApp-Bildqualität per Abo + Windows-Updates und -Probleme + Wikileaks wird 20 Jahre",
+      "published_at": "2026-12-14T06:15:00+01:00",
+      "collected_at": "2026-12-14T16:34:18+01:00",
+      "verification": "secondary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "c62cc6a23260ec1fcee9091f8f9f10010f9a97bedef12b11a2a8e3c2e6a7545f",
+      "first_seen_at": "2026-12-14T16:34:18+01:00",
+      "last_seen_at": "2026-12-14T16:34:18+01:00"
+    },
+    {
+      "id": "d60ca0299e9bea2dc977",
+      "source_id": "google-ai-news",
+      "source": "Google – AI Blog",
+      "source_type": "vendor",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "category": [
+        "KI & Technologie"
+      ],
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "raw_excerpt": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "published_at": "2026-12-09T23:30:00+01:00",
+      "collected_at": "2026-12-10T03:55:55+01:00",
+      "verification": "vendor",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "49d56ca442bba9cbfb37d31707c4c766c2600a9335045c874b3310d21a492ed5",
+      "first_seen_at": "2026-12-10T03:55:55+01:00",
+      "last_seen_at": "2026-12-14T16:34:17+01:00"
+    },
+    {
+      "id": "0ef6cb8a9cd077a10e02",
+      "source_id": "google-ai-news",
+      "source": "Google – AI Blog",
+      "source_type": "vendor",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "category": [
+        "KI & Technologie"
+      ],
+      "title": "New updates to SynthID Detector",
+      "raw_excerpt": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "published_at": "2026-12-10T18:00:00+01:00",
+      "collected_at": "2026-12-10T18:59:36+01:00",
+      "verification": "vendor",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "56c3249f60d334e2a0e06eed150515327b55d65b76e224f4bfe94567c2496ecf",
+      "first_seen_at": "2026-12-10T18:59:36+01:00",
+      "last_seen_at": "2026-12-14T16:34:17+01:00"
+    },
+    {
+      "id": "4e7594b40fe4f4b8f25f",
+      "source_id": "google-ai-news",
+      "source": "Google – AI Blog",
+      "source_type": "vendor",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "category": [
+        "KI & Technologie"
+      ],
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "raw_excerpt": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "published_at": "2026-12-10T18:00:00+01:00",
+      "collected_at": "2026-12-10T18:59:36+01:00",
+      "verification": "vendor",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "0798a22f7a5503ab57f70c21d1926945b5502ac6a2ceda303e4933e1ed244731",
+      "first_seen_at": "2026-12-10T18:59:36+01:00",
+      "last_seen_at": "2026-12-14T16:34:17+01:00"
+    },
+    {
+      "id": "7020480a629bbab49480",
+      "source_id": "google-ai-news",
+      "source": "Google – AI Blog",
+      "source_type": "vendor",
+      "source_url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "category": [
+        "KI & Technologie"
+      ],
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "raw_excerpt": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "published_at": "2026-12-10T18:00:00+01:00",
+      "collected_at": "2026-12-10T18:59:36+01:00",
+      "verification": "vendor",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "7601f659aaff976cb285039340b1af2e33dc390604f230f07cf2ebe8313cc20e",
+      "first_seen_at": "2026-12-10T18:59:36+01:00",
+      "last_seen_at": "2026-12-14T16:34:17+01:00"
+    },
+    {
+      "id": "c0f9657dbac2fba39c01",
+      "source_id": "google-ai-news",
+      "source": "Google – AI Blog",
+      "source_type": "vendor",
+      "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "category": [
+        "KI & Technologie"
+      ],
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "raw_excerpt": "A barn in a grass field",
+      "published_at": "2026-12-10T17:00:00+01:00",
+      "collected_at": "2026-12-10T18:59:36+01:00",
+      "verification": "vendor",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "6d16cf9dc4c614b5b2b61326098a65028bc9c6e2f7f3aa6d732723f9827d9b68",
+      "first_seen_at": "2026-12-10T18:59:36+01:00",
+      "last_seen_at": "2026-12-14T16:34:17+01:00"
+    },
+    {
+      "id": "207dbf714e05da181ef0",
+      "source_id": "openai-news",
+      "source": "OpenAI – News",
+      "source_type": "vendor",
+      "source_url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "category": [
+        "KI & Technologie"
+      ],
+      "title": "Investing in San Francisco",
+      "raw_excerpt": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "published_at": "2026-12-10T16:00:00+01:00",
+      "collected_at": "2026-12-10T18:59:36+01:00",
+      "verification": "vendor",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "086372557956fd6c03a7a30567bc66a3cc84a6a352629b5f66e25552f5c0ea61",
+      "first_seen_at": "2026-12-10T18:59:36+01:00",
+      "last_seen_at": "2026-12-14T16:34:16+01:00"
+    },
+    {
+      "id": "ed01eb9fe6e49bbe2dbd",
+      "source_id": "openai-news",
+      "source": "OpenAI – News",
+      "source_type": "vendor",
+      "source_url": "https://openai.com/index/honoring-human-rights-defenders",
+      "category": [
+        "KI & Technologie"
+      ],
+      "title": "Honoring human rights defenders",
+      "raw_excerpt": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "published_at": "2026-12-10T15:00:00+01:00",
+      "collected_at": "2026-12-10T18:59:36+01:00",
+      "verification": "vendor",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "01c845412e55dd51a3b3c2847213f96f0e4617fba3289d1ba3f9363604e74e11",
+      "first_seen_at": "2026-12-10T18:59:36+01:00",
+      "last_seen_at": "2026-12-14T16:34:16+01:00"
+    },
+    {
+      "id": "9c7dd2c782bc7318bb52",
+      "source_id": "openai-news",
+      "source": "OpenAI – News",
+      "source_type": "vendor",
+      "source_url": "https://openai.com/policies/au-privacy-information",
+      "category": [
+        "KI & Technologie"
+      ],
+      "title": "Additional privacy information for Australian users",
+      "raw_excerpt": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "published_at": "2026-12-10T13:00:00+01:00",
+      "collected_at": "2026-12-11T10:09:28+01:00",
+      "verification": "vendor",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "27bfda73f9a379d9ed02125d66024433b6b706a011af78d80ee8833c76f833bf",
+      "first_seen_at": "2026-12-11T10:09:28+01:00",
+      "last_seen_at": "2026-12-14T16:34:16+01:00"
+    },
+    {
+      "id": "0cacf04b261f2f6990aa",
+      "source_id": "openai-news",
+      "source": "OpenAI – News",
+      "source_type": "vendor",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "category": [
+        "KI & Technologie"
+      ],
+      "title": "Introducing GPT‑6.3 Astra",
+      "raw_excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "published_at": "2026-12-11T20:00:00+01:00",
+      "collected_at": "2026-12-12T04:17:52+01:00",
+      "verification": "vendor",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "f89ebbdb9bc5b65cad3edd793761bf018e87ae11a0eab288def496cf5cd3e4bb",
+      "first_seen_at": "2026-12-12T04:17:52+01:00",
+      "last_seen_at": "2026-12-14T16:34:16+01:00"
+    },
+    {
+      "id": "3dc1831ab15a40891c82",
+      "source_id": "openai-news",
+      "source": "OpenAI – News",
+      "source_type": "vendor",
+      "source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "category": [
+        "KI & Technologie"
+      ],
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "raw_excerpt": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "published_at": "2026-12-11T01:00:00+01:00",
+      "collected_at": "2026-12-12T04:17:52+01:00",
+      "verification": "vendor",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "2ddbf4d033b30976b6d99999474c0e5cd8128083ae5b92b5ccaa561a21db6fb7",
+      "first_seen_at": "2026-12-12T04:17:52+01:00",
+      "last_seen_at": "2026-12-14T16:34:16+01:00"
+    },
+    {
+      "id": "9f19ecdf86ee7f98cb26",
+      "source_id": "enisa-security",
+      "source": "ENISA – Cyber- und KI-Sicherheit",
+      "source_type": "primary",
+      "source_url": "https://www.enisa.europa.eu/news/joint-statement-on-critical-php-vulnerabilities",
+      "category": [
+        "IT Security"
+      ],
+      "title": "Joint statement on critical PHP vulnerabilities",
+      "raw_excerpt": "The European Commission (DG CNECT), ENISA, the European Union Agency for Cybersecurity, CERT-EU, Europol EC3, and the network of the EU national computer security incident response teams (CSIRTs network), advise organisations to take immediate…",
+      "published_at": "2026-10-21T19:33:36+02:00",
+      "collected_at": "2026-10-21T22:06:31+02:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "acddcb3d9dbecf995ef8308e998220c71de215736c030001ead1ead9ec8266fd",
+      "first_seen_at": "2026-10-21T22:06:31+02:00",
+      "last_seen_at": "2026-12-14T16:34:16+01:00"
+    },
+    {
+      "id": "9753bcb4af007e4bacc7",
+      "source_id": "enisa-security",
+      "source": "ENISA – Cyber- und KI-Sicherheit",
+      "source_type": "primary",
+      "source_url": "https://www.enisa.europa.eu/news/joint-statement-on-cyber-incidents-in-refrigeration-systems-across-the-eu",
+      "category": [
+        "IT Security"
+      ],
+      "title": "Joint statement on cyber incidents in refrigeration systems across the EU",
+      "raw_excerpt": "Since 11 October 2026, several commercial refrigeration systems and similar devices have been impacted by cybersecurity incidents in a number of EU Member States.",
+      "published_at": "2026-11-04T19:12:01+01:00",
+      "collected_at": "2026-11-05T00:36:43+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "2529e56367266e0bcca88dab75e0b732d4b7ed1ab912fc9c47d930074d920bd5",
+      "first_seen_at": "2026-11-05T00:36:43+01:00",
+      "last_seen_at": "2026-12-14T16:34:16+01:00"
+    },
+    {
+      "id": "d90249d72f0d99744e7d",
+      "source_id": "enisa-security",
+      "source": "ENISA – Cyber- und KI-Sicherheit",
+      "source_type": "primary",
+      "source_url": "https://www.enisa.europa.eu/news/enisa-reveals-the-state-of-cybersecurity-in-the-union",
+      "category": [
+        "IT Security"
+      ],
+      "title": "ENISA reveals the State of Cybersecurity in the Union",
+      "raw_excerpt": "As the cyber ecosystem is in flux, the 2026 edition of the biennial report introduces a ‘strategic compass’, reflecting the main directions of the EU cybersecurity ecosystem and sets out actionable policy recommendations identifying areas for…",
+      "published_at": "2026-11-10T12:03:04+01:00",
+      "collected_at": "2026-11-11T00:14:35+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "a1610604516dbbabf9dca4d12c9edba8264fa2864002331821c0f70e8f52a559",
+      "first_seen_at": "2026-11-11T00:14:35+01:00",
+      "last_seen_at": "2026-12-14T16:34:16+01:00"
+    },
+    {
+      "id": "05af52c6b8f01d5c3ab5",
+      "source_id": "enisa-security",
+      "source": "ENISA – Cyber- und KI-Sicherheit",
+      "source_type": "primary",
+      "source_url": "https://www.enisa.europa.eu/news/enisa-becomes-top-level-root-in-the-global-cve-program",
+      "category": [
+        "IT Security"
+      ],
+      "title": "ENISA becomes Top-Level Root in the Global CVE Program",
+      "raw_excerpt": "The European Union Agency for Cybersecurity (ENISA) joins CISA and MITRE as Top-Level Root (TL-Root) in the Common Vulnerabilities and Exposures (CVE) Program, thus giving Europe an expanded role in global vulnerability management.",
+      "published_at": "2026-12-03T17:00:58+01:00",
+      "collected_at": "2026-12-03T19:06:07+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "4e06e5aaedb85b511ec712900e0e52819f7b947e666efd72f6bade1605a36fae",
+      "first_seen_at": "2026-12-03T19:06:07+01:00",
+      "last_seen_at": "2026-12-14T16:34:16+01:00"
+    },
+    {
+      "id": "65283c8917ca5d0c3106",
+      "source_id": "enisa-security",
+      "source": "ENISA – Cyber- und KI-Sicherheit",
+      "source_type": "primary",
+      "source_url": "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography",
+      "category": [
+        "IT Security"
+      ],
+      "title": "Impact of AI on Post Quantum Cryptography",
+      "raw_excerpt": "ENISA has been monitoring the latest developments with regards to frontier AI and its potential impact on certain categories of post-quantum algorithms and their robustness.",
+      "published_at": "2026-12-07T15:21:32+01:00",
+      "collected_at": "2026-12-08T02:53:40+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "f8d1489045bb4c10a67968c12cb97d52671798999d372d5da5546691a7335194",
+      "first_seen_at": "2026-12-08T02:53:40+01:00",
+      "last_seen_at": "2026-12-14T16:34:16+01:00"
+    },
+    {
+      "id": "a428178a9e6defecd04e",
+      "source_id": "apm-project-management",
+      "source": "APM – News and Blog",
+      "source_type": "primary",
+      "source_url": "https://www.apm.org.uk/blog/from-beyonce-rehearsals-to-programme-delivery-lessons-from-costar-live-lab/",
+      "category": [
+        "AI & PM"
+      ],
+      "title": "From Beyoncé rehearsals to programme delivery: lessons from CoSTAR Live Lab",
+      "raw_excerpt": "Programme Manager Glen Kelly tells the story of the state-of-the-art R&D facility for the UK’s live performance industry that is tucked away in Yorkshire town.",
+      "published_at": "2026-09-28",
+      "collected_at": "2026-09-28T14:30:06+02:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "4e8f77c5c0165b66c4c9a71efc7579c6e5f4c0446c34bc6302146fe58657e8ad",
+      "first_seen_at": "2026-09-28T14:30:06+02:00",
+      "last_seen_at": "2026-12-14T16:34:15+01:00"
+    },
+    {
+      "id": "e8a7e5e453f6575c6f77",
+      "source_id": "apm-project-management",
+      "source": "APM – News and Blog",
+      "source_type": "primary",
+      "source_url": "https://www.apm.org.uk/blog/we-need-to-work-with-ai-not-against-it/",
+      "category": [
+        "AI & PM"
+      ],
+      "title": "We need to work with AI, not against it",
+      "raw_excerpt": "Susanne Madsen argues that project professionals should embrace AI as a strategic partner, using it to reduce administrative pressure and create more time for the human work of leadership, relationships and change.",
+      "published_at": "2026-10-26",
+      "collected_at": "2026-10-26T13:58:01+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "7d8f1b7437de00115357c4fad7ccce583618e2307b6fc8daf74395180d9b0296",
+      "first_seen_at": "2026-10-26T13:58:01+01:00",
+      "last_seen_at": "2026-12-14T16:34:14+01:00"
+    },
+    {
+      "id": "f13876d9b197869d03cb",
+      "source_id": "apm-project-management",
+      "source": "APM – News and Blog",
+      "source_type": "primary",
+      "source_url": "https://www.apm.org.uk/blog/adapting-your-leadership-style-under-pressure/",
+      "category": [
+        "AI & PM"
+      ],
+      "title": "Adapting your leadership style under pressure",
+      "raw_excerpt": "Most project managers understand that leadership is situational. What works well in one moment can fall flat in another. Despite this, many of us fail to adapt our leadership style when we’re under pressure.",
+      "published_at": "2026-06-16",
+      "collected_at": "2026-12-05T02:46:09+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "2614764ce71f1b736b2d67f4eed823692afa1843bdc8dc85b16bec748fd196f6",
+      "first_seen_at": "2026-12-05T02:46:09+01:00",
+      "last_seen_at": "2026-12-14T16:34:13+01:00"
+    },
+    {
+      "id": "c5781f925ca55aa1b421",
+      "source_id": "apm-project-management",
+      "source": "APM – News and Blog",
+      "source_type": "primary",
+      "source_url": "https://www.apm.org.uk/blog/inside-girlguiding-s-pmo-how-project-management-is-powering-change/",
+      "category": [
+        "AI & PM"
+      ],
+      "title": "Inside Girlguiding’s PMO: how project management is powering change",
+      "raw_excerpt": "How do you manage change in a 116-year-old organisation with 80,000 volunteers and 300,000 young members? Dave Waller finds out how Girlguiding’s PMO is driving digital transformation, innovation and growth.",
+      "published_at": "2026-11-09",
+      "collected_at": "2026-11-13T08:53:26+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "bbfe2612d97289751780b98a523af76c8eafbe83d2084befb2ced9a3d11cefff",
+      "first_seen_at": "2026-11-13T08:53:26+01:00",
+      "last_seen_at": "2026-12-14T16:34:13+01:00"
+    },
+    {
+      "id": "6bb77bb1a85a875a347e",
+      "source_id": "apm-project-management",
+      "source": "APM – News and Blog",
+      "source_type": "primary",
+      "source_url": "https://www.apm.org.uk/blog/wipm-2026-how-to-use-your-voice-and-be-heard/",
+      "category": [
+        "AI & PM"
+      ],
+      "title": "WiPM 2026: How to use your voice and be heard",
+      "raw_excerpt": "How can project professionals speak up, connect with others and communicate with greater impact? Emma De Vita reports on the APM Women in Project Management Conference, where speakers shared practical ways to build emotional audacity, strengthen your presence and make your voice heard.",
+      "published_at": "2026-11-11",
+      "collected_at": "2026-12-05T02:46:11+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "fb47475f96ac593d0efd3cc5e1a144139435cd01d5410aab17aae7b89bd1b739",
+      "first_seen_at": "2026-12-05T02:46:11+01:00",
+      "last_seen_at": "2026-12-14T16:34:12+01:00"
+    },
+    {
+      "id": "9cd087474c2d5f8ee848",
+      "source_id": "apm-project-management",
+      "source": "APM – News and Blog",
+      "source_type": "primary",
+      "source_url": "https://www.apm.org.uk/blog/a-trio-of-inspiring-global-projects-from-2025-apm-award-winner-arup/",
+      "category": [
+        "AI & PM"
+      ],
+      "title": "A trio of inspiring global projects from 2025 APM Award winner Arup",
+      "raw_excerpt": "Arup, APM’s 2025 Company of the Year, was commended in 2025 for its strategy to “shape a better world” through safe, resilient and regenerative design, and to use project management to hold this to account.",
+      "published_at": "2026-10-26",
+      "collected_at": "2026-10-26T13:58:01+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "36f34bd8bb80d2ba2d32639fe31ca2169cab6ee23b89d9ad47a8f5fd4756f8a6",
+      "first_seen_at": "2026-10-26T13:58:01+01:00",
+      "last_seen_at": "2026-12-14T16:34:12+01:00"
+    },
+    {
+      "id": "ca5e599ee5392717673c",
+      "source_id": "apm-project-management",
+      "source": "APM – News and Blog",
+      "source_type": "primary",
+      "source_url": "https://www.apm.org.uk/blog/the-moonshot-mindset-you-need-to-know-about/",
+      "category": [
+        "AI & PM"
+      ],
+      "title": "The moonshot mindset you need to know about",
+      "raw_excerpt": "From AI to space technology, project leaders delivering breakthrough projects reveal why uncertainty may be the most valuable asset a project team can have.",
+      "published_at": "2026-10-16",
+      "collected_at": "2026-10-16T14:23:19+02:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "5bcac650834a87d48d36766fcd3f692f8806fac2e6829d46caca8de826db0af3",
+      "first_seen_at": "2026-10-16T14:23:19+02:00",
+      "last_seen_at": "2026-12-14T16:34:11+01:00"
+    },
+    {
+      "id": "a70fea6f1ad9e1026b52",
+      "source_id": "apm-project-management",
+      "source": "APM – News and Blog",
+      "source_type": "primary",
+      "source_url": "https://www.apm.org.uk/blog/what-has-the-project-profession-ever-done-for-us/",
+      "category": [
+        "AI & PM"
+      ],
+      "title": "What has the project profession ever done for us?",
+      "raw_excerpt": "The project profession’s true value lies in turning ambitious ideas into real-world results through effective delivery, writes Professor Adam Boddison OBE.",
+      "published_at": "2026-12-11",
+      "collected_at": "2026-12-12T04:17:38+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "53c8463095602d08a087ac6d8f15e743c5b518897b7c55dd300ddaa6a51566e9",
+      "first_seen_at": "2026-12-12T04:17:38+01:00",
+      "last_seen_at": "2026-12-14T16:34:09+01:00"
+    },
+    {
+      "id": "0eece38cbfdf406fd228",
+      "source_id": "apm-project-management",
+      "source": "APM – News and Blog",
+      "source_type": "primary",
+      "source_url": "https://www.apm.org.uk/news/ai-for-pms-from-research-insight-to-real-world-impact-webinar/",
+      "category": [
+        "AI & PM"
+      ],
+      "title": "AI for PMs: From research insight to real-world impact webinar",
+      "raw_excerpt": "AI is already changing project delivery. This practical, interactive session on Tuesday 8 December explored what is real, what is hype, and how project professionals can use AI responsibly. This was a joint APM London Network and APM AI and Data Analytics Interest Network webinar.",
+      "published_at": "2026-12-08",
+      "collected_at": "2026-12-10T03:55:38+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "dd38d54f96b65c2d4fe94a6477a53d6d47df3834f58c3912654a93fbdd7b0cf9",
+      "first_seen_at": "2026-12-10T03:55:38+01:00",
+      "last_seen_at": "2026-12-14T16:34:08+01:00"
+    },
+    {
+      "id": "b9574b4334ff54ed2fff",
+      "source_id": "apm-project-management",
+      "source": "APM – News and Blog",
+      "source_type": "primary",
+      "source_url": "https://www.apm.org.uk/blog/meet-the-winners-apm-project-management-awards-2026/",
+      "category": [
+        "AI & PM"
+      ],
+      "title": "Meet the winners: APM Project Management Awards 2026",
+      "raw_excerpt": "It’s time to celebrate our project management heroes. This year’s winners showcase innovation, collaboration and the perseverance needed to deliver during highly uncertain times.",
+      "published_at": "2026-12-11",
+      "collected_at": "2026-12-14T16:34:08+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "2d1b323249ae020fd3bfc439c86da7938b1b5c82050d2c6cb15c9ad5cdb3dbe2",
+      "first_seen_at": "2026-12-14T16:34:08+01:00",
+      "last_seen_at": "2026-12-14T16:34:08+01:00"
+    },
+    {
+      "id": "a8a1ccad6536f3ca1efc",
+      "source_id": "gpm-project-management",
+      "source": "GPM – Aktuelles und Blog",
+      "source_type": "primary",
+      "source_url": "https://www.gpm-ipma.de/ueber-die-gpm/aktuelles/detail/mehr-freiheit-bedeutet-nicht-automatisch-mehr-motivation-gpm-zeichnet-forschung-zu-agilen-projektteams-aus",
+      "category": [
+        "AI & PM"
+      ],
+      "title": "Mehr Freiheit bedeutet nicht automatisch mehr Motivation: GPM zeichnet Forschung zu agilen Projektteams aus",
+      "raw_excerpt": "Wann motiviert Autonomie in agilen Teams? Für ihre Dissertation zu dieser Frage erhält Judith Armbruster den Deutschen Studienpreis Projektmanagement 2026.",
+      "published_at": "2026-11-25",
+      "collected_at": "2026-11-25T16:31:25+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "fde148ad02e46da146b1d9dd7feab7a0f4b64897ba31bc23eaf7657ede4331df",
+      "first_seen_at": "2026-11-25T16:31:25+01:00",
+      "last_seen_at": "2026-12-14T16:33:45+01:00"
+    },
+    {
+      "id": "94712827be08514764e7",
+      "source_id": "gpm-project-management",
+      "source": "GPM – Aktuelles und Blog",
+      "source_type": "primary",
+      "source_url": "https://www.gpm-ipma.de/ueber-die-gpm/aktuelles/detail/pm-expertinnen-in-bonn-von-der-luftfahrt-bis-zur-stadtverwaltung",
+      "category": [
+        "AI & PM"
+      ],
+      "title": "PM-Expertinnen in Bonn: Von der Luftfahrt bis zur Stadtverwaltung",
+      "raw_excerpt": "Beim Herbsttreffen der GPM Fachgruppe ging es um klappbare Flügelspitzen und kommunales Projektmanagement, dazu kamen eine Rätsel-Rallye und viel Austausch.",
+      "published_at": "2026-11-25",
+      "collected_at": "2026-11-25T16:31:24+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "f222d30b97d96e1f0f974c03a5aeb4919df8696f53abd16297360b41520e531f",
+      "first_seen_at": "2026-11-25T16:31:24+01:00",
+      "last_seen_at": "2026-12-14T16:33:43+01:00"
+    },
+    {
+      "id": "108ed0245f1faf54d662",
+      "source_id": "gpm-project-management",
+      "source": "GPM – Aktuelles und Blog",
+      "source_type": "primary",
+      "source_url": "https://www.gpm-ipma.de/ueber-die-gpm/blog/handlungsfaehig-unter-unsicherheit-warum-projektmanagement-in-krisen-zum-entscheidenden-erfolgsfaktor-wird",
+      "category": [
+        "AI & PM"
+      ],
+      "title": "Handlungsfähig unter Unsicherheit: Warum Projektmanagement in Krisen zum entscheidenden Erfolgsfaktor wird",
+      "raw_excerpt": "Als das Krankenhaus in Holzminden insolvent war, mussten Stadt und Landkreis handeln. Projektmanagement half in der Krise, die Versorgung neu zu organisieren.",
+      "published_at": "2026-12-10",
+      "collected_at": "2026-12-10T18:59:11+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "5b5fe0d36a1968e19364d3e03eea3e8310d5982dbd240d47874b1c3b17e84289",
+      "first_seen_at": "2026-12-10T18:59:11+01:00",
+      "last_seen_at": "2026-12-14T16:33:42+01:00"
+    },
+    {
+      "id": "3da36546586f7dd5ca01",
+      "source_id": "gpm-project-management",
+      "source": "GPM – Aktuelles und Blog",
+      "source_type": "primary",
+      "source_url": "https://www.gpm-ipma.de/ueber-die-gpm/blog/warum-projektmanagerinnen-und-projektmanager-ki-nutzen-wollen-und-was-sie-zurueckhaelt",
+      "category": [
+        "AI & PM"
+      ],
+      "title": "Warum Projektmanager KI nutzen wollen – und was sie zurückhält",
+      "raw_excerpt": "KI im Projektmanagement bietet Entlastung, doch Unsicherheit bremst die Nutzung. Warum psychologische Sicherheit und Lernbereitschaft entscheidend sind.",
+      "published_at": "2026-10-21",
+      "collected_at": "2026-10-21T12:04:28+02:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "46d43a78d22971db64a9636353f4bbeaa1c84b8b131af2b2551ca20a1623fdc3",
+      "first_seen_at": "2026-10-21T12:04:28+02:00",
+      "last_seen_at": "2026-12-14T16:33:41+01:00"
+    },
+    {
+      "id": "831172ac684ef777d90d",
+      "source_id": "gpm-project-management",
+      "source": "GPM – Aktuelles und Blog",
+      "source_type": "primary",
+      "source_url": "https://www.gpm-ipma.de/ueber-die-gpm/blog/projektmanagement-vor-dem-rollenwechsel",
+      "category": [
+        "AI & PM"
+      ],
+      "title": "Projektmanagement vor dem Rollenwechsel",
+      "raw_excerpt": "KI im Rollenwechsel: Die Studie zeigt, wie sich Aufgaben im Projektmanagement verändern und welche Kompetenzen künftig wichtiger werden.",
+      "published_at": "2026-09-22",
+      "collected_at": "2026-09-22T16:23:11+02:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "af30522180fdbe2d072debed951d5fe0ff884ad2dfa9617bef105596d9d01d53",
+      "first_seen_at": "2026-09-22T16:23:11+02:00",
+      "last_seen_at": "2026-12-14T16:33:40+01:00"
+    },
+    {
+      "id": "dea64143d9e83b841be7",
+      "source_id": "gpm-project-management",
+      "source": "GPM – Aktuelles und Blog",
+      "source_type": "primary",
+      "source_url": "https://www.gpm-ipma.de/ueber-die-gpm/aktuelles/detail/projekte-zwischen-technologie-und-mensch-deutscher-studienpreis-projektmanagement-2026-vergeben",
+      "category": [
+        "AI & PM"
+      ],
+      "title": "Projekte zwischen Technologie und Mensch: Deutscher Studienpreis Projektmanagement 2026 vergeben",
+      "raw_excerpt": "Der Deutsche Studienpreis Projektmanagement 2026 geht an drei Forschende. Was die Arbeiten für digitale Produktentwicklung und agile Projektteams bedeuten.",
+      "published_at": "2026-11-30",
+      "collected_at": "2026-11-30T12:28:55+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "eaafd053db0276d0975d687dfd08e3fe6dc485b859bc1291f00cb9eb064fd945",
+      "first_seen_at": "2026-11-30T12:28:55+01:00",
+      "last_seen_at": "2026-12-14T16:33:39+01:00"
+    },
+    {
+      "id": "39c9ece875fd8afc24b9",
+      "source_id": "gpm-project-management",
+      "source": "GPM – Aktuelles und Blog",
+      "source_type": "primary",
+      "source_url": "https://www.gpm-ipma.de/ueber-die-gpm/blog/kreislaufwirtschaft-projektmanager-als-transformationsarchitekt-haltungen-und-innere-struktur",
+      "category": [
+        "AI & PM"
+      ],
+      "title": "Kreislaufwirtschaft: Projektmanager als Transformationsarchitekt – Haltungen und innere Struktur",
+      "raw_excerpt": "Projektmanagement in der Kreislaufwirtschaft braucht neue Führungshaltungen. Warum strategische Geduld und Anpassungsfähigkeit entscheidend werden.",
+      "published_at": "2026-10-28",
+      "collected_at": "2026-10-28T16:58:35+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "ca2e0dabab058ed0e0547d7bbc04ea3f28dadb6bcdb147e2ab17bc15d45f5887",
+      "first_seen_at": "2026-10-28T16:58:35+01:00",
+      "last_seen_at": "2026-12-14T16:33:35+01:00"
+    },
+    {
+      "id": "1358bf8b3ecae0d2456d",
+      "source_id": "gpm-project-management",
+      "source": "GPM – Aktuelles und Blog",
+      "source_type": "primary",
+      "source_url": "https://www.gpm-ipma.de/ueber-die-gpm/blog/projektmanagement-strategisches-steuerungsinstrument-der-industriellen-transformation-zur-kreislaufwirtschaft",
+      "category": [
+        "AI & PM"
+      ],
+      "title": "Projektmanagement: Strategisches Steuerungsinstrument der industriellen Transformation zur Kreislaufwirtschaft",
+      "raw_excerpt": "Kreislaufwirtschaft verändert industrielle Projekte. Projektmanagement verbindet ESG, Resilienz und Transformation wirksam.",
+      "published_at": "2026-07-06",
+      "collected_at": "2026-10-28T16:58:32+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "0b525f14515e5e48103c8aa834271c48242f54e083821696caccde30c424f0b7",
+      "first_seen_at": "2026-10-28T16:58:32+01:00",
+      "last_seen_at": "2026-12-14T16:33:34+01:00"
+    },
+    {
+      "id": "dd17ab51cb8e29cb102a",
+      "source_id": "gpm-project-management",
+      "source": "GPM – Aktuelles und Blog",
+      "source_type": "primary",
+      "source_url": "https://www.gpm-ipma.de/ueber-die-gpm/blog/die-kunst-zirkulaer-zu-denken-paradigmenwechsel-fuer-strategisches-und-operatives-handeln",
+      "category": [
+        "AI & PM"
+      ],
+      "title": "Die Kunst, zirkulär zu denken: Paradigmenwechsel für strategisches und operatives Handeln",
+      "raw_excerpt": "Zirkuläres Denken erweitert Projektmanagement um systemische Verantwortung für Ressourcen, Entscheidungen und die Gestaltung einer nachhaltigen Zukunft.",
+      "published_at": "2026-06-10",
+      "collected_at": "2026-10-28T16:58:34+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "4d8bfae656fad9f7b2ca8cccafa5247b5350a871d371ad5d54504cd99398f0cc",
+      "first_seen_at": "2026-10-28T16:58:34+01:00",
+      "last_seen_at": "2026-12-14T16:33:33+01:00"
+    },
+    {
+      "id": "4ae9766996ac463d4807",
+      "source_id": "gpm-project-management",
+      "source": "GPM – Aktuelles und Blog",
+      "source_type": "primary",
+      "source_url": "https://www.gpm-ipma.de/ueber-die-gpm/aktuelles/detail/zwischen-diplomatie-und-luxus-projektmanagement-im-hotel-adlon",
+      "category": [
+        "AI & PM"
+      ],
+      "title": "Zwischen Diplomatie und Luxus: Projektmanagement im Hotel Adlon",
+      "raw_excerpt": "Projektmanagement im Hotel Adlon ist gefragt, wenn Delegationen anreisen und sich Zeitpläne kurzfristig ändern. Der Hotelbetrieb läuft dabei normal weiter.",
+      "published_at": "2026-12-14",
+      "collected_at": "2026-12-14T16:33:30+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "bec790a066d00f9c466fe026eabd761eb87ef8ddcf9ae711488351ab03343ac4",
+      "first_seen_at": "2026-12-14T16:33:30+01:00",
+      "last_seen_at": "2026-12-14T16:33:30+01:00"
+    },
+    {
+      "id": "299bc3455f13fc48bf13",
+      "source_id": "dsk",
+      "source": "Datenschutzkonferenz",
+      "source_type": "primary",
+      "source_url": "https://www.datenschutzkonferenz-online.de/orientierungshilfen.html",
+      "category": [
+        "DSGVO & Ethik",
+        "AI Governance"
+      ],
+      "title": "Datenschutzkonferenz",
+      "raw_excerpt": "Der offizielle Webauftritt der Datenschutzkonferenz (DSK), dem Gremium der deutschen Datenschutzaufsichtsbehörden",
+      "published_at": null,
+      "collected_at": "2026-09-14T18:58:54+02:00",
+      "verification": "primary",
+      "status": "ok",
+      "content_hash": "811ac302c3193eb1b1ab9371558f9eff4f60aa642f2679335f729c77f8d6d3dd",
+      "first_seen_at": "2026-09-14T18:58:54+02:00",
+      "last_seen_at": "2026-12-14T16:33:17+01:00",
+      "collector_note": null
+    },
+    {
+      "id": "fd26c6620cbb3b8fa54e",
+      "source_id": "edpb",
+      "source": "European Data Protection Board",
+      "source_type": "primary",
+      "source_url": "https://www.edpb.europa.eu/",
+      "category": [
+        "DSGVO & Ethik",
+        "AI Governance"
+      ],
+      "title": "Home | European Data Protection Board",
+      "raw_excerpt": "",
+      "published_at": "2026-07-30T12:00:00Z",
+      "collected_at": "2026-09-14T18:58:54+02:00",
+      "verification": "primary",
+      "status": "ok",
+      "content_hash": "a9b348baabb63f3a36168e3506b408dea00ffbc0e6fc27353e27dd69cfd8d3bf",
+      "first_seen_at": "2026-09-14T18:58:54+02:00",
+      "last_seen_at": "2026-12-14T16:33:16+01:00",
+      "collector_note": null
+    },
+    {
+      "id": "01c5434847cfafae5a0c",
+      "source_id": "eurlex-ai-act",
+      "source": "EUR-Lex – Regulation (EU) 2024/1689",
+      "source_type": "primary",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "category": [
+        "EU AI Act"
+      ],
+      "title": "AI Act – konsolidierte Fassung 2026-07-27",
+      "raw_excerpt": "Aktuelle konsolidierte Fassung der Regulation (EU) 2024/1689 (Artificial Intelligence Act). Stand: 2026-07-27.",
+      "published_at": "2026-07-27",
+      "collected_at": "2026-12-14T16:33:15+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "ed4a9d3330cafe5c922a278159f2a5379789d35caf18fbba77966ea05c9199a3",
+      "first_seen_at": "2026-12-14T16:33:15+01:00",
+      "last_seen_at": "2026-12-14T16:33:15+01:00"
+    },
+    {
+      "id": "d4132fd01e61d7cdcda5",
+      "source_id": "eu-ai-office",
+      "source": "European Commission – AI Act / AI Office",
+      "source_type": "primary",
+      "source_url": "https://digital-strategy.ec.europa.eu/en/news/commission-launches-education-and-skills-package-tackle-declining-basic-skills-rapid-digital-change",
+      "category": [
+        "EU AI Act",
+        "AI Governance"
+      ],
+      "title": "Commission launches Education and Skills package to tackle declining basic skills, rapid digital change and teacher shortages",
+      "raw_excerpt": "The European Commission presents a new Education and Skills Package to reverse the decline in basic skills, help schools make AI and digital technologies work for learning and address teacher shortages.",
+      "published_at": "2026-11-05",
+      "collected_at": "2026-11-06T18:55:23+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "content_hash": "dfdf26c2a0b7379d5d27025a4f73a62a42f3c544ff23ba761135d6587bbdcf37",
+      "first_seen_at": "2026-11-06T18:55:23+01:00",
+      "last_seen_at": "2026-12-14T16:33:14+01:00",
+      "collector_note": null
+    },
+    {
+      "id": "a219305664704ca5e59b",
+      "source_id": "eu-ai-office",
+      "source": "European Commission – AI Act / AI Office",
+      "source_type": "primary",
+      "source_url": "https://digital-strategy.ec.europa.eu/en/news/commission-hosts-apply-ai-summit-boost-europes-ai-innovation-and-uptake",
+      "category": [
+        "EU AI Act",
+        "AI Governance"
+      ],
+      "title": "Commission hosts Apply AI Summit to boost Europe’s AI innovation and uptake",
+      "raw_excerpt": "Nearly 1,000 high-level policymakers, start-ups, industry leaders and researchers will take part in the Apply AI Summit in Brussels tomorrow.",
+      "published_at": "2026-11-16",
+      "collected_at": "2026-11-16T21:57:50+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "content_hash": "a77ec68a4fed1ee69b2e5c8e9d517b0d4baff0c07612dc31757701e0d813fae4",
+      "first_seen_at": "2026-11-16T21:57:50+01:00",
+      "last_seen_at": "2026-12-14T16:33:14+01:00",
+      "collector_note": null
+    },
+    {
+      "id": "53ba3426e9a61e261d11",
+      "source_id": "eu-ai-office",
+      "source": "European Commission – AI Act / AI Office",
+      "source_type": "primary",
+      "source_url": "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-european-citizens-panel-recommendations-democratic-resilience",
+      "category": [
+        "EU AI Act",
+        "AI Governance"
+      ],
+      "title": "Commission welcomes European Citizens' Panel recommendations on Democratic Resilience",
+      "raw_excerpt": "The European Citizens' Panel on Democratic Resilience concluded yesterday with its third and final session.",
+      "published_at": "2026-11-23",
+      "collected_at": "2026-11-24T01:46:52+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "content_hash": "f4b013d5fcf436dfd1b2989b090ffd6d65b772717383bd272cd16d2b0db6e9ed",
+      "first_seen_at": "2026-11-24T01:46:52+01:00",
+      "last_seen_at": "2026-12-14T16:33:14+01:00",
+      "collector_note": null
+    },
+    {
+      "id": "9da3e1cc098cab16aa1f",
+      "source_id": "eu-ai-office",
+      "source": "European Commission – AI Act / AI Office",
+      "source_type": "primary",
+      "source_url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "category": [
+        "EU AI Act",
+        "AI Governance"
+      ],
+      "title": "EU ban on AI ‘nudification' apps starts to apply",
+      "raw_excerpt": "From 2 December 2026, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including ‘nudification' apps, and child sexual abuse material.",
+      "published_at": "2026-12-02",
+      "collected_at": "2026-12-03T19:05:22+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "content_hash": "a0b9855e002276bcd4cb5a26e26d4a36438f55adf3444365cb2516d9bd35d8b8",
+      "first_seen_at": "2026-12-03T19:05:22+01:00",
+      "last_seen_at": "2026-12-14T16:33:13+01:00",
+      "collector_note": null
+    },
+    {
+      "id": "353756d6765a24ca1e55",
+      "source_id": "eu-ai-office",
+      "source": "European Commission – AI Act / AI Office",
+      "source_type": "primary",
+      "source_url": "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu",
+      "category": [
+        "EU AI Act",
+        "AI Governance"
+      ],
+      "title": "Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU",
+      "raw_excerpt": "The Work Programme for the Digital Europe Programme (DIGITAL) 2025-2027, has been amended today to keep pace with Europe’s evolving digital priorities.",
+      "published_at": "2026-12-04",
+      "collected_at": "2026-12-04T19:59:50+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "content_hash": "f6342e8d9de4653d171148bbf3699b67844fba29607f607d64575ac3691c9844",
+      "first_seen_at": "2026-12-04T19:59:50+01:00",
+      "last_seen_at": "2026-12-14T16:33:13+01:00",
+      "collector_note": null
+    },
+    {
+      "id": "5d73d185e1c46330a709",
+      "source_id": "eu-ai-office",
+      "source": "European Commission – AI Act / AI Office",
+      "source_type": "primary",
+      "source_url": "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+      "category": [
+        "EU AI Act",
+        "AI Governance"
+      ],
+      "title": "Commission launches challenge on AI-powered cybersecurity",
+      "raw_excerpt": "The European Commission has launched an EU Grand Challenge to help scale European AI-powered cybersecurity solutions.",
+      "published_at": "2026-12-11",
+      "collected_at": "2026-12-12T04:17:04+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "content_hash": "5b1a2a8b8b79ba518c94b13247e6f2baad1b66fd419b71530a2f2962642a6cc2",
+      "first_seen_at": "2026-12-12T04:17:04+01:00",
+      "last_seen_at": "2026-12-14T16:33:13+01:00",
+      "collector_note": null
+    },
+    {
+      "id": "c559fbd12af243b637ab",
+      "source_id": "eu-ai-office",
+      "source": "European Commission – AI Act / AI Office",
+      "source_type": "primary",
+      "source_url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force",
+      "category": [
+        "EU AI Act",
+        "AI Governance"
+      ],
+      "title": "AI Omnibus enters into force",
+      "raw_excerpt": "On 27 July 2026, the AI Omnibus enters into force across the EU, bringing extended timelines to administrative simplification.",
+      "published_at": "2026-07-27",
+      "collected_at": "2026-09-15T10:43:59+02:00",
+      "verification": "primary",
+      "status": "ok",
+      "content_hash": "2adce69ab2ad064ab7d0d5e4c37c8459642f465c380fd74168a3f948e4e9027e",
+      "first_seen_at": "2026-09-15T10:43:59+02:00",
+      "last_seen_at": "2026-12-14T16:33:13+01:00",
+      "collector_note": null
+    },
+    {
+      "id": "956414ff323625f7fa6f",
+      "source_id": "eu-ai-office",
+      "source": "European Commission – AI Act / AI Office",
+      "source_type": "primary",
+      "source_url": "https://digital-strategy.ec.europa.eu/en/news/supporting-implementation-ai-act-clear-guidelines",
+      "category": [
+        "EU AI Act",
+        "AI Governance"
+      ],
+      "title": "Supporting the implementation of the AI Act with clear guidelines",
+      "raw_excerpt": "In the course of 2026, the AI Office has been preparing guidelines to ensure a smooth implementation of the AI Act.",
+      "published_at": "2025-12-04",
+      "collected_at": "2026-09-15T10:43:58+02:00",
+      "verification": "primary",
+      "status": "ok",
+      "content_hash": "6964d2a6e825efe24a090875b524221a191b37acacf014c6a4535031cae41c00",
+      "first_seen_at": "2026-09-15T10:43:58+02:00",
+      "last_seen_at": "2026-12-14T16:33:13+01:00",
+      "collector_note": null
+    },
     {
       "id": "8190d71e6bb5e7385655",
       "source_id": "heise-ai-news",
@@ -161,306 +1251,6 @@
       "content_hash": "cba233f1b28155a12f2810267c4055050a183bd6fd9d6df0a81d8df274df1d1a",
       "first_seen_at": "2026-12-14T01:47:55+01:00",
       "last_seen_at": "2026-12-14T01:47:55+01:00"
-    },
-    {
-      "id": "d60ca0299e9bea2dc977",
-      "source_id": "google-ai-news",
-      "source": "Google – AI Blog",
-      "source_type": "vendor",
-      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "category": [
-        "KI & Technologie"
-      ],
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "raw_excerpt": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "published_at": "2026-12-09T23:30:00+01:00",
-      "collected_at": "2026-12-10T03:55:55+01:00",
-      "verification": "vendor",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "49d56ca442bba9cbfb37d31707c4c766c2600a9335045c874b3310d21a492ed5",
-      "first_seen_at": "2026-12-10T03:55:55+01:00",
-      "last_seen_at": "2026-12-14T01:47:54+01:00"
-    },
-    {
-      "id": "0ef6cb8a9cd077a10e02",
-      "source_id": "google-ai-news",
-      "source": "Google – AI Blog",
-      "source_type": "vendor",
-      "source_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "category": [
-        "KI & Technologie"
-      ],
-      "title": "New updates to SynthID Detector",
-      "raw_excerpt": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "published_at": "2026-12-10T18:00:00+01:00",
-      "collected_at": "2026-12-10T18:59:36+01:00",
-      "verification": "vendor",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "56c3249f60d334e2a0e06eed150515327b55d65b76e224f4bfe94567c2496ecf",
-      "first_seen_at": "2026-12-10T18:59:36+01:00",
-      "last_seen_at": "2026-12-14T01:47:54+01:00"
-    },
-    {
-      "id": "4e7594b40fe4f4b8f25f",
-      "source_id": "google-ai-news",
-      "source": "Google – AI Blog",
-      "source_type": "vendor",
-      "source_url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "category": [
-        "KI & Technologie"
-      ],
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "raw_excerpt": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-      "published_at": "2026-12-10T18:00:00+01:00",
-      "collected_at": "2026-12-10T18:59:36+01:00",
-      "verification": "vendor",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "0798a22f7a5503ab57f70c21d1926945b5502ac6a2ceda303e4933e1ed244731",
-      "first_seen_at": "2026-12-10T18:59:36+01:00",
-      "last_seen_at": "2026-12-14T01:47:54+01:00"
-    },
-    {
-      "id": "7020480a629bbab49480",
-      "source_id": "google-ai-news",
-      "source": "Google – AI Blog",
-      "source_type": "vendor",
-      "source_url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "category": [
-        "KI & Technologie"
-      ],
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "raw_excerpt": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-      "published_at": "2026-12-10T18:00:00+01:00",
-      "collected_at": "2026-12-10T18:59:36+01:00",
-      "verification": "vendor",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "7601f659aaff976cb285039340b1af2e33dc390604f230f07cf2ebe8313cc20e",
-      "first_seen_at": "2026-12-10T18:59:36+01:00",
-      "last_seen_at": "2026-12-14T01:47:54+01:00"
-    },
-    {
-      "id": "c0f9657dbac2fba39c01",
-      "source_id": "google-ai-news",
-      "source": "Google – AI Blog",
-      "source_type": "vendor",
-      "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "category": [
-        "KI & Technologie"
-      ],
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "raw_excerpt": "A barn in a grass field",
-      "published_at": "2026-12-10T17:00:00+01:00",
-      "collected_at": "2026-12-10T18:59:36+01:00",
-      "verification": "vendor",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "6d16cf9dc4c614b5b2b61326098a65028bc9c6e2f7f3aa6d732723f9827d9b68",
-      "first_seen_at": "2026-12-10T18:59:36+01:00",
-      "last_seen_at": "2026-12-14T01:47:54+01:00"
-    },
-    {
-      "id": "207dbf714e05da181ef0",
-      "source_id": "openai-news",
-      "source": "OpenAI – News",
-      "source_type": "vendor",
-      "source_url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "category": [
-        "KI & Technologie"
-      ],
-      "title": "Investing in San Francisco",
-      "raw_excerpt": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "published_at": "2026-12-10T16:00:00+01:00",
-      "collected_at": "2026-12-10T18:59:36+01:00",
-      "verification": "vendor",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "086372557956fd6c03a7a30567bc66a3cc84a6a352629b5f66e25552f5c0ea61",
-      "first_seen_at": "2026-12-10T18:59:36+01:00",
-      "last_seen_at": "2026-12-14T01:47:54+01:00"
-    },
-    {
-      "id": "ed01eb9fe6e49bbe2dbd",
-      "source_id": "openai-news",
-      "source": "OpenAI – News",
-      "source_type": "vendor",
-      "source_url": "https://openai.com/index/honoring-human-rights-defenders",
-      "category": [
-        "KI & Technologie"
-      ],
-      "title": "Honoring human rights defenders",
-      "raw_excerpt": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "published_at": "2026-12-10T15:00:00+01:00",
-      "collected_at": "2026-12-10T18:59:36+01:00",
-      "verification": "vendor",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "01c845412e55dd51a3b3c2847213f96f0e4617fba3289d1ba3f9363604e74e11",
-      "first_seen_at": "2026-12-10T18:59:36+01:00",
-      "last_seen_at": "2026-12-14T01:47:54+01:00"
-    },
-    {
-      "id": "9c7dd2c782bc7318bb52",
-      "source_id": "openai-news",
-      "source": "OpenAI – News",
-      "source_type": "vendor",
-      "source_url": "https://openai.com/policies/au-privacy-information",
-      "category": [
-        "KI & Technologie"
-      ],
-      "title": "Additional privacy information for Australian users",
-      "raw_excerpt": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "published_at": "2026-12-10T13:00:00+01:00",
-      "collected_at": "2026-12-11T10:09:28+01:00",
-      "verification": "vendor",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "27bfda73f9a379d9ed02125d66024433b6b706a011af78d80ee8833c76f833bf",
-      "first_seen_at": "2026-12-11T10:09:28+01:00",
-      "last_seen_at": "2026-12-14T01:47:54+01:00"
-    },
-    {
-      "id": "0cacf04b261f2f6990aa",
-      "source_id": "openai-news",
-      "source": "OpenAI – News",
-      "source_type": "vendor",
-      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "category": [
-        "KI & Technologie"
-      ],
-      "title": "Introducing GPT‑6.3 Astra",
-      "raw_excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "published_at": "2026-12-11T20:00:00+01:00",
-      "collected_at": "2026-12-12T04:17:52+01:00",
-      "verification": "vendor",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "f89ebbdb9bc5b65cad3edd793761bf018e87ae11a0eab288def496cf5cd3e4bb",
-      "first_seen_at": "2026-12-12T04:17:52+01:00",
-      "last_seen_at": "2026-12-14T01:47:54+01:00"
-    },
-    {
-      "id": "3dc1831ab15a40891c82",
-      "source_id": "openai-news",
-      "source": "OpenAI – News",
-      "source_type": "vendor",
-      "source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "category": [
-        "KI & Technologie"
-      ],
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "raw_excerpt": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "published_at": "2026-12-11T01:00:00+01:00",
-      "collected_at": "2026-12-12T04:17:52+01:00",
-      "verification": "vendor",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "2ddbf4d033b30976b6d99999474c0e5cd8128083ae5b92b5ccaa561a21db6fb7",
-      "first_seen_at": "2026-12-12T04:17:52+01:00",
-      "last_seen_at": "2026-12-14T01:47:54+01:00"
-    },
-    {
-      "id": "9f19ecdf86ee7f98cb26",
-      "source_id": "enisa-security",
-      "source": "ENISA – Cyber- und KI-Sicherheit",
-      "source_type": "primary",
-      "source_url": "https://www.enisa.europa.eu/news/joint-statement-on-critical-php-vulnerabilities",
-      "category": [
-        "IT Security"
-      ],
-      "title": "Joint statement on critical PHP vulnerabilities",
-      "raw_excerpt": "The European Commission (DG CNECT), ENISA, the European Union Agency for Cybersecurity, CERT-EU, Europol EC3, and the network of the EU national computer security incident response teams (CSIRTs network), advise organisations to take immediate…",
-      "published_at": "2026-10-21T19:33:36+02:00",
-      "collected_at": "2026-10-21T22:06:31+02:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "acddcb3d9dbecf995ef8308e998220c71de215736c030001ead1ead9ec8266fd",
-      "first_seen_at": "2026-10-21T22:06:31+02:00",
-      "last_seen_at": "2026-12-14T01:47:53+01:00"
-    },
-    {
-      "id": "9753bcb4af007e4bacc7",
-      "source_id": "enisa-security",
-      "source": "ENISA – Cyber- und KI-Sicherheit",
-      "source_type": "primary",
-      "source_url": "https://www.enisa.europa.eu/news/joint-statement-on-cyber-incidents-in-refrigeration-systems-across-the-eu",
-      "category": [
-        "IT Security"
-      ],
-      "title": "Joint statement on cyber incidents in refrigeration systems across the EU",
-      "raw_excerpt": "Since 11 October 2026, several commercial refrigeration systems and similar devices have been impacted by cybersecurity incidents in a number of EU Member States.",
-      "published_at": "2026-11-04T19:12:01+01:00",
-      "collected_at": "2026-11-05T00:36:43+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "2529e56367266e0bcca88dab75e0b732d4b7ed1ab912fc9c47d930074d920bd5",
-      "first_seen_at": "2026-11-05T00:36:43+01:00",
-      "last_seen_at": "2026-12-14T01:47:53+01:00"
-    },
-    {
-      "id": "d90249d72f0d99744e7d",
-      "source_id": "enisa-security",
-      "source": "ENISA – Cyber- und KI-Sicherheit",
-      "source_type": "primary",
-      "source_url": "https://www.enisa.europa.eu/news/enisa-reveals-the-state-of-cybersecurity-in-the-union",
-      "category": [
-        "IT Security"
-      ],
-      "title": "ENISA reveals the State of Cybersecurity in the Union",
-      "raw_excerpt": "As the cyber ecosystem is in flux, the 2026 edition of the biennial report introduces a ‘strategic compass’, reflecting the main directions of the EU cybersecurity ecosystem and sets out actionable policy recommendations identifying areas for…",
-      "published_at": "2026-11-10T12:03:04+01:00",
-      "collected_at": "2026-11-11T00:14:35+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "a1610604516dbbabf9dca4d12c9edba8264fa2864002331821c0f70e8f52a559",
-      "first_seen_at": "2026-11-11T00:14:35+01:00",
-      "last_seen_at": "2026-12-14T01:47:53+01:00"
-    },
-    {
-      "id": "05af52c6b8f01d5c3ab5",
-      "source_id": "enisa-security",
-      "source": "ENISA – Cyber- und KI-Sicherheit",
-      "source_type": "primary",
-      "source_url": "https://www.enisa.europa.eu/news/enisa-becomes-top-level-root-in-the-global-cve-program",
-      "category": [
-        "IT Security"
-      ],
-      "title": "ENISA becomes Top-Level Root in the Global CVE Program",
-      "raw_excerpt": "The European Union Agency for Cybersecurity (ENISA) joins CISA and MITRE as Top-Level Root (TL-Root) in the Common Vulnerabilities and Exposures (CVE) Program, thus giving Europe an expanded role in global vulnerability management.",
-      "published_at": "2026-12-03T17:00:58+01:00",
-      "collected_at": "2026-12-03T19:06:07+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "4e06e5aaedb85b511ec712900e0e52819f7b947e666efd72f6bade1605a36fae",
-      "first_seen_at": "2026-12-03T19:06:07+01:00",
-      "last_seen_at": "2026-12-14T01:47:53+01:00"
-    },
-    {
-      "id": "65283c8917ca5d0c3106",
-      "source_id": "enisa-security",
-      "source": "ENISA – Cyber- und KI-Sicherheit",
-      "source_type": "primary",
-      "source_url": "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography",
-      "category": [
-        "IT Security"
-      ],
-      "title": "Impact of AI on Post Quantum Cryptography",
-      "raw_excerpt": "ENISA has been monitoring the latest developments with regards to frontier AI and its potential impact on certain categories of post-quantum algorithms and their robustness.",
-      "published_at": "2026-12-07T15:21:32+01:00",
-      "collected_at": "2026-12-08T02:53:40+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "f8d1489045bb4c10a67968c12cb97d52671798999d372d5da5546691a7335194",
-      "first_seen_at": "2026-12-08T02:53:40+01:00",
-      "last_seen_at": "2026-12-14T01:47:53+01:00"
     },
     {
       "id": "bbac4cbed31b6d3199d2",
@@ -623,26 +1413,6 @@
       "last_seen_at": "2026-12-14T01:47:47+01:00"
     },
     {
-      "id": "a70fea6f1ad9e1026b52",
-      "source_id": "apm-project-management",
-      "source": "APM – News and Blog",
-      "source_type": "primary",
-      "source_url": "https://www.apm.org.uk/blog/what-has-the-project-profession-ever-done-for-us/",
-      "category": [
-        "AI & PM"
-      ],
-      "title": "What has the project profession ever done for us?",
-      "raw_excerpt": "The project profession’s true value lies in turning ambitious ideas into real-world results through effective delivery, writes Professor Adam Boddison OBE.",
-      "published_at": "2026-12-11",
-      "collected_at": "2026-12-12T04:17:38+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "53c8463095602d08a087ac6d8f15e743c5b518897b7c55dd300ddaa6a51566e9",
-      "first_seen_at": "2026-12-12T04:17:38+01:00",
-      "last_seen_at": "2026-12-14T01:47:47+01:00"
-    },
-    {
       "id": "d3b508e80f5e5bf8221c",
       "source_id": "apm-project-management",
       "source": "APM – News and Blog",
@@ -723,26 +1493,6 @@
       "last_seen_at": "2026-12-14T01:47:43+01:00"
     },
     {
-      "id": "0eece38cbfdf406fd228",
-      "source_id": "apm-project-management",
-      "source": "APM – News and Blog",
-      "source_type": "primary",
-      "source_url": "https://www.apm.org.uk/news/ai-for-pms-from-research-insight-to-real-world-impact-webinar/",
-      "category": [
-        "AI & PM"
-      ],
-      "title": "AI for PMs: From research insight to real-world impact webinar",
-      "raw_excerpt": "AI is already changing project delivery. This practical, interactive session on Tuesday 8 December explored what is real, what is hype, and how project professionals can use AI responsibly. This was a joint APM London Network and APM AI and Data Analytics Interest Network webinar.",
-      "published_at": "2026-12-08",
-      "collected_at": "2026-12-10T03:55:38+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "dd38d54f96b65c2d4fe94a6477a53d6d47df3834f58c3912654a93fbdd7b0cf9",
-      "first_seen_at": "2026-12-10T03:55:38+01:00",
-      "last_seen_at": "2026-12-14T01:47:42+01:00"
-    },
-    {
       "id": "a040a605831fc73b948d",
       "source_id": "apm-project-management",
       "source": "APM – News and Blog",
@@ -781,416 +1531,6 @@
       "content_hash": "0a827d1eaa80ca3ffc5652bdb42378ab98c13ce5911d4359fccacc59fe7e4d8c",
       "first_seen_at": "2026-11-30T12:29:01+01:00",
       "last_seen_at": "2026-12-14T01:47:38+01:00"
-    },
-    {
-      "id": "a8a1ccad6536f3ca1efc",
-      "source_id": "gpm-project-management",
-      "source": "GPM – Aktuelles und Blog",
-      "source_type": "primary",
-      "source_url": "https://www.gpm-ipma.de/ueber-die-gpm/aktuelles/detail/mehr-freiheit-bedeutet-nicht-automatisch-mehr-motivation-gpm-zeichnet-forschung-zu-agilen-projektteams-aus",
-      "category": [
-        "AI & PM"
-      ],
-      "title": "Mehr Freiheit bedeutet nicht automatisch mehr Motivation: GPM zeichnet Forschung zu agilen Projektteams aus",
-      "raw_excerpt": "Wann motiviert Autonomie in agilen Teams? Für ihre Dissertation zu dieser Frage erhält Judith Armbruster den Deutschen Studienpreis Projektmanagement 2026.",
-      "published_at": "2026-11-25",
-      "collected_at": "2026-11-25T16:31:25+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "fde148ad02e46da146b1d9dd7feab7a0f4b64897ba31bc23eaf7657ede4331df",
-      "first_seen_at": "2026-11-25T16:31:25+01:00",
-      "last_seen_at": "2026-12-14T01:47:36+01:00"
-    },
-    {
-      "id": "94712827be08514764e7",
-      "source_id": "gpm-project-management",
-      "source": "GPM – Aktuelles und Blog",
-      "source_type": "primary",
-      "source_url": "https://www.gpm-ipma.de/ueber-die-gpm/aktuelles/detail/pm-expertinnen-in-bonn-von-der-luftfahrt-bis-zur-stadtverwaltung",
-      "category": [
-        "AI & PM"
-      ],
-      "title": "PM-Expertinnen in Bonn: Von der Luftfahrt bis zur Stadtverwaltung",
-      "raw_excerpt": "Beim Herbsttreffen der GPM Fachgruppe ging es um klappbare Flügelspitzen und kommunales Projektmanagement, dazu kamen eine Rätsel-Rallye und viel Austausch.",
-      "published_at": "2026-11-25",
-      "collected_at": "2026-11-25T16:31:24+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "f222d30b97d96e1f0f974c03a5aeb4919df8696f53abd16297360b41520e531f",
-      "first_seen_at": "2026-11-25T16:31:24+01:00",
-      "last_seen_at": "2026-12-14T01:47:34+01:00"
-    },
-    {
-      "id": "108ed0245f1faf54d662",
-      "source_id": "gpm-project-management",
-      "source": "GPM – Aktuelles und Blog",
-      "source_type": "primary",
-      "source_url": "https://www.gpm-ipma.de/ueber-die-gpm/blog/handlungsfaehig-unter-unsicherheit-warum-projektmanagement-in-krisen-zum-entscheidenden-erfolgsfaktor-wird",
-      "category": [
-        "AI & PM"
-      ],
-      "title": "Handlungsfähig unter Unsicherheit: Warum Projektmanagement in Krisen zum entscheidenden Erfolgsfaktor wird",
-      "raw_excerpt": "Als das Krankenhaus in Holzminden insolvent war, mussten Stadt und Landkreis handeln. Projektmanagement half in der Krise, die Versorgung neu zu organisieren.",
-      "published_at": "2026-12-10",
-      "collected_at": "2026-12-10T18:59:11+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "5b5fe0d36a1968e19364d3e03eea3e8310d5982dbd240d47874b1c3b17e84289",
-      "first_seen_at": "2026-12-10T18:59:11+01:00",
-      "last_seen_at": "2026-12-14T01:47:33+01:00"
-    },
-    {
-      "id": "3da36546586f7dd5ca01",
-      "source_id": "gpm-project-management",
-      "source": "GPM – Aktuelles und Blog",
-      "source_type": "primary",
-      "source_url": "https://www.gpm-ipma.de/ueber-die-gpm/blog/warum-projektmanagerinnen-und-projektmanager-ki-nutzen-wollen-und-was-sie-zurueckhaelt",
-      "category": [
-        "AI & PM"
-      ],
-      "title": "Warum Projektmanager KI nutzen wollen – und was sie zurückhält",
-      "raw_excerpt": "KI im Projektmanagement bietet Entlastung, doch Unsicherheit bremst die Nutzung. Warum psychologische Sicherheit und Lernbereitschaft entscheidend sind.",
-      "published_at": "2026-10-21",
-      "collected_at": "2026-10-21T12:04:28+02:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "46d43a78d22971db64a9636353f4bbeaa1c84b8b131af2b2551ca20a1623fdc3",
-      "first_seen_at": "2026-10-21T12:04:28+02:00",
-      "last_seen_at": "2026-12-14T01:47:32+01:00"
-    },
-    {
-      "id": "831172ac684ef777d90d",
-      "source_id": "gpm-project-management",
-      "source": "GPM – Aktuelles und Blog",
-      "source_type": "primary",
-      "source_url": "https://www.gpm-ipma.de/ueber-die-gpm/blog/projektmanagement-vor-dem-rollenwechsel",
-      "category": [
-        "AI & PM"
-      ],
-      "title": "Projektmanagement vor dem Rollenwechsel",
-      "raw_excerpt": "KI im Rollenwechsel: Die Studie zeigt, wie sich Aufgaben im Projektmanagement verändern und welche Kompetenzen künftig wichtiger werden.",
-      "published_at": "2026-09-22",
-      "collected_at": "2026-09-22T16:23:11+02:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "af30522180fdbe2d072debed951d5fe0ff884ad2dfa9617bef105596d9d01d53",
-      "first_seen_at": "2026-09-22T16:23:11+02:00",
-      "last_seen_at": "2026-12-14T01:47:30+01:00"
-    },
-    {
-      "id": "dea64143d9e83b841be7",
-      "source_id": "gpm-project-management",
-      "source": "GPM – Aktuelles und Blog",
-      "source_type": "primary",
-      "source_url": "https://www.gpm-ipma.de/ueber-die-gpm/aktuelles/detail/projekte-zwischen-technologie-und-mensch-deutscher-studienpreis-projektmanagement-2026-vergeben",
-      "category": [
-        "AI & PM"
-      ],
-      "title": "Projekte zwischen Technologie und Mensch: Deutscher Studienpreis Projektmanagement 2026 vergeben",
-      "raw_excerpt": "Der Deutsche Studienpreis Projektmanagement 2026 geht an drei Forschende. Was die Arbeiten für digitale Produktentwicklung und agile Projektteams bedeuten.",
-      "published_at": "2026-11-30",
-      "collected_at": "2026-11-30T12:28:55+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "eaafd053db0276d0975d687dfd08e3fe6dc485b859bc1291f00cb9eb064fd945",
-      "first_seen_at": "2026-11-30T12:28:55+01:00",
-      "last_seen_at": "2026-12-14T01:47:29+01:00"
-    },
-    {
-      "id": "39c9ece875fd8afc24b9",
-      "source_id": "gpm-project-management",
-      "source": "GPM – Aktuelles und Blog",
-      "source_type": "primary",
-      "source_url": "https://www.gpm-ipma.de/ueber-die-gpm/blog/kreislaufwirtschaft-projektmanager-als-transformationsarchitekt-haltungen-und-innere-struktur",
-      "category": [
-        "AI & PM"
-      ],
-      "title": "Kreislaufwirtschaft: Projektmanager als Transformationsarchitekt – Haltungen und innere Struktur",
-      "raw_excerpt": "Projektmanagement in der Kreislaufwirtschaft braucht neue Führungshaltungen. Warum strategische Geduld und Anpassungsfähigkeit entscheidend werden.",
-      "published_at": "2026-10-28",
-      "collected_at": "2026-10-28T16:58:35+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "ca2e0dabab058ed0e0547d7bbc04ea3f28dadb6bcdb147e2ab17bc15d45f5887",
-      "first_seen_at": "2026-10-28T16:58:35+01:00",
-      "last_seen_at": "2026-12-14T01:47:23+01:00"
-    },
-    {
-      "id": "1358bf8b3ecae0d2456d",
-      "source_id": "gpm-project-management",
-      "source": "GPM – Aktuelles und Blog",
-      "source_type": "primary",
-      "source_url": "https://www.gpm-ipma.de/ueber-die-gpm/blog/projektmanagement-strategisches-steuerungsinstrument-der-industriellen-transformation-zur-kreislaufwirtschaft",
-      "category": [
-        "AI & PM"
-      ],
-      "title": "Projektmanagement: Strategisches Steuerungsinstrument der industriellen Transformation zur Kreislaufwirtschaft",
-      "raw_excerpt": "Kreislaufwirtschaft verändert industrielle Projekte. Projektmanagement verbindet ESG, Resilienz und Transformation wirksam.",
-      "published_at": "2026-07-06",
-      "collected_at": "2026-10-28T16:58:32+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "0b525f14515e5e48103c8aa834271c48242f54e083821696caccde30c424f0b7",
-      "first_seen_at": "2026-10-28T16:58:32+01:00",
-      "last_seen_at": "2026-12-14T01:47:23+01:00"
-    },
-    {
-      "id": "dd17ab51cb8e29cb102a",
-      "source_id": "gpm-project-management",
-      "source": "GPM – Aktuelles und Blog",
-      "source_type": "primary",
-      "source_url": "https://www.gpm-ipma.de/ueber-die-gpm/blog/die-kunst-zirkulaer-zu-denken-paradigmenwechsel-fuer-strategisches-und-operatives-handeln",
-      "category": [
-        "AI & PM"
-      ],
-      "title": "Die Kunst, zirkulär zu denken: Paradigmenwechsel für strategisches und operatives Handeln",
-      "raw_excerpt": "Zirkuläres Denken erweitert Projektmanagement um systemische Verantwortung für Ressourcen, Entscheidungen und die Gestaltung einer nachhaltigen Zukunft.",
-      "published_at": "2026-06-10",
-      "collected_at": "2026-10-28T16:58:34+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "4d8bfae656fad9f7b2ca8cccafa5247b5350a871d371ad5d54504cd99398f0cc",
-      "first_seen_at": "2026-10-28T16:58:34+01:00",
-      "last_seen_at": "2026-12-14T01:47:22+01:00"
-    },
-    {
-      "id": "299bc3455f13fc48bf13",
-      "source_id": "dsk",
-      "source": "Datenschutzkonferenz",
-      "source_type": "primary",
-      "source_url": "https://www.datenschutzkonferenz-online.de/orientierungshilfen.html",
-      "category": [
-        "DSGVO & Ethik",
-        "AI Governance"
-      ],
-      "title": "Datenschutzkonferenz",
-      "raw_excerpt": "Der offizielle Webauftritt der Datenschutzkonferenz (DSK), dem Gremium der deutschen Datenschutzaufsichtsbehörden",
-      "published_at": null,
-      "collected_at": "2026-09-14T18:58:54+02:00",
-      "verification": "primary",
-      "status": "ok",
-      "content_hash": "811ac302c3193eb1b1ab9371558f9eff4f60aa642f2679335f729c77f8d6d3dd",
-      "first_seen_at": "2026-09-14T18:58:54+02:00",
-      "last_seen_at": "2026-12-14T01:47:13+01:00",
-      "collector_note": null
-    },
-    {
-      "id": "fd26c6620cbb3b8fa54e",
-      "source_id": "edpb",
-      "source": "European Data Protection Board",
-      "source_type": "primary",
-      "source_url": "https://www.edpb.europa.eu/",
-      "category": [
-        "DSGVO & Ethik",
-        "AI Governance"
-      ],
-      "title": "Home | European Data Protection Board",
-      "raw_excerpt": "",
-      "published_at": "2026-07-30T12:00:00Z",
-      "collected_at": "2026-09-14T18:58:54+02:00",
-      "verification": "primary",
-      "status": "ok",
-      "content_hash": "a9b348baabb63f3a36168e3506b408dea00ffbc0e6fc27353e27dd69cfd8d3bf",
-      "first_seen_at": "2026-09-14T18:58:54+02:00",
-      "last_seen_at": "2026-12-14T01:47:12+01:00",
-      "collector_note": null
-    },
-    {
-      "id": "01c5434847cfafae5a0c",
-      "source_id": "eurlex-ai-act",
-      "source": "EUR-Lex – Regulation (EU) 2024/1689",
-      "source_type": "primary",
-      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
-      "category": [
-        "EU AI Act"
-      ],
-      "title": "AI Act – konsolidierte Fassung 2026-07-27",
-      "raw_excerpt": "Aktuelle konsolidierte Fassung der Regulation (EU) 2024/1689 (Artificial Intelligence Act). Stand: 2026-07-27.",
-      "published_at": "2026-07-27",
-      "collected_at": "2026-12-14T01:47:11+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "ed4a9d3330cafe5c922a278159f2a5379789d35caf18fbba77966ea05c9199a3",
-      "first_seen_at": "2026-12-14T01:47:11+01:00",
-      "last_seen_at": "2026-12-14T01:47:11+01:00"
-    },
-    {
-      "id": "d4132fd01e61d7cdcda5",
-      "source_id": "eu-ai-office",
-      "source": "European Commission – AI Act / AI Office",
-      "source_type": "primary",
-      "source_url": "https://digital-strategy.ec.europa.eu/en/news/commission-launches-education-and-skills-package-tackle-declining-basic-skills-rapid-digital-change",
-      "category": [
-        "EU AI Act",
-        "AI Governance"
-      ],
-      "title": "Commission launches Education and Skills package to tackle declining basic skills, rapid digital change and teacher shortages",
-      "raw_excerpt": "The European Commission presents a new Education and Skills Package to reverse the decline in basic skills, help schools make AI and digital technologies work for learning and address teacher shortages.",
-      "published_at": "2026-11-05",
-      "collected_at": "2026-11-06T18:55:23+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "content_hash": "dfdf26c2a0b7379d5d27025a4f73a62a42f3c544ff23ba761135d6587bbdcf37",
-      "first_seen_at": "2026-11-06T18:55:23+01:00",
-      "last_seen_at": "2026-12-14T01:47:10+01:00",
-      "collector_note": null
-    },
-    {
-      "id": "a219305664704ca5e59b",
-      "source_id": "eu-ai-office",
-      "source": "European Commission – AI Act / AI Office",
-      "source_type": "primary",
-      "source_url": "https://digital-strategy.ec.europa.eu/en/news/commission-hosts-apply-ai-summit-boost-europes-ai-innovation-and-uptake",
-      "category": [
-        "EU AI Act",
-        "AI Governance"
-      ],
-      "title": "Commission hosts Apply AI Summit to boost Europe’s AI innovation and uptake",
-      "raw_excerpt": "Nearly 1,000 high-level policymakers, start-ups, industry leaders and researchers will take part in the Apply AI Summit in Brussels tomorrow.",
-      "published_at": "2026-11-16",
-      "collected_at": "2026-11-16T21:57:50+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "content_hash": "a77ec68a4fed1ee69b2e5c8e9d517b0d4baff0c07612dc31757701e0d813fae4",
-      "first_seen_at": "2026-11-16T21:57:50+01:00",
-      "last_seen_at": "2026-12-14T01:47:10+01:00",
-      "collector_note": null
-    },
-    {
-      "id": "53ba3426e9a61e261d11",
-      "source_id": "eu-ai-office",
-      "source": "European Commission – AI Act / AI Office",
-      "source_type": "primary",
-      "source_url": "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-european-citizens-panel-recommendations-democratic-resilience",
-      "category": [
-        "EU AI Act",
-        "AI Governance"
-      ],
-      "title": "Commission welcomes European Citizens' Panel recommendations on Democratic Resilience",
-      "raw_excerpt": "The European Citizens' Panel on Democratic Resilience concluded yesterday with its third and final session.",
-      "published_at": "2026-11-23",
-      "collected_at": "2026-11-24T01:46:52+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "content_hash": "f4b013d5fcf436dfd1b2989b090ffd6d65b772717383bd272cd16d2b0db6e9ed",
-      "first_seen_at": "2026-11-24T01:46:52+01:00",
-      "last_seen_at": "2026-12-14T01:47:10+01:00",
-      "collector_note": null
-    },
-    {
-      "id": "9da3e1cc098cab16aa1f",
-      "source_id": "eu-ai-office",
-      "source": "European Commission – AI Act / AI Office",
-      "source_type": "primary",
-      "source_url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
-      "category": [
-        "EU AI Act",
-        "AI Governance"
-      ],
-      "title": "EU ban on AI ‘nudification' apps starts to apply",
-      "raw_excerpt": "From 2 December 2026, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including ‘nudification' apps, and child sexual abuse material.",
-      "published_at": "2026-12-02",
-      "collected_at": "2026-12-03T19:05:22+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "content_hash": "a0b9855e002276bcd4cb5a26e26d4a36438f55adf3444365cb2516d9bd35d8b8",
-      "first_seen_at": "2026-12-03T19:05:22+01:00",
-      "last_seen_at": "2026-12-14T01:47:10+01:00",
-      "collector_note": null
-    },
-    {
-      "id": "353756d6765a24ca1e55",
-      "source_id": "eu-ai-office",
-      "source": "European Commission – AI Act / AI Office",
-      "source_type": "primary",
-      "source_url": "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu",
-      "category": [
-        "EU AI Act",
-        "AI Governance"
-      ],
-      "title": "Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU",
-      "raw_excerpt": "The Work Programme for the Digital Europe Programme (DIGITAL) 2025-2027, has been amended today to keep pace with Europe’s evolving digital priorities.",
-      "published_at": "2026-12-04",
-      "collected_at": "2026-12-04T19:59:50+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "content_hash": "f6342e8d9de4653d171148bbf3699b67844fba29607f607d64575ac3691c9844",
-      "first_seen_at": "2026-12-04T19:59:50+01:00",
-      "last_seen_at": "2026-12-14T01:47:10+01:00",
-      "collector_note": null
-    },
-    {
-      "id": "5d73d185e1c46330a709",
-      "source_id": "eu-ai-office",
-      "source": "European Commission – AI Act / AI Office",
-      "source_type": "primary",
-      "source_url": "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
-      "category": [
-        "EU AI Act",
-        "AI Governance"
-      ],
-      "title": "Commission launches challenge on AI-powered cybersecurity",
-      "raw_excerpt": "The European Commission has launched an EU Grand Challenge to help scale European AI-powered cybersecurity solutions.",
-      "published_at": "2026-12-11",
-      "collected_at": "2026-12-12T04:17:04+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "content_hash": "5b1a2a8b8b79ba518c94b13247e6f2baad1b66fd419b71530a2f2962642a6cc2",
-      "first_seen_at": "2026-12-12T04:17:04+01:00",
-      "last_seen_at": "2026-12-14T01:47:10+01:00",
-      "collector_note": null
-    },
-    {
-      "id": "c559fbd12af243b637ab",
-      "source_id": "eu-ai-office",
-      "source": "European Commission – AI Act / AI Office",
-      "source_type": "primary",
-      "source_url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force",
-      "category": [
-        "EU AI Act",
-        "AI Governance"
-      ],
-      "title": "AI Omnibus enters into force",
-      "raw_excerpt": "On 27 July 2026, the AI Omnibus enters into force across the EU, bringing extended timelines to administrative simplification.",
-      "published_at": "2026-07-27",
-      "collected_at": "2026-09-15T10:43:59+02:00",
-      "verification": "primary",
-      "status": "ok",
-      "content_hash": "2adce69ab2ad064ab7d0d5e4c37c8459642f465c380fd74168a3f948e4e9027e",
-      "first_seen_at": "2026-09-15T10:43:59+02:00",
-      "last_seen_at": "2026-12-14T01:47:10+01:00",
-      "collector_note": null
-    },
-    {
-      "id": "956414ff323625f7fa6f",
-      "source_id": "eu-ai-office",
-      "source": "European Commission – AI Act / AI Office",
-      "source_type": "primary",
-      "source_url": "https://digital-strategy.ec.europa.eu/en/news/supporting-implementation-ai-act-clear-guidelines",
-      "category": [
-        "EU AI Act",
-        "AI Governance"
-      ],
-      "title": "Supporting the implementation of the AI Act with clear guidelines",
-      "raw_excerpt": "In the course of 2026, the AI Office has been preparing guidelines to ensure a smooth implementation of the AI Act.",
-      "published_at": "2025-12-04",
-      "collected_at": "2026-09-15T10:43:58+02:00",
-      "verification": "primary",
-      "status": "ok",
-      "content_hash": "6964d2a6e825efe24a090875b524221a191b37acacf014c6a4535031cae41c00",
-      "first_seen_at": "2026-09-15T10:43:58+02:00",
-      "last_seen_at": "2026-12-14T01:47:09+01:00",
-      "collector_note": null
     },
     {
       "id": "319dcf51c892e1a09a51",
@@ -2894,26 +3234,6 @@
       "last_seen_at": "2026-12-08T02:53:41+01:00"
     },
     {
-      "id": "e8a7e5e453f6575c6f77",
-      "source_id": "apm-project-management",
-      "source": "APM – News and Blog",
-      "source_type": "primary",
-      "source_url": "https://www.apm.org.uk/blog/we-need-to-work-with-ai-not-against-it/",
-      "category": [
-        "AI & PM"
-      ],
-      "title": "We need to work with AI, not against it",
-      "raw_excerpt": "Susanne Madsen argues that project professionals should embrace AI as a strategic partner, using it to reduce administrative pressure and create more time for the human work of leadership, relationships and change.",
-      "published_at": "2026-10-26",
-      "collected_at": "2026-10-26T13:58:01+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "7d8f1b7437de00115357c4fad7ccce583618e2307b6fc8daf74395180d9b0296",
-      "first_seen_at": "2026-10-26T13:58:01+01:00",
-      "last_seen_at": "2026-12-08T02:53:37+01:00"
-    },
-    {
       "id": "13f401771cc48fb2c3a4",
       "source_id": "apm-project-management",
       "source": "APM – News and Blog",
@@ -2931,26 +3251,6 @@
       "collector_note": null,
       "content_hash": "b7af6a7f1864d94f146058373c494576bc8fa852cfe72f8eb0d5c4a777cb6dbf",
       "first_seen_at": "2026-12-05T02:46:12+01:00",
-      "last_seen_at": "2026-12-08T02:53:36+01:00"
-    },
-    {
-      "id": "6bb77bb1a85a875a347e",
-      "source_id": "apm-project-management",
-      "source": "APM – News and Blog",
-      "source_type": "primary",
-      "source_url": "https://www.apm.org.uk/blog/wipm-2026-how-to-use-your-voice-and-be-heard/",
-      "category": [
-        "AI & PM"
-      ],
-      "title": "WiPM 2026: How to use your voice and be heard",
-      "raw_excerpt": "How can project professionals speak up, connect with others and communicate with greater impact? Emma De Vita reports on the APM Women in Project Management Conference, where speakers shared practical ways to build emotional audacity, strengthen your presence and make your voice heard.",
-      "published_at": "2026-11-11",
-      "collected_at": "2026-12-05T02:46:11+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "fb47475f96ac593d0efd3cc5e1a144139435cd01d5410aab17aae7b89bd1b739",
-      "first_seen_at": "2026-12-05T02:46:11+01:00",
       "last_seen_at": "2026-12-08T02:53:36+01:00"
     },
     {
@@ -2974,26 +3274,6 @@
       "last_seen_at": "2026-12-08T02:53:34+01:00"
     },
     {
-      "id": "f13876d9b197869d03cb",
-      "source_id": "apm-project-management",
-      "source": "APM – News and Blog",
-      "source_type": "primary",
-      "source_url": "https://www.apm.org.uk/blog/adapting-your-leadership-style-under-pressure/",
-      "category": [
-        "AI & PM"
-      ],
-      "title": "Adapting your leadership style under pressure",
-      "raw_excerpt": "Most project managers understand that leadership is situational. What works well in one moment can fall flat in another. Despite this, many of us fail to adapt our leadership style when we’re under pressure.",
-      "published_at": "2026-06-16",
-      "collected_at": "2026-12-05T02:46:09+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "2614764ce71f1b736b2d67f4eed823692afa1843bdc8dc85b16bec748fd196f6",
-      "first_seen_at": "2026-12-05T02:46:09+01:00",
-      "last_seen_at": "2026-12-08T02:53:33+01:00"
-    },
-    {
       "id": "1335926208b6756f5e00",
       "source_id": "apm-project-management",
       "source": "APM – News and Blog",
@@ -3012,26 +3292,6 @@
       "content_hash": "4b432e3b3e965e2fa65fa546ac728bdf83867935c4b5a67df14cee7618543ad7",
       "first_seen_at": "2026-09-18T15:21:39+02:00",
       "last_seen_at": "2026-12-08T02:53:33+01:00"
-    },
-    {
-      "id": "9cd087474c2d5f8ee848",
-      "source_id": "apm-project-management",
-      "source": "APM – News and Blog",
-      "source_type": "primary",
-      "source_url": "https://www.apm.org.uk/blog/a-trio-of-inspiring-global-projects-from-2025-apm-award-winner-arup/",
-      "category": [
-        "AI & PM"
-      ],
-      "title": "A trio of inspiring global projects from 2025 APM Award winner Arup",
-      "raw_excerpt": "Arup, APM’s 2025 Company of the Year, was commended in 2025 for its strategy to “shape a better world” through safe, resilient and regenerative design, and to use project management to hold this to account.",
-      "published_at": "2026-10-26",
-      "collected_at": "2026-10-26T13:58:01+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "36f34bd8bb80d2ba2d32639fe31ca2169cab6ee23b89d9ad47a8f5fd4756f8a6",
-      "first_seen_at": "2026-10-26T13:58:01+01:00",
-      "last_seen_at": "2026-12-08T02:53:30+01:00"
     },
     {
       "id": "714d8c12d1b22a8f76e8",
@@ -6194,26 +6454,6 @@
       "content_hash": "502f9dcfd99c2275f74e7f42e1fcb1303a88fb3163967fb026e3aae0529b9c60",
       "first_seen_at": "2026-11-24T22:08:24+01:00",
       "last_seen_at": "2026-11-25T05:53:21+01:00"
-    },
-    {
-      "id": "c5781f925ca55aa1b421",
-      "source_id": "apm-project-management",
-      "source": "APM – News and Blog",
-      "source_type": "primary",
-      "source_url": "https://www.apm.org.uk/blog/inside-girlguiding-s-pmo-how-project-management-is-powering-change/",
-      "category": [
-        "AI & PM"
-      ],
-      "title": "Inside Girlguiding’s PMO: how project management is powering change",
-      "raw_excerpt": "How do you manage change in a 116-year-old organisation with 80,000 volunteers and 300,000 young members? Dave Waller finds out how Girlguiding’s PMO is driving digital transformation, innovation and growth.",
-      "published_at": "2026-11-09",
-      "collected_at": "2026-11-13T08:53:26+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "bbfe2612d97289751780b98a523af76c8eafbe83d2084befb2ced9a3d11cefff",
-      "first_seen_at": "2026-11-13T08:53:26+01:00",
-      "last_seen_at": "2026-11-25T05:53:17+01:00"
     },
     {
       "id": "e25516f83718da1d8858",
@@ -11816,26 +12056,6 @@
       "content_hash": "44306d2a9b39a1e366d44212de4f5d1b8a19b679c93572a70074b032e3a2c9ee",
       "first_seen_at": "2026-10-30T15:04:07+01:00",
       "last_seen_at": "2026-11-09T00:40:55+01:00"
-    },
-    {
-      "id": "ca5e599ee5392717673c",
-      "source_id": "apm-project-management",
-      "source": "APM – News and Blog",
-      "source_type": "primary",
-      "source_url": "https://www.apm.org.uk/blog/the-moonshot-mindset-you-need-to-know-about/",
-      "category": [
-        "AI & PM"
-      ],
-      "title": "The moonshot mindset you need to know about",
-      "raw_excerpt": "From AI to space technology, project leaders delivering breakthrough projects reveal why uncertainty may be the most valuable asset a project team can have.",
-      "published_at": "2026-10-16",
-      "collected_at": "2026-10-16T14:23:19+02:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "5bcac650834a87d48d36766fcd3f692f8806fac2e6829d46caca8de826db0af3",
-      "first_seen_at": "2026-10-16T14:23:19+02:00",
-      "last_seen_at": "2026-11-08T20:40:53+01:00"
     },
     {
       "id": "e99c03b0c0996f0c40f6",
@@ -21303,26 +21523,6 @@
       "last_seen_at": "2026-10-06T12:25:28+02:00"
     },
     {
-      "id": "a428178a9e6defecd04e",
-      "source_id": "apm-project-management",
-      "source": "APM – News and Blog",
-      "source_type": "primary",
-      "source_url": "https://www.apm.org.uk/blog/from-beyonce-rehearsals-to-programme-delivery-lessons-from-costar-live-lab/",
-      "category": [
-        "AI & PM"
-      ],
-      "title": "From Beyoncé rehearsals to programme delivery: lessons from CoSTAR Live Lab",
-      "raw_excerpt": "Programme Manager Glen Kelly tells the story of the state-of-the-art R&D facility for the UK’s live performance industry that is tucked away in Yorkshire town.",
-      "published_at": "2026-09-28",
-      "collected_at": "2026-09-28T14:30:06+02:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "4e8f77c5c0165b66c4c9a71efc7579c6e5f4c0446c34bc6302146fe58657e8ad",
-      "first_seen_at": "2026-09-28T14:30:06+02:00",
-      "last_seen_at": "2026-10-05T09:28:16+02:00"
-    },
-    {
       "id": "798eda4ebfda65d6642f",
       "source_id": "eu-ai-office",
       "source": "European Commission – AI Act / AI Office",
@@ -21612,84 +21812,84 @@
       "name": "European Commission – AI Act / AI Office",
       "type": "core",
       "status": "ok",
-      "last_update": "2026-12-14T01:47:10+01:00",
+      "last_update": "2026-12-14T16:33:14+01:00",
       "items_found": 8
     },
     {
       "name": "EUR-Lex – Regulation (EU) 2024/1689",
       "type": "core",
       "status": "ok",
-      "last_update": "2026-12-14T01:47:11+01:00",
+      "last_update": "2026-12-14T16:33:15+01:00",
       "items_found": 1
     },
     {
       "name": "European Data Protection Board",
       "type": "core",
       "status": "ok",
-      "last_update": "2026-12-14T01:47:12+01:00",
+      "last_update": "2026-12-14T16:33:16+01:00",
       "items_found": 1
     },
     {
       "name": "Datenschutzkonferenz",
       "type": "core",
       "status": "ok",
-      "last_update": "2026-12-14T01:47:13+01:00",
+      "last_update": "2026-12-14T16:33:17+01:00",
       "items_found": 1
     },
     {
       "name": "PMI – Artificial Intelligence",
       "type": "optional",
       "status": "failed",
-      "last_update": "2026-12-14T01:47:13+01:00",
+      "last_update": "2026-12-14T16:33:17+01:00",
       "note": "403 Client Error: Forbidden for url: https://www.pmi.org/blog?userTagIDSort=11122"
     },
     {
       "name": "GPM – Aktuelles und Blog",
       "type": "core",
       "status": "ok",
-      "last_update": "2026-12-14T01:47:38+01:00",
+      "last_update": "2026-12-14T16:33:45+01:00",
       "items_found": 10
     },
     {
       "name": "APM – News and Blog",
       "type": "core",
       "status": "ok",
-      "last_update": "2026-12-14T01:47:52+01:00",
+      "last_update": "2026-12-14T16:34:15+01:00",
       "items_found": 10
     },
     {
       "name": "BSI – Cyber- und KI-Sicherheit",
       "type": "optional",
-      "status": "ok",
-      "last_update": "2026-12-14T01:47:53+01:00",
-      "items_found": 5
+      "status": "failed",
+      "last_update": "2026-12-14T16:34:16+01:00",
+      "note": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
     {
       "name": "ENISA – Cyber- und KI-Sicherheit",
       "type": "optional",
       "status": "ok",
-      "last_update": "2026-12-14T01:47:53+01:00",
+      "last_update": "2026-12-14T16:34:16+01:00",
       "items_found": 5
     },
     {
       "name": "OpenAI – News",
       "type": "optional",
       "status": "ok",
-      "last_update": "2026-12-14T01:47:54+01:00",
+      "last_update": "2026-12-14T16:34:16+01:00",
       "items_found": 5
     },
     {
       "name": "Google – AI Blog",
       "type": "optional",
       "status": "ok",
-      "last_update": "2026-12-14T01:47:54+01:00",
+      "last_update": "2026-12-14T16:34:17+01:00",
       "items_found": 5
     },
     {
       "name": "heise online – KI-Nachrichten",
       "type": "optional",
       "status": "ok",
-      "last_update": "2026-12-14T01:47:55+01:00",
+      "last_update": "2026-12-14T16:34:18+01:00",
       "items_found": 8
     }
   ]
