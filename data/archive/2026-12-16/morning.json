@@ -1,0 +1,425 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-16T07:31:00+01:00",
+  "mode": "live",
+  "edition": "morning",
+  "briefing": [
+    "Deterministische Ranking-Baseline ohne kostenpflichtige KI-API.",
+    "Primärquellen werden bevorzugt; Social Radar ist deaktiviert.",
+    "Aktuelle Meldungen: Veröffentlichungen der letzten 7 Tage. Lesestücke und ältere Inhalte sind separat eingeordnet."
+  ],
+  "items": [
+    {
+      "id": "702fec32439d9bb56287",
+      "category": "KI & Technologie",
+      "rank": 1,
+      "title": "Die Urteilssphäre: Was Superintelligenz nicht für uns entscheiden kann",
+      "summary": "Der Essay argumentiert, dass selbst eine hypothetische Superintelligenz menschliches Urteilen nicht vollständig ersetzen würde. Der Grund sei nicht mangelnde Qualität, sondern der Kommunikationsaufwand: Je detaillierter ein System Anweisungen gibt, desto mehr Zeit und mentale Bandbreite benötigt deren Aufnahme und Umsetzung. Eine „judgement bubble“ bezeichnet den Bereich, in dem eigenes Entscheiden ökonomischer bleibt, weil die Entscheidung bereits unmittelbar im eigenen Kopf verfügbar ist. Diese Sphäre sei bei asynchronen Aufgaben wie Memos, Code, Steuererklärungen oder über Nacht ausgearbeiteten Diagnosen kleiner. Bei zeitkritischen Tätigkeiten wie Gerichtsauftritten, Unterricht, Pflege oder Kochen bleibe sie größer, weil laufend lokale Entscheidungen und unmittelbare Präsenz erforderlich seien. Zugleich könne gute Beratung die Sphäre erweitern, wenn fehlendes Fachwissen Menschen bisher daran hindert, selbstbestimmt zu entscheiden.",
+      "editorial_depth": true,
+      "practice_example": "Hypothetisches Beispiel: Ein Projektteam lässt eine KI einen Entscheidungsentwurf samt Optionen vorbereiten, nutzt sie aber während eines angespannten Kundentermins nur für wenige Leitfragen statt für fortlaufende Satz- und Gestenanweisungen.",
+      "limitations": "Der Text ist ein argumentativer Essay und keine empirische Untersuchung. Die Superintelligenz ist hypothetisch; konkrete Schwellenwerte für Kommunikationskosten oder belastbare Wirtschaftlichkeitsmessungen werden nicht genannt. Der gelieferte Auszug endet zudem unvollständig.",
+      "summary_origin": "generated",
+      "why_relevant": "Für Produkt- und Projektverantwortliche liefert der Text ein nützliches Gegenmodell zu vollständiger Automatisierung: Der Wert eines KI-Systems hängt nicht nur von seiner Antwortqualität, sondern auch von Übergabeaufwand, Timing und menschlicher Autonomie ab. Besonders relevant ist die Unterscheidung zwischen fertigen Artefakten und Live-Unterstützung.",
+      "watch_next": "Prüfen Sie für jeden geplanten KI-Einsatz, ob das System ein fertiges Ergebnis liefern kann oder laufende Mikroanweisungen erfordert; messen Sie zusätzlich den Zeit- und Aufmerksamkeitsaufwand der Nutzung.",
+      "source": "OpenAI – News",
+      "source_type": "vendor",
+      "source_url": "https://openai.com/index/the-judgement-bubble",
+      "published_at": "2026-12-15T19:00:00+01:00",
+      "collected_at": "2026-12-16T07:30:58+01:00",
+      "verification": "vendor",
+      "status": "ok",
+      "is_top5": true,
+      "content_kind": "current",
+      "related_sources": [],
+      "social_verified": false
+    },
+    {
+      "id": "c4570258352ffc69b699",
+      "category": "KI & Technologie",
+      "rank": 2,
+      "title": "Wie Gemini 4 laut Google wissenschaftliche Forschung beschleunigt",
+      "summary": "Google beschreibt Fallstudien zu Gemini-Modellen in Google Antigravity, einer agentischen Plattform für wissenschaftliche Arbeitsabläufe. Genannt werden formale Verifikation eines quantenphysikalischen Beweises in Lean 4, Verbesserungen bei AlphaFold-Prognosen sowie Software- und Enzymdesign. In 15 CASP17-Zielen sei der durchschnittliche TM-Score bei Nutzung von AlphaFold 3 laut Google von 0,66 auf 0,84 gestiegen; die Zahl nahezu experimenteller Vorhersagen habe sich von fünf auf zehn verdoppelt. Außerdem berichtet Google von mehr als 800 entworfenen und experimentell getesteten Enzymen in drei Reaktionen. Der Beitrag betont, dass wissenschaftliche Vertrauenswürdigkeit weiterhin formale Beweise, Benchmarks, zusammengeführten Code und Nasslabor-Validierung erfordert. Google nennt mehr als 10.000 Teilnehmende an einem kostenlosen Pilotzugang und stellt die Ergebnisse als reproduzierbare Fallstudien dar.",
+      "editorial_depth": true,
+      "practice_example": "Hypothetisches Beispiel: Ein Forschungsteam lässt einen Agenten Sequenzdaten filtern und einen spezialisierten Strukturprädiktor ausführen, akzeptiert die Kandidaten jedoch erst nach unabhängiger Auswertung und experimenteller Prüfung.",
+      "limitations": "Die Angaben stammen aus einem Herstellerbeitrag von Google und sind daher ausdrücklich als Herstellerdarstellung zu bewerten. Mehrere Ergebnisse werden als Preprint oder Fallstudie beschrieben; Peer-Review, Reproduzierbarkeit außerhalb der genannten Setups und Übertragbarkeit auf andere Forschungsfragen bleiben offen. Der gelieferte Artikeltext bricht beim Enzymbeispiel ab.",
+      "summary_origin": "generated",
+      "why_relevant": "Für wissenschaftsnahe Produkt- und Programmteams zeigt der Beitrag ein Muster für agentische Systeme: allgemeine Modelle orchestrieren spezialisierte Werkzeuge, erzeugen aber nicht automatisch belastbare Erkenntnisse. Entscheidend ist die Einbettung in überprüfbare Artefakte und fachliche Validierung.",
+      "watch_next": "Fordern Sie vor einem Pilotprojekt für jeden KI-Arbeitsschritt einen überprüfbaren Output, eine unabhängige Kontrollmethode und ein fachlich definiertes Abbruchkriterium an.",
+      "source": "Google – AI Blog",
+      "source_type": "vendor",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "published_at": "2026-12-15T18:30:00+01:00",
+      "collected_at": "2026-12-16T07:30:59+01:00",
+      "verification": "vendor",
+      "status": "ok",
+      "is_top5": true,
+      "content_kind": "current",
+      "related_sources": [],
+      "social_verified": false
+    },
+    {
+      "id": "e3cc110271896ff0c569",
+      "category": "IT Security",
+      "rank": 3,
+      "title": "Dynamic Weird Machine Programming: KI-gestützte Anpassung von Exploits",
+      "summary": "OpenAI beschreibt eine Exploit-Technik namens „dynamic weird machine programming“, bei der ein Modell Nutzlasten während eines Angriffs an den Laufzeitstatus eines Zielsystems anpasst. In Tests gegen eine NGINX-HTTP/2-Schwachstelle habe GPT‑6 Cyber unter den beschriebenen Bedingungen in jedem Versuch Codeausführung erreicht, während ein konventioneller Exploit stets scheiterte. Der Ansatz nutzt unter anderem offengelegte Heap-Inhalte, um Speicherzustände und relevante Objekte zu erkennen. Dadurch müsse ein Angreifer nicht mehr einen einzigen Exploit für alle Versionen und Konfigurationen entwickeln. OpenAI leitet daraus ab, dass die praktische Ausnutzbarkeit mancher Schwachstellen höher sein könnte als bisher angenommen. Für die Verteidigung empfiehlt der Beitrag KI-gestütztes Testen in der Schwachstellenbewertung sowie eine Neubewertung von CVSS-Einstufungen, wenn die Evidenz eine höhere Ausnutzbarkeit zeigt.",
+      "editorial_depth": true,
+      "practice_example": "Hypothetisches Beispiel: Ein Sicherheitsteam testet eine kritische Heap-Schwachstelle mit einem kontrollierten KI-gestützten Prüfverfahren in mehreren Konfigurationen und priorisiert die Behebung nach beobachteter Zuverlässigkeit statt allein nach statischem Score.",
+      "limitations": "Die technischen Angaben und Testergebnisse stammen aus einem OpenAI-Beitrag und sind als Herstellerdarstellung zu kennzeichnen. Es fehlen im Auszug unabhängige Replikationen, vollständige Versuchsdetails und Angaben zur Übertragbarkeit auf andere Schwachstellen. Der Text beschreibt eine offensive Technik; praktische Tests dürfen ausschließlich in ausdrücklich autorisierten Umgebungen erfolgen.",
+      "summary_origin": "generated",
+      "why_relevant": "Die redaktionelle Bedeutung liegt in der möglichen Verschiebung von Sicherheitsprioritäten: Nicht nur das Vorhandensein einer Schwachstelle, sondern die realistische, adaptive Ausnutzbarkeit wird zum Bewertungsfaktor. Das betrifft unmittelbar Patch-Management, Red-Teaming und Risikobudgets.",
+      "watch_next": "Führen Sie einen autorisierten Labortest durch, dokumentieren Sie Zielversionen, Konfigurationen, Erfolgsquote und Nebenwirkungen und vergleichen Sie die Ergebnisse mit der bisherigen Schwachstellenpriorisierung.",
+      "source": "OpenAI – News",
+      "source_type": "vendor",
+      "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "published_at": "2026-12-15T19:00:00+01:00",
+      "collected_at": "2026-12-16T07:30:58+01:00",
+      "verification": "vendor",
+      "status": "ok",
+      "is_top5": true,
+      "content_kind": "current",
+      "related_sources": [],
+      "social_verified": false
+    },
+    {
+      "id": "64037df383ee8582c8ae",
+      "category": "KI & Technologie",
+      "rank": 4,
+      "title": "Wie Wissenschaftler KI laut neuen Daten tatsächlich nutzen",
+      "summary": "Google, Google DeepMind und MIT FutureTech berichten über eine Analyse von mehr als einer Million wissenschaftlicher KI-Interaktionen, 185.000 agentischen Workflows, 22.000 spezialisierten Werkzeugen und einer Befragung von über 1.600 Wissenschaftlern. Fast vier von fünf befragten KI-Nutzern berichten laut Studie von Zeitersparnis, im Durchschnitt acht Stunden pro Woche; zwei Drittel sagen, sie könnten nun zuvor impraktikable oder unmögliche Fragen verfolgen. Chatbots und Agenten werden für Hypothesen, Programmierung, Analyse und Schreiben kombiniert mit spezialisierten Werkzeugen, etwa für Proteinstrukturen oder Wetterprognosen. KI berühre etwa 94 Prozent der wissenschaftlichen Teilfelder und 54 Prozent aller wissenschaftlichen Aufgaben, wobei die Nutzung zwischen Disziplinen stark variiere. Als neue Engpässe nennen die Befragten physische Experimente, Validierung und Schreiben, einen Rückstand ungetesteter Hypothesen sowie den hohen Prüfaufwand.",
+      "editorial_depth": true,
+      "practice_example": "Hypothetisches Beispiel: Ein Labor misst neben eingesparten Analysezeiten auch die Zahl erzeugter Hypothesen, deren Validierungsdauer und den Anteil bestätigter Ergebnisse, bevor es den KI-Einsatz als Erfolg bewertet.",
+      "limitations": "Die Ergebnisse beruhen auf einer von Google, Google DeepMind und MIT FutureTech durchgeführten beziehungsweise mitgetragenen Analyse und Befragung; sie sind daher methodisch und institutionell einzuordnen. Viele Angaben sind Selbstauskünfte. Kausalität, Repräsentativität aller Wissenschaftler und langfristige Auswirkungen auf Qualität oder Entdeckungen bleiben offen.",
+      "summary_origin": "generated",
+      "why_relevant": "Für Forschungs- und Innovationsmanagement ist besonders wichtig, dass KI laut den Daten nicht nur Arbeit beschleunigt, sondern Engpässe verlagert. Produktivität entsteht daher nicht automatisch: Ohne Validierungskapazität, Auditierung und Priorisierung kann der Output an ungeprüften Ergebnissen wachsen.",
+      "watch_next": "Definieren Sie für einen Pilotbereich eine Messstrecke von eingesparter Zeit über Prüfaufwand bis zur experimentellen Bestätigung und erfassen Sie Unterschiede zwischen Fachgebieten.",
+      "source": "Google – AI Blog",
+      "source_type": "vendor",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "published_at": "2026-12-15T16:00:00+01:00",
+      "collected_at": "2026-12-16T07:30:59+01:00",
+      "verification": "vendor",
+      "status": "ok",
+      "is_top5": true,
+      "content_kind": "current",
+      "related_sources": [],
+      "social_verified": false
+    },
+    {
+      "id": "7880bd58f58d296f2065",
+      "category": "KI & Technologie",
+      "rank": 5,
+      "title": "KI in der Arztpraxis: Zustimmung, Vertrauen und Datenintegrität",
+      "summary": "Der Bericht schildert eine kontroverse Diskussion über KI-Mitschriften in Arztpraxen. Hausärzte berichten, Patienten hätten der Dokumentation von Gesprächen bislang nicht widersprochen; Jana Hassel von der BAG SELBSTHILFE hält dies nicht automatisch für freiwilliges Einverständnis, weil Patienten sich gegenüber Ärzten möglicherweise nicht trauten, Nein zu sagen. Zweifel bestehen außerdem daran, ob KI tatsächlich mehr Zeit für einzelne Patienten schafft. Der Arzt und Bundestagsabgeordnete Stephan Pilsinger sagt, seine Praxis nehme wegen der gewonnenen Effizienz mehr Patienten auf. Thematisiert werden auch Cyberangriffe auf Krankenhäuser und die oft ungeklärte Frage, ob Daten verändert wurden. Pilsinger nennt medatixx mit dem Add-on x.scribe; laut seiner Darstellung blieben die Daten in Europa. Die Debatte fordert mehr Transparenz, bessere Softwarestandards und offenere Schnittstellen.",
+      "editorial_depth": true,
+      "practice_example": "Hypothetisches Beispiel: Eine Praxis erklärt vor Beginn Zweck, Funktionsweise und Alternativen der Mitschrift, bietet eine diskrete Ablehnungsmöglichkeit an und prüft stichprobenartig, ob Notizen und Originalgespräch übereinstimmen.",
+      "limitations": "Der Bericht gibt unterschiedliche Podiumspositionen wieder und enthält keine repräsentative Messung der tatsächlichen Ablehnungsquote. Produkt- und Standortangaben beruhen teilweise auf Aussagen einzelner Beteiligter; Hersteller- oder Rechtsbehauptungen werden hier nicht verifiziert. Der gelieferte Text endet während der Diskussion zur technischen Souveränität.",
+      "summary_origin": "generated",
+      "why_relevant": "Für digitales Gesundheitsmanagement verbindet der Bericht Akzeptanz, Prozessdesign und Datenqualität. Eine technische Einwilligungsabfrage kann sozial unzureichend sein; zugleich kann Effizienz in zusätzliche Auslastung statt in mehr Gesprächszeit übersetzt werden. Das sind zentrale Governance-Fragen.",
+      "watch_next": "Erheben Sie getrennt die formale Zustimmung, tatsächlich genutzte Ablehnungsoptionen, Dokumentationsfehler und die Veränderung der Gesprächs- beziehungsweise Patientenlast.",
+      "source": "heise online – KI-Nachrichten",
+      "source_type": "discovery",
+      "source_url": "https://www.heise.de/news/KI-in-der-Arztpraxis-Der-Patient-hat-keine-Chance-mehr-Nein-zu-sagen-11562130.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-12-16T07:19:00+01:00",
+      "collected_at": "2026-12-16T07:30:59+01:00",
+      "verification": "secondary",
+      "status": "ok",
+      "is_top5": true,
+      "content_kind": "current",
+      "related_sources": [],
+      "social_verified": false
+    },
+    {
+      "id": "714d8c12d1b22a8f76e8",
+      "category": "AI & PM",
+      "rank": 6,
+      "title": "RAG im Projektmanagement: Wie KI vorhandenes Wissen nutzbar macht",
+      "summary": "RAG im Projektmanagement macht Wissen aus Projektakten nutzbar. Die Qualität der KI-Antworten hängt von gepflegten Dokumenten und überprüfbaren Quellen ab.",
+      "editorial_depth": false,
+      "practice_example": "",
+      "limitations": "",
+      "summary_origin": "source_excerpt",
+      "why_relevant": "Für IT- und Projektverantwortliche relevant, weil die Meldung eine konkrete Entwicklung an der Schnittstelle von KI und Projektmanagement beschreibt.",
+      "watch_next": "Weitere Konkretisierungen und Praxisbeispiele in der Originalquelle verfolgen.",
+      "source": "GPM – Aktuelles und Blog",
+      "source_type": "primary",
+      "source_url": "https://www.gpm-ipma.de/ueber-die-gpm/blog/rag-im-projektmanagement-wie-ki-vorhandenes-wissen-nutzbar-macht",
+      "published_at": "2026-11-24",
+      "collected_at": "2026-11-24T11:51:58+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "is_top5": false,
+      "content_kind": "background",
+      "related_sources": [],
+      "social_verified": false
+    },
+    {
+      "id": "fd9f307606883b7a46b6",
+      "category": "KI & Technologie",
+      "rank": 7,
+      "title": "heise-Angebot: iX-Workshop: Lokale KI effizient betreiben und Prozesse automatisieren",
+      "summary": "Ein Workshop vermittelt Ansätze für lokale KI, interne Datenintegration und automatisierte Workflows.",
+      "editorial_depth": false,
+      "practice_example": "",
+      "limitations": "",
+      "summary_origin": "generated",
+      "why_relevant": "Lokale KI kann Architektur-, Datenzugriffs- und Investitionsentscheidungen für interne Anwendungen und automatisierte Prozesse beeinflussen.",
+      "watch_next": "Zu prüfen wären die konkreten Betriebsanforderungen, Integrationsmöglichkeiten, Sicherheitsmaßnahmen und der tatsächliche Nutzen für eigene Prozesse.",
+      "source": "heise online – KI-Nachrichten",
+      "source_type": "discovery",
+      "source_url": "https://www.heise.de/news/iX-Workshop-Lokale-KI-effizient-betreiben-und-Prozesse-automatisieren-11526187.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "published_at": "2026-11-29T10:00:00+01:00",
+      "collected_at": "2026-11-29T11:15:27+01:00",
+      "verification": "secondary",
+      "status": "ok",
+      "is_top5": false,
+      "content_kind": "background",
+      "related_sources": [],
+      "social_verified": false
+    },
+    {
+      "id": "cc7e8230d37d71915108",
+      "category": "AI & PM",
+      "rank": 8,
+      "title": "Wenn Projektwissen im Archiv verschwindet: Wie künstliche Intelligenz hilft, aus früheren Projekten zu lernen",
+      "summary": "Der Deutsche Studienpreis Projektmanagement 2026 würdigt Kourosh Seyfaddinis Masterarbeit zur Frage, wie KI Projektwissen aus Archiven nutzbar machen kann.",
+      "editorial_depth": false,
+      "practice_example": "",
+      "limitations": "",
+      "summary_origin": "source_excerpt",
+      "why_relevant": "Für IT- und Projektverantwortliche relevant, weil die Meldung eine konkrete Entwicklung an der Schnittstelle von KI und Projektmanagement beschreibt.",
+      "watch_next": "Weitere Konkretisierungen und Praxisbeispiele in der Originalquelle verfolgen.",
+      "source": "GPM – Aktuelles und Blog",
+      "source_type": "primary",
+      "source_url": "https://www.gpm-ipma.de/ueber-die-gpm/aktuelles/detail/wenn-projektwissen-im-archiv-verschwindet-wie-kuenstliche-intelligenz-hilft-aus-frueheren-projekten-zu-lernen",
+      "published_at": "2026-11-24",
+      "collected_at": "2026-11-24T11:51:57+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "is_top5": false,
+      "content_kind": "background",
+      "related_sources": [],
+      "social_verified": false
+    },
+    {
+      "id": "cb4c70a2bbc334a0c162",
+      "category": "IT Security",
+      "rank": 9,
+      "title": "Cybersicherheit in Bund und Ländern: BSI und Freistaat Thüringen schließen Kooperation",
+      "summary": "Das BSI und der Freistaat Thüringen haben sich auf gemeinsame Kooperationsmaßnahmen im Bereich Cyber- und Informationssicherheit verständigt.",
+      "editorial_depth": false,
+      "practice_example": "",
+      "limitations": "",
+      "summary_origin": "source_excerpt",
+      "why_relevant": "Für Verantwortliche relevant, weil die Meldung eine konkrete Entwicklung aus dem Bereich IT Security beschreibt.",
+      "watch_next": "Weitere Aktualisierungen und belastbare Konkretisierungen in der Originalquelle beobachten.",
+      "source": "BSI – Cyber- und KI-Sicherheit",
+      "source_type": "primary",
+      "source_url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261208_BSI_Thueringen_Kooperation.html",
+      "published_at": "2026-12-08T11:00:00+01:00",
+      "collected_at": "2026-12-09T01:06:32+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "is_top5": false,
+      "content_kind": "background",
+      "related_sources": [],
+      "social_verified": false
+    },
+    {
+      "id": "7365bb7acada7091a3af",
+      "category": "AI Governance",
+      "rank": 10,
+      "title": "What works in Change and Transformation: Practical lessons for 2027 webinar",
+      "summary": "Organisations across sectors continue to invest heavily in transformation, digital change, AI, operating model redesign and major programmes. Yet the same delivery challenges often reappear: momentum slows, sponsorship becomes unclear, stakeholders disengage, governance becomes reactive and intended benefits are harder to realise.",
+      "editorial_depth": false,
+      "practice_example": "",
+      "limitations": "",
+      "summary_origin": "source_excerpt",
+      "why_relevant": "Für Unternehmen relevant, weil die Meldung eine konkrete Entwicklung zu KI-Regulierung oder Governance beschreibt, die strategisch eingeordnet werden sollte.",
+      "watch_next": "Weitere Guidance und Konkretisierungen zum Anwendungsbereich in der Originalquelle beobachten.",
+      "source": "APM – News and Blog",
+      "source_type": "primary",
+      "source_url": "https://www.apm.org.uk/news/what-works-in-change-and-transformation-practical-lessons-for-2027-webinar/",
+      "published_at": "2026-12-02",
+      "collected_at": "2026-12-03T19:05:59+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "is_top5": false,
+      "content_kind": "background",
+      "related_sources": [],
+      "social_verified": false
+    }
+  ],
+  "freshness": {
+    "news_window_days": 7,
+    "current_count": 5,
+    "background_count": 5
+  },
+  "signals": {
+    "history_state": "building",
+    "days_available": 1,
+    "topics": []
+  },
+  "source_status": [
+    {
+      "name": "European Commission – AI Act / AI Office",
+      "type": "core",
+      "status": "ok",
+      "last_update": "2026-12-16T07:30:04+01:00",
+      "items_found": 8
+    },
+    {
+      "name": "EUR-Lex – Regulation (EU) 2024/1689",
+      "type": "core",
+      "status": "ok",
+      "last_update": "2026-12-16T07:30:24+01:00",
+      "items_found": 1
+    },
+    {
+      "name": "European Data Protection Board",
+      "type": "core",
+      "status": "ok",
+      "last_update": "2026-12-16T07:30:25+01:00",
+      "items_found": 1
+    },
+    {
+      "name": "Datenschutzkonferenz",
+      "type": "core",
+      "status": "ok",
+      "last_update": "2026-12-16T07:30:26+01:00",
+      "items_found": 1
+    },
+    {
+      "name": "PMI – Artificial Intelligence",
+      "type": "optional",
+      "status": "failed",
+      "last_update": "2026-12-16T07:30:26+01:00",
+      "note": "403 Client Error: Forbidden for url: https://www.pmi.org/blog?userTagIDSort=11122"
+    },
+    {
+      "name": "GPM – Aktuelles und Blog",
+      "type": "core",
+      "status": "ok",
+      "last_update": "2026-12-16T07:30:46+01:00",
+      "items_found": 10
+    },
+    {
+      "name": "APM – News and Blog",
+      "type": "core",
+      "status": "ok",
+      "last_update": "2026-12-16T07:30:57+01:00",
+      "items_found": 10
+    },
+    {
+      "name": "BSI – Cyber- und KI-Sicherheit",
+      "type": "optional",
+      "status": "ok",
+      "last_update": "2026-12-16T07:30:58+01:00",
+      "items_found": 5
+    },
+    {
+      "name": "ENISA – Cyber- und KI-Sicherheit",
+      "type": "optional",
+      "status": "ok",
+      "last_update": "2026-12-16T07:30:58+01:00",
+      "items_found": 5
+    },
+    {
+      "name": "OpenAI – News",
+      "type": "optional",
+      "status": "ok",
+      "last_update": "2026-12-16T07:30:58+01:00",
+      "items_found": 5
+    },
+    {
+      "name": "Google – AI Blog",
+      "type": "optional",
+      "status": "ok",
+      "last_update": "2026-12-16T07:30:59+01:00",
+      "items_found": 5
+    },
+    {
+      "name": "heise online – KI-Nachrichten",
+      "type": "optional",
+      "status": "ok",
+      "last_update": "2026-12-16T07:30:59+01:00",
+      "items_found": 8
+    }
+  ],
+  "ranking": {
+    "requested_mode": "hybrid",
+    "effective_mode": "baseline_fallback",
+    "error_class": "EvaluationDiagnosticError",
+    "cache_hits": 1,
+    "cache_misses": 86,
+    "api_items_evaluated": 86,
+    "api_call_performed": true,
+    "selection": {
+      "selection_policy": "24h_first_with_eligible_pm_slot",
+      "recent_core_candidates": 87,
+      "recent_core_not_selected": 82,
+      "unavailable_sources": [
+        "PMI – Artificial Intelligence"
+      ]
+    },
+    "editorial_depth": {
+      "enabled": true,
+      "api_calls": 1,
+      "cache_hits": 0,
+      "article_failures": 0,
+      "usage": {
+        "input_tokens": 6566,
+        "input_tokens_details": {
+          "cache_write_tokens": 6563,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6563
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 2493,
+        "output_tokens_details": {
+          "reasoning_tokens": 110
+        },
+        "total_tokens": 9059
+      },
+      "model_cost_usd": 0.0043048
+    }
+  },
+  "editorial_depth_status": {
+    "enabled": true,
+    "api_calls": 1,
+    "cache_hits": 0,
+    "article_failures": 0,
+    "usage": {
+      "input_tokens": 6566,
+      "input_tokens_details": {
+        "cache_write_tokens": 6563,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 6563
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 2493,
+      "output_tokens_details": {
+        "reasoning_tokens": 110
+      },
+      "total_tokens": 9059
+    },
+    "model_cost_usd": 0.0043048
+  },
+  "editorial_brief": {
+    "title": "Aktuelle Auswahl",
+    "summary": "Der Essay argumentiert, dass selbst eine hypothetische Superintelligenz menschliches Urteilen nicht vollständig ersetzen würde. Der Grund sei nicht mangelnde Qualität, sondern der Kommunikationsaufwand: Je detaillierter ein System Anweisungen gibt, desto mehr Zeit und mentale Bandbreite benötigt deren Aufnahme und Umsetzung. Eine „judgement bubble“ bezeichnet den Bereich, in dem eigenes Entscheiden ökonomischer bleibt, weil die Entscheidung bereits unmittelbar im eigenen Kopf verfügbar ist. Diese Sphäre sei bei asynchronen Aufgaben wie Memos, Code, Steuererklärungen oder über Nacht ausgearbeiteten Diagnosen kleiner. Bei zeitkritischen Tätigkeiten wie Gerichtsauftritten, Unterricht, Pflege oder Kochen bleibe sie größer, weil laufend lokale Entscheidungen und unmittelbare Präsenz erforderlich seien. Zugleich könne gute Beratung die Sphäre erweitern, wenn fehlendes Fachwissen Menschen bisher daran hindert, selbstbestimmt zu entscheiden.",
+    "why_relevant": "Für Produkt- und Projektverantwortliche liefert der Text ein nützliches Gegenmodell zu vollständiger Automatisierung: Der Wert eines KI-Systems hängt nicht nur von seiner Antwortqualität, sondern auch von Übergabeaufwand, Timing und menschlicher Autonomie ab. Besonders relevant ist die Unterscheidung zwischen fertigen Artefakten und Live-Unterstützung.",
+    "watch_next": "Prüfen Sie für jeden geplanten KI-Einsatz, ob das System ein fertiges Ergebnis liefern kann oder laufende Mikroanweisungen erfordert; messen Sie zusätzlich den Zeit- und Aufmerksamkeitsaufwand der Nutzung.",
+    "item_id": "702fec32439d9bb56287",
+    "published_at": "2026-12-15T19:00:00+01:00",
+    "context": "Ausgewählte Kernmeldungen aus dem Zeitfenster der letzten 7 Tage.",
+    "limits": [
+      "Nach der Inhaltsbewertung nicht ausgewählte aktuelle Kandidaten: 82.",
+      "Letzter Abruf eingeschränkt: PMI – Artificial Intelligence."
+    ]
+  }
+}
