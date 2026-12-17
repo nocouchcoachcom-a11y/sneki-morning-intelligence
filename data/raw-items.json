@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "collected_at": "2026-12-17T19:22:30+01:00",
+  "collected_at": "2026-12-17T23:46:12+01:00",
   "items": [
     {
       "id": "a8e4e0923a794241f92d",
@@ -20,7 +20,7 @@
       "collector_note": null,
       "content_hash": "6a50301dce16966172949e589e125ea183dc28c3a4cb1c55230547e575f3243d",
       "first_seen_at": "2026-12-17T13:53:39+01:00",
-      "last_seen_at": "2026-12-17T19:22:30+01:00"
+      "last_seen_at": "2026-12-17T23:46:12+01:00"
     },
     {
       "id": "927843694f837087a7e2",
@@ -40,7 +40,7 @@
       "collector_note": null,
       "content_hash": "d4233297dc1d026416fb4d4a798acf6f8b2c93ae07d8c1ad2f46874eb0fad747",
       "first_seen_at": "2026-12-17T13:53:39+01:00",
-      "last_seen_at": "2026-12-17T19:22:30+01:00"
+      "last_seen_at": "2026-12-17T23:46:12+01:00"
     },
     {
       "id": "28a31580d7b987515699",
@@ -60,7 +60,7 @@
       "collector_note": null,
       "content_hash": "8c1def953e693707fab3187303e5fce8e76fc4e71351f916b1b2569e8efaa9c8",
       "first_seen_at": "2026-12-17T19:22:30+01:00",
-      "last_seen_at": "2026-12-17T19:22:30+01:00"
+      "last_seen_at": "2026-12-17T23:46:12+01:00"
     },
     {
       "id": "bcfa0708eb864ed531b3",
@@ -80,7 +80,7 @@
       "collector_note": null,
       "content_hash": "56d5e3d16bdf3a155b02a81ce441f727734918c30e570d51759236f54a2f6099",
       "first_seen_at": "2026-12-17T19:22:30+01:00",
-      "last_seen_at": "2026-12-17T19:22:30+01:00"
+      "last_seen_at": "2026-12-17T23:46:12+01:00"
     },
     {
       "id": "e9003da2e98829f97851",
@@ -100,7 +100,7 @@
       "collector_note": null,
       "content_hash": "b62605df5c50d08392a6bc86223c09f371c3ea4acb8cd45b1ad8b498ed0a75ef",
       "first_seen_at": "2026-12-17T19:22:30+01:00",
-      "last_seen_at": "2026-12-17T19:22:30+01:00"
+      "last_seen_at": "2026-12-17T23:46:12+01:00"
     },
     {
       "id": "ee7d9e6420464f6b7695",
@@ -120,7 +120,7 @@
       "collector_note": null,
       "content_hash": "ea4115897248594492a912f7a223a06b9d22d3326ac9bac6762ce1dc9e61b29c",
       "first_seen_at": "2026-12-17T19:22:30+01:00",
-      "last_seen_at": "2026-12-17T19:22:30+01:00"
+      "last_seen_at": "2026-12-17T23:46:12+01:00"
     },
     {
       "id": "4f6653ab063b635e9a0a",
@@ -140,7 +140,7 @@
       "collector_note": null,
       "content_hash": "016732e9dbf507da7a5a486ae8633b43692b6cc321013e507c2d3973c0a3c421",
       "first_seen_at": "2026-12-17T19:22:30+01:00",
-      "last_seen_at": "2026-12-17T19:22:30+01:00"
+      "last_seen_at": "2026-12-17T23:46:12+01:00"
     },
     {
       "id": "afc7cd63b23e28ff76c6",
@@ -160,7 +160,7 @@
       "collector_note": null,
       "content_hash": "997ec82151ec485230089e28fbbd5531a1a26e0acb6daac3d8f69fe1d0a2b8a9",
       "first_seen_at": "2026-12-17T19:22:30+01:00",
-      "last_seen_at": "2026-12-17T19:22:30+01:00"
+      "last_seen_at": "2026-12-17T23:46:12+01:00"
     },
     {
       "id": "ce605e5ea4ce62ae88ba",
@@ -180,7 +180,7 @@
       "collector_note": null,
       "content_hash": "2d83cf38204fe0a80fe98bd5eb5ed093070c8134d0c640b40a379791c120bf33",
       "first_seen_at": "2026-12-16T07:30:59+01:00",
-      "last_seen_at": "2026-12-17T19:22:28+01:00"
+      "last_seen_at": "2026-12-17T23:46:11+01:00"
     },
     {
       "id": "2ccb71595959b1952e2b",
@@ -200,7 +200,7 @@
       "collector_note": null,
       "content_hash": "45766932991873d909dad87b66af97ef8236c54fab31490b06fa9fce880bb740",
       "first_seen_at": "2026-12-16T18:55:58+01:00",
-      "last_seen_at": "2026-12-17T19:22:28+01:00"
+      "last_seen_at": "2026-12-17T23:46:11+01:00"
     },
     {
       "id": "702fec32439d9bb56287",
@@ -220,7 +220,7 @@
       "collector_note": null,
       "content_hash": "ce7c6ec8ea5e05259183b51abdfc2056d83bbf040fe9b44e73464f7dd962447c",
       "first_seen_at": "2026-12-16T07:30:58+01:00",
-      "last_seen_at": "2026-12-17T19:22:28+01:00"
+      "last_seen_at": "2026-12-17T23:46:11+01:00"
     },
     {
       "id": "d72fa4a88c92b9bfbb12",
@@ -240,7 +240,7 @@
       "collector_note": null,
       "content_hash": "f7197bd551df53da2f2677753b579be9c9cc5860fc9ad162d863a64e5346f528",
       "first_seen_at": "2026-12-16T18:55:58+01:00",
-      "last_seen_at": "2026-12-17T19:22:28+01:00"
+      "last_seen_at": "2026-12-17T23:46:11+01:00"
     },
     {
       "id": "83f76a739cf778f4e123",
@@ -260,107 +260,7 @@
       "collector_note": null,
       "content_hash": "d3b8caa1b9d53b56a70a6fe96a04ad09e3e089301793e112357c157b5bc8cdd1",
       "first_seen_at": "2026-12-16T18:55:58+01:00",
-      "last_seen_at": "2026-12-17T19:22:28+01:00"
-    },
-    {
-      "id": "9f19ecdf86ee7f98cb26",
-      "source_id": "enisa-security",
-      "source": "ENISA – Cyber- und KI-Sicherheit",
-      "source_type": "primary",
-      "source_url": "https://www.enisa.europa.eu/news/joint-statement-on-critical-php-vulnerabilities",
-      "category": [
-        "IT Security"
-      ],
-      "title": "Joint statement on critical PHP vulnerabilities",
-      "raw_excerpt": "The European Commission (DG CNECT), ENISA, the European Union Agency for Cybersecurity, CERT-EU, Europol EC3, and the network of the EU national computer security incident response teams (CSIRTs network), advise organisations to take immediate…",
-      "published_at": "2026-10-21T19:33:36+02:00",
-      "collected_at": "2026-10-21T22:06:31+02:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "acddcb3d9dbecf995ef8308e998220c71de215736c030001ead1ead9ec8266fd",
-      "first_seen_at": "2026-10-21T22:06:31+02:00",
-      "last_seen_at": "2026-12-17T19:22:28+01:00"
-    },
-    {
-      "id": "9753bcb4af007e4bacc7",
-      "source_id": "enisa-security",
-      "source": "ENISA – Cyber- und KI-Sicherheit",
-      "source_type": "primary",
-      "source_url": "https://www.enisa.europa.eu/news/joint-statement-on-cyber-incidents-in-refrigeration-systems-across-the-eu",
-      "category": [
-        "IT Security"
-      ],
-      "title": "Joint statement on cyber incidents in refrigeration systems across the EU",
-      "raw_excerpt": "Since 11 October 2026, several commercial refrigeration systems and similar devices have been impacted by cybersecurity incidents in a number of EU Member States.",
-      "published_at": "2026-11-04T19:12:01+01:00",
-      "collected_at": "2026-11-05T00:36:43+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "2529e56367266e0bcca88dab75e0b732d4b7ed1ab912fc9c47d930074d920bd5",
-      "first_seen_at": "2026-11-05T00:36:43+01:00",
-      "last_seen_at": "2026-12-17T19:22:28+01:00"
-    },
-    {
-      "id": "d90249d72f0d99744e7d",
-      "source_id": "enisa-security",
-      "source": "ENISA – Cyber- und KI-Sicherheit",
-      "source_type": "primary",
-      "source_url": "https://www.enisa.europa.eu/news/enisa-reveals-the-state-of-cybersecurity-in-the-union",
-      "category": [
-        "IT Security"
-      ],
-      "title": "ENISA reveals the State of Cybersecurity in the Union",
-      "raw_excerpt": "As the cyber ecosystem is in flux, the 2026 edition of the biennial report introduces a ‘strategic compass’, reflecting the main directions of the EU cybersecurity ecosystem and sets out actionable policy recommendations identifying areas for…",
-      "published_at": "2026-11-10T12:03:04+01:00",
-      "collected_at": "2026-11-11T00:14:35+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "a1610604516dbbabf9dca4d12c9edba8264fa2864002331821c0f70e8f52a559",
-      "first_seen_at": "2026-11-11T00:14:35+01:00",
-      "last_seen_at": "2026-12-17T19:22:28+01:00"
-    },
-    {
-      "id": "05af52c6b8f01d5c3ab5",
-      "source_id": "enisa-security",
-      "source": "ENISA – Cyber- und KI-Sicherheit",
-      "source_type": "primary",
-      "source_url": "https://www.enisa.europa.eu/news/enisa-becomes-top-level-root-in-the-global-cve-program",
-      "category": [
-        "IT Security"
-      ],
-      "title": "ENISA becomes Top-Level Root in the Global CVE Program",
-      "raw_excerpt": "The European Union Agency for Cybersecurity (ENISA) joins CISA and MITRE as Top-Level Root (TL-Root) in the Common Vulnerabilities and Exposures (CVE) Program, thus giving Europe an expanded role in global vulnerability management.",
-      "published_at": "2026-12-03T17:00:58+01:00",
-      "collected_at": "2026-12-03T19:06:07+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "4e06e5aaedb85b511ec712900e0e52819f7b947e666efd72f6bade1605a36fae",
-      "first_seen_at": "2026-12-03T19:06:07+01:00",
-      "last_seen_at": "2026-12-17T19:22:28+01:00"
-    },
-    {
-      "id": "65283c8917ca5d0c3106",
-      "source_id": "enisa-security",
-      "source": "ENISA – Cyber- und KI-Sicherheit",
-      "source_type": "primary",
-      "source_url": "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography",
-      "category": [
-        "IT Security"
-      ],
-      "title": "Impact of AI on Post Quantum Cryptography",
-      "raw_excerpt": "ENISA has been monitoring the latest developments with regards to frontier AI and its potential impact on certain categories of post-quantum algorithms and their robustness.",
-      "published_at": "2026-12-07T15:21:32+01:00",
-      "collected_at": "2026-12-08T02:53:40+01:00",
-      "verification": "primary",
-      "status": "ok",
-      "collector_note": null,
-      "content_hash": "f8d1489045bb4c10a67968c12cb97d52671798999d372d5da5546691a7335194",
-      "first_seen_at": "2026-12-08T02:53:40+01:00",
-      "last_seen_at": "2026-12-17T19:22:28+01:00"
+      "last_seen_at": "2026-12-17T23:46:11+01:00"
     },
     {
       "id": "b30d374a43586630f8b6",
@@ -380,7 +280,7 @@
       "collector_note": null,
       "content_hash": "6b132cec7bbe343e9fbf2b38adb9c15781a99e0ac7819d5005888860de2f432e",
       "first_seen_at": "2026-12-17T13:53:38+01:00",
-      "last_seen_at": "2026-12-17T19:22:28+01:00"
+      "last_seen_at": "2026-12-17T23:46:11+01:00"
     },
     {
       "id": "f06c3798547592e7cfc0",
@@ -400,7 +300,7 @@
       "collector_note": null,
       "content_hash": "d9d9a4a265a16d0fd30391689df8188959c84af57e6648abde38d1563ba25b91",
       "first_seen_at": "2026-12-17T19:22:28+01:00",
-      "last_seen_at": "2026-12-17T19:22:28+01:00"
+      "last_seen_at": "2026-12-17T23:46:11+01:00"
     },
     {
       "id": "a59b58aa2c6178311807",
@@ -420,7 +320,7 @@
       "collector_note": null,
       "content_hash": "0c01c454c0c30e0567c15cf0219561e8e5ec44d0936eb0850d018f9faffbd498",
       "first_seen_at": "2026-12-17T19:22:28+01:00",
-      "last_seen_at": "2026-12-17T19:22:28+01:00"
+      "last_seen_at": "2026-12-17T23:46:11+01:00"
     },
     {
       "id": "18a942ebcbaa730e1940",
@@ -440,7 +340,7 @@
       "collector_note": null,
       "content_hash": "02ce76824741a33c44d18e19ea692441d9cd1003cfcd1a75e6134e79f9b7a1c4",
       "first_seen_at": "2026-12-17T19:22:28+01:00",
-      "last_seen_at": "2026-12-17T19:22:28+01:00"
+      "last_seen_at": "2026-12-17T23:46:11+01:00"
     },
     {
       "id": "6359273a7095c46bcc39",
@@ -460,7 +360,107 @@
       "collector_note": null,
       "content_hash": "4a1b1ffc0173e191bebfc7395e3fc66529685b4a97635085ddafe520acc5efd9",
       "first_seen_at": "2026-12-17T19:22:28+01:00",
-      "last_seen_at": "2026-12-17T19:22:28+01:00"
+      "last_seen_at": "2026-12-17T23:46:11+01:00"
+    },
+    {
+      "id": "9f19ecdf86ee7f98cb26",
+      "source_id": "enisa-security",
+      "source": "ENISA – Cyber- und KI-Sicherheit",
+      "source_type": "primary",
+      "source_url": "https://www.enisa.europa.eu/news/joint-statement-on-critical-php-vulnerabilities",
+      "category": [
+        "IT Security"
+      ],
+      "title": "Joint statement on critical PHP vulnerabilities",
+      "raw_excerpt": "The European Commission (DG CNECT), ENISA, the European Union Agency for Cybersecurity, CERT-EU, Europol EC3, and the network of the EU national computer security incident response teams (CSIRTs network), advise organisations to take immediate…",
+      "published_at": "2026-10-21T19:33:36+02:00",
+      "collected_at": "2026-10-21T22:06:31+02:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "acddcb3d9dbecf995ef8308e998220c71de215736c030001ead1ead9ec8266fd",
+      "first_seen_at": "2026-10-21T22:06:31+02:00",
+      "last_seen_at": "2026-12-17T23:46:10+01:00"
+    },
+    {
+      "id": "9753bcb4af007e4bacc7",
+      "source_id": "enisa-security",
+      "source": "ENISA – Cyber- und KI-Sicherheit",
+      "source_type": "primary",
+      "source_url": "https://www.enisa.europa.eu/news/joint-statement-on-cyber-incidents-in-refrigeration-systems-across-the-eu",
+      "category": [
+        "IT Security"
+      ],
+      "title": "Joint statement on cyber incidents in refrigeration systems across the EU",
+      "raw_excerpt": "Since 11 October 2026, several commercial refrigeration systems and similar devices have been impacted by cybersecurity incidents in a number of EU Member States.",
+      "published_at": "2026-11-04T19:12:01+01:00",
+      "collected_at": "2026-11-05T00:36:43+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "2529e56367266e0bcca88dab75e0b732d4b7ed1ab912fc9c47d930074d920bd5",
+      "first_seen_at": "2026-11-05T00:36:43+01:00",
+      "last_seen_at": "2026-12-17T23:46:10+01:00"
+    },
+    {
+      "id": "d90249d72f0d99744e7d",
+      "source_id": "enisa-security",
+      "source": "ENISA – Cyber- und KI-Sicherheit",
+      "source_type": "primary",
+      "source_url": "https://www.enisa.europa.eu/news/enisa-reveals-the-state-of-cybersecurity-in-the-union",
+      "category": [
+        "IT Security"
+      ],
+      "title": "ENISA reveals the State of Cybersecurity in the Union",
+      "raw_excerpt": "As the cyber ecosystem is in flux, the 2026 edition of the biennial report introduces a ‘strategic compass’, reflecting the main directions of the EU cybersecurity ecosystem and sets out actionable policy recommendations identifying areas for…",
+      "published_at": "2026-11-10T12:03:04+01:00",
+      "collected_at": "2026-11-11T00:14:35+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "a1610604516dbbabf9dca4d12c9edba8264fa2864002331821c0f70e8f52a559",
+      "first_seen_at": "2026-11-11T00:14:35+01:00",
+      "last_seen_at": "2026-12-17T23:46:10+01:00"
+    },
+    {
+      "id": "05af52c6b8f01d5c3ab5",
+      "source_id": "enisa-security",
+      "source": "ENISA – Cyber- und KI-Sicherheit",
+      "source_type": "primary",
+      "source_url": "https://www.enisa.europa.eu/news/enisa-becomes-top-level-root-in-the-global-cve-program",
+      "category": [
+        "IT Security"
+      ],
+      "title": "ENISA becomes Top-Level Root in the Global CVE Program",
+      "raw_excerpt": "The European Union Agency for Cybersecurity (ENISA) joins CISA and MITRE as Top-Level Root (TL-Root) in the Common Vulnerabilities and Exposures (CVE) Program, thus giving Europe an expanded role in global vulnerability management.",
+      "published_at": "2026-12-03T17:00:58+01:00",
+      "collected_at": "2026-12-03T19:06:07+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "4e06e5aaedb85b511ec712900e0e52819f7b947e666efd72f6bade1605a36fae",
+      "first_seen_at": "2026-12-03T19:06:07+01:00",
+      "last_seen_at": "2026-12-17T23:46:10+01:00"
+    },
+    {
+      "id": "65283c8917ca5d0c3106",
+      "source_id": "enisa-security",
+      "source": "ENISA – Cyber- und KI-Sicherheit",
+      "source_type": "primary",
+      "source_url": "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography",
+      "category": [
+        "IT Security"
+      ],
+      "title": "Impact of AI on Post Quantum Cryptography",
+      "raw_excerpt": "ENISA has been monitoring the latest developments with regards to frontier AI and its potential impact on certain categories of post-quantum algorithms and their robustness.",
+      "published_at": "2026-12-07T15:21:32+01:00",
+      "collected_at": "2026-12-08T02:53:40+01:00",
+      "verification": "primary",
+      "status": "ok",
+      "collector_note": null,
+      "content_hash": "f8d1489045bb4c10a67968c12cb97d52671798999d372d5da5546691a7335194",
+      "first_seen_at": "2026-12-08T02:53:40+01:00",
+      "last_seen_at": "2026-12-17T23:46:10+01:00"
     },
     {
       "id": "bbac4cbed31b6d3199d2",
@@ -480,7 +480,7 @@
       "collector_note": null,
       "content_hash": "cde23a48d908f7d1e23de300a7288d8ad77fae8fd493ff094622b8f2ffb74619",
       "first_seen_at": "2026-12-03T19:06:06+01:00",
-      "last_seen_at": "2026-12-17T19:22:27+01:00"
+      "last_seen_at": "2026-12-17T23:46:10+01:00"
     },
     {
       "id": "131ec8cdb01c4bd9961a",
@@ -500,7 +500,7 @@
       "collector_note": null,
       "content_hash": "4214a1e308fe5ad70c4e08fbe51f5d201ff4d3658b2fc5185dec3fb1007c1f0f",
       "first_seen_at": "2026-12-04T10:39:20+01:00",
-      "last_seen_at": "2026-12-17T19:22:27+01:00"
+      "last_seen_at": "2026-12-17T23:46:10+01:00"
     },
     {
       "id": "30fe0454772df77424ad",
@@ -520,7 +520,7 @@
       "collector_note": null,
       "content_hash": "33af2c6e638c8baba5164a7c790b0dd51d898faf4e1d2957892cfeeb39b59dd9",
       "first_seen_at": "2026-12-08T02:53:40+01:00",
-      "last_seen_at": "2026-12-17T19:22:27+01:00"
+      "last_seen_at": "2026-12-17T23:46:10+01:00"
     },
     {
       "id": "cb4c70a2bbc334a0c162",
@@ -540,7 +540,7 @@
       "collector_note": null,
       "content_hash": "8338e970fdc1c08add154683b022cc485af2178920f6e9e6664717a584a5c383",
       "first_seen_at": "2026-12-09T01:06:32+01:00",
-      "last_seen_at": "2026-12-17T19:22:27+01:00"
+      "last_seen_at": "2026-12-17T23:46:10+01:00"
     },
     {
       "id": "0c6d498cc57b9b92a465",
@@ -560,7 +560,7 @@
       "collector_note": null,
       "content_hash": "c3e9882e24808f1febfd47cf5319b597b7d1360257a2f40e485e8985d735e0f3",
       "first_seen_at": "2026-12-10T03:55:54+01:00",
-      "last_seen_at": "2026-12-17T19:22:27+01:00"
+      "last_seen_at": "2026-12-17T23:46:10+01:00"
     },
     {
       "id": "b9574b4334ff54ed2fff",
@@ -580,7 +580,7 @@
       "collector_note": null,
       "content_hash": "2d1b323249ae020fd3bfc439c86da7938b1b5c82050d2c6cb15c9ad5cdb3dbe2",
       "first_seen_at": "2026-12-14T16:34:08+01:00",
-      "last_seen_at": "2026-12-17T19:22:23+01:00"
+      "last_seen_at": "2026-12-17T23:46:09+01:00"
     },
     {
       "id": "d3b508e80f5e5bf8221c",
@@ -600,7 +600,7 @@
       "collector_note": null,
       "content_hash": "7c7bd72185458d93d189a93f14d4a95716f1abf204ac7085dfdffdedc4e1cbf3",
       "first_seen_at": "2026-11-18T14:53:58+01:00",
-      "last_seen_at": "2026-12-17T19:22:21+01:00"
+      "last_seen_at": "2026-12-17T23:46:08+01:00"
     },
     {
       "id": "bce64ed7b4356fd7c8f5",
@@ -620,7 +620,7 @@
       "collector_note": null,
       "content_hash": "37af30d5923dc8b8c0d75eb0eea69ec6813dd4b509ad59e5e55d6dc97ebd087b",
       "first_seen_at": "2026-11-20T12:31:33+01:00",
-      "last_seen_at": "2026-12-17T19:22:21+01:00"
+      "last_seen_at": "2026-12-17T23:46:08+01:00"
     },
     {
       "id": "58ddbe1b00334540c054",
@@ -640,7 +640,7 @@
       "collector_note": null,
       "content_hash": "eb417eeae8388ca0ba57115583132023fb5a695504be8949ab4204b945f0e4a8",
       "first_seen_at": "2026-12-17T19:22:21+01:00",
-      "last_seen_at": "2026-12-17T19:22:21+01:00"
+      "last_seen_at": "2026-12-17T23:46:08+01:00"
     },
     {
       "id": "597b78a19132d5583469",
@@ -660,7 +660,7 @@
       "collector_note": null,
       "content_hash": "75410a66128f01291d99339cf07f7bd4c9556e4ea8599a0fc8d41f5a06c2deea",
       "first_seen_at": "2026-12-01T20:07:49+01:00",
-      "last_seen_at": "2026-12-17T19:22:20+01:00"
+      "last_seen_at": "2026-12-17T23:46:07+01:00"
     },
     {
       "id": "7365bb7acada7091a3af",
@@ -680,7 +680,7 @@
       "collector_note": null,
       "content_hash": "a0a792e8d749446b461ab60a70fd488545d8ae57a569485444b73016d61828b5",
       "first_seen_at": "2026-12-03T19:05:59+01:00",
-      "last_seen_at": "2026-12-17T19:22:19+01:00"
+      "last_seen_at": "2026-12-17T23:46:07+01:00"
     },
     {
       "id": "0eece38cbfdf406fd228",
@@ -700,7 +700,7 @@
       "collector_note": null,
       "content_hash": "dd38d54f96b65c2d4fe94a6477a53d6d47df3834f58c3912654a93fbdd7b0cf9",
       "first_seen_at": "2026-12-10T03:55:38+01:00",
-      "last_seen_at": "2026-12-17T19:22:18+01:00"
+      "last_seen_at": "2026-12-17T23:46:06+01:00"
     },
     {
       "id": "a040a605831fc73b948d",
@@ -720,7 +720,7 @@
       "collector_note": null,
       "content_hash": "fc07aac550bd5cafdd1981f70eeff966ea574ffcc74f407f46704b41e02556e9",
       "first_seen_at": "2026-12-10T03:55:37+01:00",
-      "last_seen_at": "2026-12-17T19:22:17+01:00"
+      "last_seen_at": "2026-12-17T23:46:05+01:00"
     },
     {
       "id": "79d326c6733a7e2ee52d",
@@ -740,7 +740,7 @@
       "collector_note": null,
       "content_hash": "e6761e447854189279270e3d72af028be680d8076010da0899c107c6ad40adbb",
       "first_seen_at": "2026-12-15T13:37:37+01:00",
-      "last_seen_at": "2026-12-17T19:22:17+01:00"
+      "last_seen_at": "2026-12-17T23:46:05+01:00"
     },
     {
       "id": "5a296fd5b070ade6a348",
@@ -760,7 +760,7 @@
       "collector_note": null,
       "content_hash": "d27082a22ab4feecba5dbf10f6a9fcb2258036ef148b4409da7549b189f8c36d",
       "first_seen_at": "2026-12-16T07:30:50+01:00",
-      "last_seen_at": "2026-12-17T19:22:16+01:00"
+      "last_seen_at": "2026-12-17T23:46:05+01:00"
     },
     {
       "id": "108ed0245f1faf54d662",
@@ -780,7 +780,7 @@
       "collector_note": null,
       "content_hash": "5b5fe0d36a1968e19364d3e03eea3e8310d5982dbd240d47874b1c3b17e84289",
       "first_seen_at": "2026-12-10T18:59:11+01:00",
-      "last_seen_at": "2026-12-17T19:22:12+01:00"
+      "last_seen_at": "2026-12-17T23:46:02+01:00"
     },
     {
       "id": "3da36546586f7dd5ca01",
@@ -800,7 +800,7 @@
       "collector_note": null,
       "content_hash": "46d43a78d22971db64a9636353f4bbeaa1c84b8b131af2b2551ca20a1623fdc3",
       "first_seen_at": "2026-10-21T12:04:28+02:00",
-      "last_seen_at": "2026-12-17T19:22:10+01:00"
+      "last_seen_at": "2026-12-17T23:46:01+01:00"
     },
     {
       "id": "831172ac684ef777d90d",
@@ -820,7 +820,7 @@
       "collector_note": null,
       "content_hash": "af30522180fdbe2d072debed951d5fe0ff884ad2dfa9617bef105596d9d01d53",
       "first_seen_at": "2026-09-22T16:23:11+02:00",
-      "last_seen_at": "2026-12-17T19:22:09+01:00"
+      "last_seen_at": "2026-12-17T23:46:00+01:00"
     },
     {
       "id": "dea64143d9e83b841be7",
@@ -840,7 +840,7 @@
       "collector_note": null,
       "content_hash": "eaafd053db0276d0975d687dfd08e3fe6dc485b859bc1291f00cb9eb064fd945",
       "first_seen_at": "2026-11-30T12:28:55+01:00",
-      "last_seen_at": "2026-12-17T19:22:08+01:00"
+      "last_seen_at": "2026-12-17T23:45:59+01:00"
     },
     {
       "id": "39c9ece875fd8afc24b9",
@@ -860,7 +860,7 @@
       "collector_note": null,
       "content_hash": "ca2e0dabab058ed0e0547d7bbc04ea3f28dadb6bcdb147e2ab17bc15d45f5887",
       "first_seen_at": "2026-10-28T16:58:35+01:00",
-      "last_seen_at": "2026-12-17T19:22:04+01:00"
+      "last_seen_at": "2026-12-17T23:45:56+01:00"
     },
     {
       "id": "1358bf8b3ecae0d2456d",
@@ -880,7 +880,7 @@
       "collector_note": null,
       "content_hash": "0b525f14515e5e48103c8aa834271c48242f54e083821696caccde30c424f0b7",
       "first_seen_at": "2026-10-28T16:58:32+01:00",
-      "last_seen_at": "2026-12-17T19:22:02+01:00"
+      "last_seen_at": "2026-12-17T23:45:55+01:00"
     },
     {
       "id": "dd17ab51cb8e29cb102a",
@@ -900,7 +900,7 @@
       "collector_note": null,
       "content_hash": "4d8bfae656fad9f7b2ca8cccafa5247b5350a871d371ad5d54504cd99398f0cc",
       "first_seen_at": "2026-10-28T16:58:34+01:00",
-      "last_seen_at": "2026-12-17T19:22:00+01:00"
+      "last_seen_at": "2026-12-17T23:45:54+01:00"
     },
     {
       "id": "4ae9766996ac463d4807",
@@ -920,7 +920,7 @@
       "collector_note": null,
       "content_hash": "bec790a066d00f9c466fe026eabd761eb87ef8ddcf9ae711488351ab03343ac4",
       "first_seen_at": "2026-12-14T16:33:30+01:00",
-      "last_seen_at": "2026-12-17T19:21:57+01:00"
+      "last_seen_at": "2026-12-17T23:45:52+01:00"
     },
     {
       "id": "2db09968b40ffba60afa",
@@ -940,7 +940,7 @@
       "collector_note": null,
       "content_hash": "d63c60faabb9de6578f2e2eb50ee6b2c77b0a264aec77a58450486997bdf1ce0",
       "first_seen_at": "2026-12-15T13:36:52+01:00",
-      "last_seen_at": "2026-12-17T19:21:53+01:00"
+      "last_seen_at": "2026-12-17T23:45:49+01:00"
     },
     {
       "id": "3f3aab6cf3e4ba511bfe",
@@ -960,7 +960,7 @@
       "collector_note": null,
       "content_hash": "5cce5c2c7aa25dc55d12becb3544b20fd55dab2f9fb716a0677c438a8c6275d3",
       "first_seen_at": "2026-12-15T13:36:50+01:00",
-      "last_seen_at": "2026-12-17T19:21:52+01:00"
+      "last_seen_at": "2026-12-17T23:45:48+01:00"
     },
     {
       "id": "299bc3455f13fc48bf13",
@@ -980,7 +980,7 @@
       "status": "ok",
       "content_hash": "811ac302c3193eb1b1ab9371558f9eff4f60aa642f2679335f729c77f8d6d3dd",
       "first_seen_at": "2026-09-14T18:58:54+02:00",
-      "last_seen_at": "2026-12-17T19:21:43+01:00",
+      "last_seen_at": "2026-12-17T23:45:41+01:00",
       "collector_note": null
     },
     {
@@ -1001,7 +1001,7 @@
       "status": "ok",
       "content_hash": "a9b348baabb63f3a36168e3506b408dea00ffbc0e6fc27353e27dd69cfd8d3bf",
       "first_seen_at": "2026-09-14T18:58:54+02:00",
-      "last_seen_at": "2026-12-17T19:21:41+01:00",
+      "last_seen_at": "2026-12-17T23:45:40+01:00",
       "collector_note": null
     },
     {
@@ -1016,13 +1016,13 @@
       "title": "AI Act – konsolidierte Fassung 2026-07-27",
       "raw_excerpt": "Aktuelle konsolidierte Fassung der Regulation (EU) 2024/1689 (Artificial Intelligence Act). Stand: 2026-07-27.",
       "published_at": "2026-07-27",
-      "collected_at": "2026-12-17T19:21:40+01:00",
+      "collected_at": "2026-12-17T23:45:39+01:00",
       "verification": "primary",
       "status": "ok",
       "collector_note": null,
       "content_hash": "ed4a9d3330cafe5c922a278159f2a5379789d35caf18fbba77966ea05c9199a3",
-      "first_seen_at": "2026-12-17T19:21:40+01:00",
-      "last_seen_at": "2026-12-17T19:21:40+01:00"
+      "first_seen_at": "2026-12-17T23:45:39+01:00",
+      "last_seen_at": "2026-12-17T23:45:39+01:00"
     },
     {
       "id": "d4132fd01e61d7cdcda5",
@@ -1042,7 +1042,7 @@
       "status": "ok",
       "content_hash": "dfdf26c2a0b7379d5d27025a4f73a62a42f3c544ff23ba761135d6587bbdcf37",
       "first_seen_at": "2026-11-06T18:55:23+01:00",
-      "last_seen_at": "2026-12-17T19:21:39+01:00",
+      "last_seen_at": "2026-12-17T23:45:38+01:00",
       "collector_note": null
     },
     {
@@ -1063,7 +1063,7 @@
       "status": "ok",
       "content_hash": "a77ec68a4fed1ee69b2e5c8e9d517b0d4baff0c07612dc31757701e0d813fae4",
       "first_seen_at": "2026-11-16T21:57:50+01:00",
-      "last_seen_at": "2026-12-17T19:21:39+01:00",
+      "last_seen_at": "2026-12-17T23:45:38+01:00",
       "collector_note": null
     },
     {
@@ -1084,7 +1084,7 @@
       "status": "ok",
       "content_hash": "f4b013d5fcf436dfd1b2989b090ffd6d65b772717383bd272cd16d2b0db6e9ed",
       "first_seen_at": "2026-11-24T01:46:52+01:00",
-      "last_seen_at": "2026-12-17T19:21:39+01:00",
+      "last_seen_at": "2026-12-17T23:45:38+01:00",
       "collector_note": null
     },
     {
@@ -1105,7 +1105,7 @@
       "status": "ok",
       "content_hash": "a0b9855e002276bcd4cb5a26e26d4a36438f55adf3444365cb2516d9bd35d8b8",
       "first_seen_at": "2026-12-03T19:05:22+01:00",
-      "last_seen_at": "2026-12-17T19:21:38+01:00",
+      "last_seen_at": "2026-12-17T23:45:38+01:00",
       "collector_note": null
     },
     {
@@ -1126,7 +1126,7 @@
       "status": "ok",
       "content_hash": "f6342e8d9de4653d171148bbf3699b67844fba29607f607d64575ac3691c9844",
       "first_seen_at": "2026-12-04T19:59:50+01:00",
-      "last_seen_at": "2026-12-17T19:21:38+01:00",
+      "last_seen_at": "2026-12-17T23:45:38+01:00",
       "collector_note": null
     },
     {
@@ -1147,7 +1147,7 @@
       "status": "ok",
       "content_hash": "5b1a2a8b8b79ba518c94b13247e6f2baad1b66fd419b71530a2f2962642a6cc2",
       "first_seen_at": "2026-12-12T04:17:04+01:00",
-      "last_seen_at": "2026-12-17T19:21:38+01:00",
+      "last_seen_at": "2026-12-17T23:45:37+01:00",
       "collector_note": null
     },
     {
@@ -1168,7 +1168,7 @@
       "status": "ok",
       "content_hash": "2adce69ab2ad064ab7d0d5e4c37c8459642f465c380fd74168a3f948e4e9027e",
       "first_seen_at": "2026-09-15T10:43:59+02:00",
-      "last_seen_at": "2026-12-17T19:21:38+01:00",
+      "last_seen_at": "2026-12-17T23:45:37+01:00",
       "collector_note": null
     },
     {
@@ -1189,7 +1189,7 @@
       "status": "ok",
       "content_hash": "6964d2a6e825efe24a090875b524221a191b37acacf014c6a4535031cae41c00",
       "first_seen_at": "2026-09-15T10:43:58+02:00",
-      "last_seen_at": "2026-12-17T19:21:38+01:00",
+      "last_seen_at": "2026-12-17T23:45:37+01:00",
       "collector_note": null
     },
     {
@@ -23112,84 +23112,84 @@
       "name": "European Commission – AI Act / AI Office",
       "type": "core",
       "status": "ok",
-      "last_update": "2026-12-17T19:21:39+01:00",
+      "last_update": "2026-12-17T23:45:38+01:00",
       "items_found": 8
     },
     {
       "name": "EUR-Lex – Regulation (EU) 2024/1689",
       "type": "core",
       "status": "ok",
-      "last_update": "2026-12-17T19:21:40+01:00",
+      "last_update": "2026-12-17T23:45:39+01:00",
       "items_found": 1
     },
     {
       "name": "European Data Protection Board",
       "type": "core",
       "status": "ok",
-      "last_update": "2026-12-17T19:21:41+01:00",
+      "last_update": "2026-12-17T23:45:40+01:00",
       "items_found": 1
     },
     {
       "name": "Datenschutzkonferenz",
       "type": "core",
       "status": "ok",
-      "last_update": "2026-12-17T19:21:43+01:00",
+      "last_update": "2026-12-17T23:45:41+01:00",
       "items_found": 1
     },
     {
       "name": "PMI – Artificial Intelligence",
       "type": "optional",
       "status": "failed",
-      "last_update": "2026-12-17T19:21:43+01:00",
+      "last_update": "2026-12-17T23:45:41+01:00",
       "note": "403 Client Error: Forbidden for url: https://www.pmi.org/blog?userTagIDSort=11122"
     },
     {
       "name": "GPM – Aktuelles und Blog",
       "type": "core",
       "status": "ok",
-      "last_update": "2026-12-17T19:22:12+01:00",
+      "last_update": "2026-12-17T23:46:02+01:00",
       "items_found": 10
     },
     {
       "name": "APM – News and Blog",
       "type": "core",
       "status": "ok",
-      "last_update": "2026-12-17T19:22:23+01:00",
+      "last_update": "2026-12-17T23:46:09+01:00",
       "items_found": 10
     },
     {
       "name": "BSI – Cyber- und KI-Sicherheit",
       "type": "optional",
       "status": "ok",
-      "last_update": "2026-12-17T19:22:27+01:00",
+      "last_update": "2026-12-17T23:46:10+01:00",
       "items_found": 5
     },
     {
       "name": "ENISA – Cyber- und KI-Sicherheit",
       "type": "optional",
       "status": "ok",
-      "last_update": "2026-12-17T19:22:28+01:00",
+      "last_update": "2026-12-17T23:46:10+01:00",
       "items_found": 5
     },
     {
       "name": "OpenAI – News",
       "type": "optional",
       "status": "ok",
-      "last_update": "2026-12-17T19:22:28+01:00",
+      "last_update": "2026-12-17T23:46:11+01:00",
       "items_found": 5
     },
     {
       "name": "Google – AI Blog",
       "type": "optional",
       "status": "ok",
-      "last_update": "2026-12-17T19:22:28+01:00",
+      "last_update": "2026-12-17T23:46:11+01:00",
       "items_found": 5
     },
     {
       "name": "heise online – KI-Nachrichten",
       "type": "optional",
       "status": "ok",
-      "last_update": "2026-12-17T19:22:30+01:00",
+      "last_update": "2026-12-17T23:46:12+01:00",
       "items_found": 8
     }
   ]
